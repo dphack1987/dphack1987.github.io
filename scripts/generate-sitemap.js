@@ -99,6 +99,20 @@ if (fs.existsSync(masterDataPath)) {
   }
 }
 
+// Landings publicadas en disco que no estén en master-data (huérfanas)
+const negociosDir = path.join(__dirname, '../negocios/');
+const enSitemap = new Set(negocioUrls.map(u => (u.match(/<loc>[^<]*\/([^\/<]+\.html)<\/loc>/) || [])[1]).filter(Boolean));
+if (fs.existsSync(negociosDir)) {
+  fs.readdirSync(negociosDir)
+    .filter(f => f.endsWith('.html') && isAllowedPath(f) && !enSitemap.has(f))
+    .sort()
+    .forEach(f => {
+      const stats = fs.statSync(path.join(negociosDir, f));
+      const lastmod = stats.mtime.toISOString().split('T')[0];
+      negocioUrls.push(`  <url>\n    <loc>${BASE_URL}/negocios/${f}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`);
+    });
+}
+
 const allUrls = [...staticUrls, ...municipioUrls, ...negocioUrls];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${allUrls.join('\n')}\n</urlset>`;

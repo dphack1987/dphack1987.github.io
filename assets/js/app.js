@@ -547,7 +547,7 @@
   // BUSCADOR Y FILTROS
   // ------------------------------
   function initBuscador() {
-    const searchInput = document.getElementById('search-input');
+    const searchInput = document.getElementById('mtq-search');
     const filterBtns = document.querySelectorAll('.filtro-btn');
     const cards = document.querySelectorAll('.biz-card');
 
