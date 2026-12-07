@@ -114,11 +114,19 @@ function extractLinks(filePath, content) {
   while ((match = regex.exec(content)) !== null) {
     const href = match[1];
     
-    // Filtrar solo links internos relativos
-    if (href.startsWith('/') || href.startsWith('../') || !href.startsWith('http')) {
+    // Excluir esquemas que no son archivos (tel, mailto, js, data, anchors, URLs externas)
+    if (/^(tel:|mailto:|javascript:|data:|#|https?:)/i.test(href)) {
+      continue;
+    }
+    
+    // Internos relativos o rutas absolutas del sitio
+    if (href.startsWith('/') || href.startsWith('../') || !href.includes('://')) {
+      const fullPath = href.startsWith('/')
+        ? path.join(__dirname, '..', href)  // ruta absoluta -> raíz del repo
+        : path.resolve(path.dirname(filePath), href);
       links.push({
         href: href,
-        fullPath: path.resolve(path.dirname(filePath), href)
+        fullPath: fullPath
       });
     }
   }
@@ -137,9 +145,11 @@ function validateLinks(filePath, type) {
     const cleanPath = link.fullPath.split('#')[0];
     
     // No validar links a whatsapp, email, etc.
-    if (link.href.includes('wa.me') || link.href.includes('mailto:')) {
+    if (link.href.includes('wa.me') || link.href.includes('mailto:') || link.href.includes('tel:')) {
       return;
     }
+    
+    stats.linksChecked++;
     
     // Validar que el archivo existe
     if (!fs.existsSync(cleanPath)) {
