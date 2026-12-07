@@ -118,7 +118,7 @@
     let lista = [...todos];
     const map = L.map('mapa-interactivo', {scrollWheelZoom: false}).setView([4.58, -75.65], 10);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
-    todos.forEach(n => {if(!n.lat) return; L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.precio}<br><a href="${generateWhatsAppLink(n)}" target="_blank">💬 Contactar</a>`)});
+    todos.forEach(n => {if(!n.lat) return; L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.precio && n.precio!=='Consultar'?n.precio+'<br>':''}<a href="${generateWhatsAppLink(n)}" target="_blank">💬 Contactar</a>`)});
     function render(l){
       const c = document.getElementById('cards'), e = document.getElementById('empty');
       c.innerHTML = ''; if(!l.length){e.style.display = 'block'; return;} e.style.display = 'none';

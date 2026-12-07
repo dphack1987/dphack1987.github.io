@@ -42,7 +42,7 @@
       d.innerHTML = `<div class="biz-card-img-wrap"><img src="${n.imagen}" alt="${n.nombre}" class="biz-card-img" loading="lazy"><span class="biz-badge ${n.nivel}">${n.nivel === 'premium' ? '⭐ Premium' : '✓ Verificado'}</span></div>
         <div class="biz-card-body"><div class="biz-tipo">${n.tipo} · ${n.municipio}</div><h3>${n.nombre}</h3><p>${n.descripcion}</p>
         <div class="biz-servicios">${(n.servicios||[]).slice(0,3).map(s=>`<span class="biz-tag">${s}</span>`).join('')}</div>
-        <div class="biz-precio">${n.precio? '💰 '+n.precio : ''}</div>
+        <div class="biz-precio">${n.precio && n.precio!=='Consultar'? '💰 '+n.precio : ''}</div>
         <div class="biz-actions"><a href="${(window.generateWhatsAppLink && typeof window.generateWhatsAppLink==='function')? window.generateWhatsAppLink(n) : ('https://wa.me/'+(n.whatsapp||n.telefono))}" target="_blank" rel="noopener" class="btn-wa">💬 Reservar</a><a href="${n.maps||'#'}" target="_blank" rel="noopener" class="btn-maps">📍 Llegar</a>${n.telefono?`<a href="tel:${n.telefono}" class="btn-tel">📞</a>`:''}</div></div>`;
       c.appendChild(d);
     });

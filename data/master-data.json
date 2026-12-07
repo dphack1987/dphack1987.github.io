@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2026-07-07T12:00:00Z",
+  "lastUpdated": "2026-12-07T00:00:00Z",
   "municipios": [
     {
       "id": "armenia",
@@ -2341,7 +2341,7 @@
         "Degustación"
       ],
       "experiencias": [],
-      "precioRango": "Consultar",
+      "precioRango": "Desde $70.000",
       "telefono": "+57 310 830 3779",
       "whatsapp": "573108303779",
       "email": "luchorecuca@hotmail.com",
@@ -3519,7 +3519,7 @@
         "Habitaciones luxury"
       ],
       "experiencias": [],
-      "precioRango": "Consultar",
+      "precioRango": "Desde $580.000/noche",
       "telefono": "+57 310 575 2469",
       "whatsapp": "573105752469",
       "email": "",
@@ -3681,7 +3681,7 @@
           "detalle": "Hospedaje en auténtica casa típica cafetera con comodidades tradicionales, avistamiento de fauna y flora local."
         }
       ],
-      "precioRango": "Consultar",
+      "precioRango": "Desde $60.000",
       "telefono": "+57 312 298 668",
       "whatsapp": "57312298668",
       "email": "contacto@fincaelocasosalento.com",
