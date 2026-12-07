@@ -4,7 +4,7 @@
   <meta name="yandex-verification" content="0d8d2cf163dfa560" />
     <meta name="google-site-verification" content="_Li8khNNIuoHGxeUN4UQHtEExB_Fjy1NpEIn0292dcE" />
   <meta name="naver-site-verification" content="b6ab2590fd6ec109c2f6f585005116d136650f56" />
-  <title>Anúnciate en el Mapa Turístico del Quindío: Planes desde </title>
+  <title>Anúnciate en el Mapa Turístico del Quindío: Planes desde $0/mes</title>
   <meta name="description" content="Publica tu negocio turístico en el Mapa Turístico del Quindío. Aparece en el mapa interactivo y llega a miles de turistas. Sin comisiones.">
   <link rel="canonical" href="https://www.mapaturisticodelquindio.com/anunciate.html">
   <script type="application/ld+json">
@@ -245,30 +245,69 @@
       e.preventDefault();
       const form = e.target;
       const datos = {
-        nombre: document.getElementById('nombre').value,
+        nombre: document.getElementById('nombre').value.trim(),
         tipo: document.getElementById('tipo').value,
         municipio: document.getElementById('municipio').value,
         plan: document.getElementById('plan').value,
-        telefono: document.getElementById('telefono').value,
-        email: document.getElementById('email').value,
-        mensaje: document.getElementById('mensaje').value
+        telefono: document.getElementById('telefono').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        mensaje: document.getElementById('mensaje').value.trim()
       };
 
-      // Simulación de envío
       const btn = form.querySelector('.btn-submit');
       const originalText = btn.textContent;
-      btn.textContent = 'Enviando...';
       btn.disabled = true;
+      btn.textContent = 'Abriendo WhatsApp…';
 
-      setTimeout(() => {
-        btn.textContent = '¡Solicitud enviada!';
-        btn.style.background = '#059669';
-        alert(`¡Gracias ${datos.nombre}! Hemos recibido tu solicitud para el plan ${datos.plan}.\n\nTe contactaremos por WhatsApp al ${datos.telefono} para confirmar los detalles.`);
-        form.reset();
-        btn.textContent = originalText;
+      const lineas = [
+        '📣 SOLICITUD DE PUBLICIDAD — Mapa Turístico del Quindío',
+        '',
+        'Negocio: ' + datos.nombre,
+        'Tipo: ' + datos.tipo,
+        'Municipio: ' + datos.municipio,
+        'Plan: ' + datos.plan,
+        'WhatsApp: ' + datos.telefono,
+        'Email: ' + datos.email
+      ];
+      if (datos.mensaje) lineas.push('Mensaje: ' + datos.mensaje);
+      const texto = encodeURIComponent(lineas.join('\n'));
+      const email = encodeURIComponent('info@mapaturisticodelquindio.com');
+      const asunto = encodeURIComponent('Plan ' + datos.plan + ' — ' + datos.nombre);
+
+      // Canal 1: WhatsApp de ventas (configurable en ventas-config.js)
+      const wa = (window.MTQ_VENTAS_WHATSAPP || '').replace(/\D/g, '');
+
+      // Canal 2: correo (siempre disponible como respaldo)
+      const mailto = 'mailto:' + email + '?subject=' + asunto + '&body=' + texto;
+
+      if (wa) {
+        window.open('https://wa.me/' + wa + '?text=' + texto, '_blank', 'noopener');
+        btn.textContent = '¡WhatsApp abierto!';
+      } else {
+        window.location.href = mailto;
+        btn.textContent = '¡Correo abierto!';
+      }
+
+      // Resumen visible + copia al portapapeles (nada de alerts falsos)
+      let caja = document.getElementById('form-ok');
+      if (!caja) {
+        caja = document.createElement('div');
+        caja.id = 'form-ok';
+        caja.style.cssText = 'margin-top:16px;padding:16px 20px;border-radius:16px;background:#f0fdf4;border:1px solid rgba(5,150,105,.3);color:#064e3b;font-weight:600;line-height:1.6';
+        form.appendChild(caja);
+      }
+      caja.innerHTML = '✅ Solicitud lista para enviar. Se abrió ' +
+        (wa ? 'WhatsApp' : 'tu correo') +
+        '.<br><small style="font-weight:500;color:#6b7280">Si no se abrió, escríbenos a <a href="' + mailto + '" style="color:#047857">info@mapaturisticodelquindio.com</a> o copia estos datos.</small>';
+
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(lineas.join('\n')).catch(function () {});
+      }
+
+      setTimeout(function () {
         btn.disabled = false;
-        btn.style.background = '';
-      }, 1500);
+        btn.textContent = originalText;
+      }, 2500);
     }
   </script>
 

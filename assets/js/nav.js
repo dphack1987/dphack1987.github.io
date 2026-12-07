@@ -51,6 +51,14 @@
         <a href="${p}index.html" class="nav-logo">
           <img src="${p}assets/images/logo_mapa/logo.png" srcset="${p}assets/images/logo_mapa/logo@2x.png 2x" alt="Mapa Turístico del Quindío">
         </a>
+        <div class="site-search" role="search">
+          <input type="search" id="mtq-search" class="site-search-input"
+            placeholder="🔍 Buscar hoteles, atractivos, municipios..."
+            autocomplete="off" spellcheck="false"
+            aria-label="Buscar en el Mapa Turístico del Quindío"
+            aria-expanded="false" aria-controls="mtq-search-results">
+          <div class="site-search-results" id="mtq-search-results" role="listbox" hidden></div>
+        </div>
         <button class="nav-toggle" id="navToggle" aria-label="Menú">
           <span></span><span></span><span></span>
         </button>
@@ -65,7 +73,37 @@
       ${renderDrawerMenu()}
       
       <a href="${p}anunciate.html" style="font-weight:800;">📣 Anúnciate</a>
-    </div>`;
+    </div>
+    <style>
+      .site-search{position:relative;flex:1;max-width:420px;min-width:160px;margin:0 16px}
+      .site-search-input{width:100%;padding:11px 18px;border-radius:999px;border:1.5px solid rgba(5,150,105,.25);
+        background:rgba(240,253,244,.9);font-size:.92rem;font-family:'Inter',sans-serif;color:#064e3b;outline:none;
+        transition:border-color .25s,box-shadow .25s,background .25s}
+      .site-search-input::placeholder{color:#6b7280}
+      .site-search-input:focus{border-color:#059669;background:#fff;box-shadow:0 0 0 4px rgba(5,150,105,.15)}
+      .site-search-results{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border-radius:16px;
+        box-shadow:0 24px 60px rgba(6,78,59,.22);border:1px solid rgba(6,78,59,.08);max-height:65vh;overflow:auto;z-index:1200;padding:8px}
+      .site-search-results[hidden]{display:none}
+      .ss-item{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;cursor:pointer;text-decoration:none;color:inherit}
+      .ss-item:hover,.ss-item.is-active{background:linear-gradient(135deg,#f0fdf4,#ecfdf5)}
+      .ss-ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+        background:#ecfdf5;font-size:1.1rem;flex-shrink:0}
+      .ss-body{min-width:0;flex:1}
+      .ss-name{font-weight:700;font-size:.92rem;color:#064e3b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .ss-meta{font-size:.75rem;color:#6b7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .ss-price{font-size:.78rem;font-weight:800;color:#b45309;white-space:nowrap}
+      .ss-empty{padding:16px;text-align:center;color:#6b7280;font-size:.88rem}
+      .ss-tag{display:inline-block;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;
+        color:#047857;background:#d1fae5;border-radius:999px;padding:2px 8px;margin-right:6px}
+      @media (max-width:900px){
+        .site-search{margin:0 8px;max-width:none}
+        .site-search-input{padding:9px 14px;font-size:.85rem}
+      }
+      @media (max-width:600px){
+        .header-top{flex-wrap:wrap}
+        .site-search{order:3;flex-basis:100%;max-width:none;margin:0 0 10px}
+      }
+    </style>`;
 
   document.body.insertAdjacentHTML('afterbegin', html);
   document.body.style.paddingTop = 'var(--nav-h, 132px)';
@@ -97,4 +135,113 @@
 const configScript = document.createElement('script'); configScript.src = p + 'assets/js/don-chucho-config.js'; configScript.defer = true; document.body.appendChild(configScript);
 // load Don Chucho widget script if exists
 const script = document.createElement('script'); script.src = p + 'assets/js/don-chucho.js'; script.defer = true; document.body.appendChild(script);
+
+// ------------------------------
+// BUSCADOR GLOBAL (todo a la mano)
+// ------------------------------
+(function initSearch() {
+  const idxScript = document.createElement('script');
+  idxScript.src = p + 'assets/js/search-index.js';
+  idxScript.onload = mountSearch;
+  idxScript.onerror = mountSearch; // sin índice: buscador inofensivo
+  document.head.appendChild(idxScript);
+
+  const ICONS = { pag: '📄', mun: '🏙️', neg: '🏪' };
+  const TAGS = { pag: 'Guía', mun: 'Municipio', neg: 'Negocio' };
+
+  function normalize(s) {
+    return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function mountSearch() {
+    const input = document.getElementById('mtq-search');
+    const box = document.getElementById('mtq-search-results');
+    const index = window.MTQ_SEARCH_INDEX;
+    if (!input || !box || !Array.isArray(index) || !index.length) return;
+
+    let active = -1;
+    let current = [];
+
+    function score(item, q) {
+      const n = normalize(item.n);
+      const c = normalize(item.c);
+      if (n === q) return 0;
+      if (n.startsWith(q)) return 1;
+      if (n.includes(q)) return 2;
+      if (c.includes(q)) return 3;
+      if (normalize(item.d).includes(q)) return 4;
+      return -1;
+    }
+
+    function render(q) {
+      if (q.length < 2) { close(); return; }
+      current = index
+        .map((it) => ({ it, s: score(it, q) }))
+        .filter((r) => r.s >= 0)
+        .sort((a, b) => a.s - b.s)
+        .slice(0, 8)
+        .map((r) => r.it);
+
+      if (!current.length) {
+        box.innerHTML = '<div class="ss-empty">Sin resultados para "' + q.replace(/</g, '&lt;') + '"</div>';
+      } else {
+        box.innerHTML = current.map((it, i) => {
+          const meta = [TAGS[it.t] || '', it.c && it.c !== it.n ? it.c : '', it.m || ''].filter(Boolean).join(' · ');
+          const price = it.p ? '<span class="ss-price">' + it.p + '</span>' : '';
+          return '<a class="ss-item' + (i === active ? ' is-active' : '') + '" role="option" data-i="' + i + '" href="' + it.u + '">' +
+            '<span class="ss-ico">' + (ICONS[it.t] || '📍') + '</span>' +
+            '<span class="ss-body"><span class="ss-name">' + it.n + '</span>' +
+            '<span class="ss-meta">' + meta + '</span></span>' + price + '</a>';
+        }).join('');
+      }
+      box.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+
+    function close() {
+      box.hidden = true;
+      box.innerHTML = '';
+      active = -1;
+      current = [];
+      input.setAttribute('aria-expanded', 'false');
+    }
+
+    function move(step) {
+      if (!current.length) return;
+      active = (active + step + current.length) % current.length;
+      box.querySelectorAll('.ss-item').forEach((el, i) => el.classList.toggle('is-active', i === active));
+      const el = box.querySelector('.ss-item.is-active');
+      if (el) el.scrollIntoView({ block: 'nearest' });
+    }
+
+    input.addEventListener('input', () => { active = -1; render(normalize(input.value.trim())); });
+
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
+      else if (e.key === 'Enter') {
+        const el = active >= 0 ? box.querySelectorAll('.ss-item')[active] : box.querySelector('.ss-item');
+        if (el) { e.preventDefault(); window.location.href = el.getAttribute('href'); }
+      }
+      else if (e.key === 'Escape') { close(); input.blur(); }
+    });
+
+    input.addEventListener('focus', () => {
+      const q = normalize(input.value.trim());
+      if (q.length >= 2) render(q);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.site-search')) close();
+    });
+
+    // Atajo: "/" enfoca el buscador
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        e.preventDefault();
+        input.focus();
+      }
+    });
+  }
+})();
 })();
