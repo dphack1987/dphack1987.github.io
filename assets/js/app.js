@@ -212,6 +212,39 @@
   let mapLoaded = false;
   let mapIntersectionObserver = null;
 
+  // Iconos emoji por categoría del mapa
+  const MAP_EMOJI = {
+    'alojamiento': '🏨',
+    'sitio-turistico': '🎡',
+    'quindio-comercial': '🛍️',
+    'gastronomia': '🍽️',
+    'deporte': '⛰️',
+    'entretenimiento': '🎉',
+    'seguro': '🛡️',
+    'cafe': '☕',
+    'transporte': '🚌',
+    'agencia': '🎒',
+    'guia': '🧑‍🏫',
+    'artesanias': '🧺',
+    'municipio': '🏙️'
+  };
+
+  const MAP_CAT_LABEL = {
+    'alojamiento': 'Alojamiento',
+    'sitio-turistico': 'Atractivos',
+    'quindio-comercial': 'Comercio',
+    'gastronomia': 'Gastronomía',
+    'deporte': 'Aventura',
+    'entretenimiento': 'Entretenimiento',
+    'seguro': 'Seguros',
+    'cafe': 'Café',
+    'transporte': 'Transporte',
+    'agencia': 'Agencias',
+    'guia': 'Guías',
+    'artesanias': 'Artesanías',
+    'municipio': 'Municipios'
+  };
+
   function loadMapScripts() {
     if (mapLoaded) return;
 
@@ -240,68 +273,221 @@
     document.head.appendChild(leafletJS);
   }
 
+  function makePinIcon(emoji, isActive) {
+    return L.divIcon({
+      className: '',
+      html: `<div class="ev-pin${isActive ? ' is-active' : ''}"><span>${emoji}</span></div>`,
+      iconSize: [40, 40],
+      iconAnchor: [20, 36],
+      popupAnchor: [0, -34]
+    });
+  }
+
+  function buildPopupHtml(item, pageUrl) {
+    const cat = item.categoria || '';
+    const emoji = MAP_EMOJI[cat] || '📍';
+    const rating = item.rating && item.rating.valor
+      ? `<div class="ev-popup-rating">⭐ ${Number(item.rating.valor).toFixed(1)} <span class="rating-count">(${item.rating.cantidad || 0} reseñas)</span></div>`
+      : '';
+    const img = item.imagen
+      ? `<img class="ev-popup-img" src="${item.imagen}" alt="${item.nombre}" loading="lazy">`
+      : `<div class="ev-popup-img" style="display:flex;align-items:center;justify-content:center;font-size:44px;">${emoji}</div>`;
+
+    return `
+      ${img}
+      <div class="ev-popup-body">
+        <span class="ev-popup-cat">${emoji} ${MAP_CAT_LABEL[cat] || cat || 'Quindío'}</span>
+        <h3 class="ev-popup-title">${item.nombre}</h3>
+        ${rating}
+        <p class="ev-popup-desc">${item.descripcion || item.desc || ''}</p>
+        <div class="ev-popup-actions">
+          ${pageUrl ? `<a class="ev-btn-detail" href="${pageUrl}">Ver detalles</a>` : ''}
+          ${item.whatsapp ? `<a class="ev-btn-wa" href="${generateWhatsAppLink(item)}" target="_blank" rel="noopener">WhatsApp</a>` : ''}
+        </div>
+      </div>`;
+  }
+
   function initMap() {
     const mapElement = document.getElementById('mapa-interactivo');
-    if (!mapElement) return;
+    if (!mapElement || !window.L || typeof window.L.map !== 'function') return;
 
-    if (window.L && typeof window.L.map === 'function') {
-      const map = L.map('mapa-interactivo').setView([4.5339, -75.6811], 10); // Centrado en Armenia, Quindío
-      
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-      }).addTo(map);
-      
-      // Agregar marcadores de negocios desde datos.js
-      if (typeof NEGOCIOS !== 'undefined') {
-        const markers = [];
+    const map = L.map('mapa-interactivo', { scrollWheelZoom: false }).setView([4.5339, -75.6811], 9);
 
-        NEGOCIOS.forEach(biz => {
-          const lat = Number(biz.lat);
-          const lng = Number(biz.lng);
-          const hasValidCoords = Number.isFinite(lat) && Number.isFinite(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180;
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 18
+    }).addTo(map);
 
-          if (hasValidCoords) {
-            let iconOptions = {
-              iconSize: [32, 32],
-              iconAnchor: [16, 32],
-              popupAnchor: [0, -32],
-            };
-            
-            if (biz.imagen) {
-              iconOptions.iconUrl = biz.imagen;
-            }
-            
-            const customIcon = L.icon(iconOptions);
-            const marker = L.marker([lat, lng], { icon: customIcon }).addTo(map);
-            markers.push(marker);
-            
-            const negocioPageUrl = biz.slug ? `./negocios/${biz.slug}.html` : '#';
-            marker.bindPopup(`
-              <div style="min-width:240px; max-width:300px;">
-                ${biz.imagen ? `<img src="${biz.imagen}" alt="${biz.nombre}" style="width:100%; height:120px; object-fit:cover; border-radius:8px; margin-bottom:12px;">` : ''}
-                <h3 style="margin:0 0 8px;font-weight:800;color:#064e3b; font-size:18px;">${biz.nombre}</h3>
-                <p style="margin:0 0 12px;color:#6b7280; font-size:14px; line-height:1.4;">${biz.desc}</p>
-                <div style="display:flex; gap:8px; flex-wrap:wrap;">
-                  <a href="${negocioPageUrl}" style="display:inline-flex;align-items:center;gap:6px;background:#059669;color:#fff;padding:8px 14px;border-radius:50px;font-weight:700;text-decoration:none; font-size:14px;">🔗 Ver detalles</a>
-                  ${biz.whatsapp ? `<a href="${generateWhatsAppLink(biz)}" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:#25d366;color:#fff;padding:8px 14px;border-radius:50px;font-weight:700;text-decoration:none; font-size:14px;">💬 Contactar</a>` : ''}
-                </div>
-              </div>
-            `);
-          } else {
-            console.warn(`[Mapa] Coordenadas inválidas para ${biz.nombre || 'negocio sin nombre'}.`, biz);
-          }
-        });
+    // Fuente única: NEGOCIOS (60) + municipios del GeoJSON (13)
+    const points = [];
 
-        if (markers.length) {
-          const validCoords = markers.map(marker => marker.getLatLng());
-          const bounds = L.latLngBounds(validCoords);
-          if (bounds.isValid()) {
-            map.fitBounds(bounds.pad(0.2));
-          }
-          console.info(`[Mapa] ${markers.length} marcadores cargados desde ${NEGOCIOS.length} pautantes.`);
+    if (typeof NEGOCIOS !== 'undefined') {
+      NEGOCIOS.forEach(biz => {
+        const lat = Number(biz.lat);
+        const lng = Number(biz.lng);
+        if (Number.isFinite(lat) && Number.isFinite(lng) && Math.abs(lat) <= 90 && Math.abs(lng) <= 180) {
+          points.push({
+            lat, lng,
+            data: biz,
+            cat: biz.categoria || 'sitio-turistico',
+            pageUrl: biz.slug ? `./negocios/${biz.slug}.html` : ''
+          });
         }
-      }
+      });
     }
+
+    // Municipios y puntos extra desde GeoJSON (evita duplicados por nombre)
+    const seen = new Set(points.map(p => (p.data.nombre || '').toLowerCase().trim()));
+    fetch('/assets/js/map-data.geojson')
+      .then(r => r.ok ? r.json() : null)
+      .then(geo => {
+        if (!geo || !Array.isArray(geo.features)) return;
+        geo.features.forEach(f => {
+          const pr = f.properties || {};
+          const g = f.geometry;
+          if (!g || g.type !== 'Point') return;
+          const nombre = (pr.nombre || '').toLowerCase().trim();
+          if (!nombre || seen.has(nombre)) return;
+          seen.add(nombre);
+          points.push({
+            lat: Number(g.coordinates[1]),
+            lng: Number(g.coordinates[0]),
+            data: pr,
+            cat: pr.categoria || pr.tipo || 'municipio',
+            pageUrl: pr.municipioId ? `/municipios-del-quindio.html` : ''
+          });
+        });
+        renderMapPoints(map, points);
+      })
+      .catch(() => renderMapPoints(map, points));
+  }
+
+  function renderMapPoints(map, points) {
+    const mapElement = document.getElementById('mapa-interactivo');
+    // Agrupa por categoría para filtros
+    const byCat = {};
+    points.forEach(p => {
+      (byCat[p.cat] = byCat[p.cat] || []).push(p);
+    });
+
+    const layerGroups = {};
+    const allMarkers = [];
+    const validPoints = [];
+
+    Object.keys(byCat).forEach(cat => {
+      const group = L.layerGroup();
+      byCat[cat].forEach(p => {
+        if (!Number.isFinite(p.lat) || !Number.isFinite(p.lng)) return;
+        validPoints.push(p);
+        const emoji = MAP_EMOJI[cat] || '📍';
+        const marker = L.marker([p.lat, p.lng], { icon: makePinIcon(emoji, false), riseOnHover: true });
+        marker.bindPopup(buildPopupHtml(p.data, p.pageUrl), { maxWidth: 300, minWidth: 260 });
+        marker.on('popupopen', () => {
+          const el = marker.getElement && marker.getElement();
+          if (el) { const pin = el.querySelector('.ev-pin'); if (pin) pin.classList.add('is-active'); }
+        });
+        marker.on('popupclose', () => {
+          const el = marker.getElement && marker.getElement();
+          if (el) { const pin = el.querySelector('.ev-pin'); if (pin) pin.classList.remove('is-active'); }
+        });
+        marker.addTo(group);
+        allMarkers.push(marker);
+      });
+      layerGroups[cat] = group;
+      group.addTo(map);
+    });
+
+    // Encuadre
+    if (validPoints.length) {
+      const bounds = L.latLngBounds(validPoints.map(p => [p.lat, p.lng]));
+      if (bounds.isValid()) map.fitBounds(bounds.pad(0.15));
+    }
+
+    // Barra de filtros flotante
+    const wrap = mapElement.closest('.mapa-frame-wrap') || mapElement.parentElement;
+    let filtersBar = document.getElementById('map-filters');
+    if (!filtersBar && wrap) {
+      filtersBar = document.createElement('div');
+      filtersBar.id = 'map-filters';
+      filtersBar.className = 'map-filters';
+      filtersBar.setAttribute('role', 'group');
+      filtersBar.setAttribute('aria-label', 'Filtrar puntos del mapa');
+      wrap.style.position = wrap.style.position || 'relative';
+      wrap.appendChild(filtersBar);
+    }
+
+    let counter = document.getElementById('map-counter');
+    if (!counter && wrap) {
+      counter = document.createElement('div');
+      counter.id = 'map-counter';
+      counter.className = 'map-counter';
+      wrap.appendChild(counter);
+    }
+
+    const updateCounter = (n) => {
+      if (counter) counter.textContent = `${n} lugares en el mapa`;
+    };
+    updateCounter(validPoints.length);
+
+    if (filtersBar) {
+      const cats = Object.keys(byCat).sort((a, b) => byCat[b].length - byCat[a].length);
+      const frag = document.createDocumentFragment();
+
+      const makeChip = (cat, label, emoji, count) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'map-chip active';
+        btn.dataset.cat = cat;
+        btn.innerHTML = `${emoji} <span class="chip-label-full">${label}</span> <span class="chip-count">${count}</span>`;
+        btn.setAttribute('aria-pressed', 'true');
+        btn.addEventListener('click', () => {
+          const isActive = btn.classList.toggle('active');
+          btn.setAttribute('aria-pressed', String(isActive));
+          if (isActive) {
+            map.addLayer(layerGroups[cat]);
+          } else {
+            map.removeLayer(layerGroups[cat]);
+          }
+          const visible = Object.keys(layerGroups)
+            .filter(c => map.hasLayer(layerGroups[c]))
+            .reduce((sum, c) => sum + byCat[c].length, 0);
+          updateCounter(visible);
+        });
+        return btn;
+      };
+
+      // Chip "Todo"
+      const all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'map-chip active';
+      all.innerHTML = `✨ <span class="chip-label-full">Todo</span> <span class="chip-count">${validPoints.length}</span>`;
+      all.setAttribute('aria-pressed', 'true');
+      all.addEventListener('click', () => {
+        const turnOn = !all.classList.contains('active');
+        all.classList.toggle('active', turnOn);
+        all.setAttribute('aria-pressed', String(turnOn));
+        filtersBar.querySelectorAll('.map-chip[data-cat]').forEach(chip => {
+          chip.classList.toggle('active', turnOn);
+          chip.setAttribute('aria-pressed', String(turnOn));
+          const cat = chip.dataset.cat;
+          if (turnOn) map.addLayer(layerGroups[cat]);
+          else map.removeLayer(layerGroups[cat]);
+        });
+        updateCounter(turnOn ? validPoints.length : 0);
+      });
+      frag.appendChild(all);
+
+      cats.forEach(cat => {
+        const emoji = MAP_EMOJI[cat] || '📍';
+        const label = MAP_CAT_LABEL[cat] || cat;
+        frag.appendChild(makeChip(cat, label, emoji, byCat[cat].length));
+      });
+
+      filtersBar.innerHTML = '';
+      filtersBar.appendChild(frag);
+    }
+
+    console.info(`[Mapa] ${validPoints.length} puntos en ${Object.keys(byCat).length} categorías.`);
   }
 
   function initMapObserver() {
@@ -325,6 +511,35 @@
 
     mapElement.addEventListener('mouseenter', loadMapScripts, { once: true });
     mapElement.addEventListener('touchstart', loadMapScripts, { once: true });
+  }
+
+  // ------------------------------
+  // REVEAL AL HACER SCROLL (secciones)
+  // ------------------------------
+  function initEvReveal() {
+    const targets = document.querySelectorAll(
+      '.sec-head, .cat-card, .dest-card, .mapa-frame-wrap, .pautas-grid, .hero-stats, .category-card'
+    );
+    if (!targets.length) return;
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) {
+      targets.forEach(t => t.classList.add('is-visible'));
+      return;
+    }
+
+    targets.forEach(t => t.classList.add('ev-reveal'));
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -60px 0px', threshold: 0.08 });
+
+    targets.forEach(t => io.observe(t));
   }
 
 
@@ -380,5 +595,6 @@
     initTransporte();
     initMapObserver();
     initBuscador();
+    initEvReveal();
   });
 })();
