@@ -26,6 +26,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/evolution.css">
@@ -86,6 +90,40 @@
       }
     ]
   }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Mapa Turístico del Quindío",
+    "url": "https://www.mapaturisticodelquindio.com",
+    "logo": "https://www.mapaturisticodelquindio.com/apple-touch-icon.png",
+    "description": "Directorio turístico interactivo del Quindío: 13 municipios, 60+ negocios con reserva directa por WhatsApp, sin comisiones.",
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Quindío, Colombia",
+      "geo": { "@type": "GeoShape", "geoCircle": { "@type": "GeoCircle", "center": { "@type": "GeoCoordinates", "latitude": 4.5338, "longitude": -75.6811 }, "radius": 50000 } }
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Reservas y atención al turista",
+      "availableLanguage": ["es", "en"],
+      "areaServed": "CO"
+    },
+    "sameAs": [
+      "https://www.facebook.com/mapaturisticodelquindio",
+      "https://www.instagram.com/mapaturisticodelquindio"
+    ]
+  }
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('/sw.js').catch(function (e) {
+          console.warn('[SW] registro fallido:', e && e.message);
+        });
+      });
+    }
   </script>
 </head>
 <body>
@@ -615,6 +653,8 @@
       });
     }
   </script>
+  <script src="/assets/js/don-chucho-config.js"></script>
+  <script src="/assets/js/don-chucho.js"></script>
 </body>
 </html>
 
