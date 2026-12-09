@@ -49,7 +49,7 @@
     <div class="site-header">
       <div class="header-top">
         <a href="${p}index.html" class="nav-logo">
-          <img src="${p}assets/images/logo_mapa/logo.png" srcset="${p}assets/images/logo_mapa/logo@2x.png 2x" alt="Mapa Turístico del Quindío">
+          <img src="${p}assets/images/logo_mapa/logo.webp" srcset="${p}assets/images/logo_mapa/logo@2x.webp 2x" alt="Mapa Turístico del Quindío">
         </a>
         <div class="site-search" role="search">
           <input type="search" id="mtq-search" class="site-search-input"

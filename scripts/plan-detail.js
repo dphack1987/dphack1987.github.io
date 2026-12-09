@@ -3,12 +3,12 @@ import '/scripts/planes.js';
 const PHONE = window.PlanesConfig?.whatsapp || '573174426044';
 
 const PLAN_IMAGES = {
-  'plan-express-quindio': '/planes_turisticos/planes_turisticos_transporte_especial/plan_1_especial.png',
-  'plan-cafe-y-paisajes': '/planes_turisticos/planes_turisticos_transporte_especial/plan_2_especial.png',
-  'plan-fin-de-semana-quindio': '/planes_turisticos/planes_turisticos_transporte_especial/plan_3_especial.png',
-  'plan-taxi-urbano': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_1_taxi.png',
-  'plan-taxi-rural': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_2_taxi.png',
-  'plan-taxi-experiencia': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_3_taxi.png'
+  'plan-express-quindio': '/planes_turisticos/planes_turisticos_transporte_especial/plan_1_especial.webp',
+  'plan-cafe-y-paisajes': '/planes_turisticos/planes_turisticos_transporte_especial/plan_2_especial.webp',
+  'plan-fin-de-semana-quindio': '/planes_turisticos/planes_turisticos_transporte_especial/plan_3_especial.webp',
+  'plan-taxi-urbano': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_1_taxi.webp',
+  'plan-taxi-rural': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_2_taxi.webp',
+  'plan-taxi-experiencia': '/planes_turisticos/planes_turisticos_transporte_taxi/plan_3_taxi.webp'
 };
 
 const PLAN_TITLES = {
@@ -63,7 +63,7 @@ function fetchPriceData(){
 }
 
 function renderGallery(gallery, planSlug){
-  const img = PLAN_IMAGES[planSlug] || '/planes_turisticos/planes_turisticos_transporte_especial/plan_1_especial.png';
+  const img = PLAN_IMAGES[planSlug] || '/planes_turisticos/planes_turisticos_transporte_especial/plan_1_especial.webp';
   gallery.innerHTML = `<img src="${img}" alt="Imagen del plan" loading="lazy">`;
 }
 

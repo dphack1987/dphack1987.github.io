@@ -1,13 +1,13 @@
 // Lista generada de imágenes publicitarias de fincas
 const HERO_SLIDES = [
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.png",
-  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.png"
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
+  "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
 ];
 
 // Hero Slider Functionality

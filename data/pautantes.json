@@ -19,7 +19,7 @@
     "telefono": "+57 316 446 9365",
     "whatsapp": "573164469365",
     "maps": "https://maps.google.com/?q=Café+La+Terraza+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.png",
+    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -64,7 +64,7 @@
     "telefono": "+57 311 711 3473",
     "whatsapp": "573117113473",
     "maps": "https://maps.google.com/?q=Café+Sensorial+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.png",
+    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -110,7 +110,7 @@
     "telefono": "+57 317 439 3457",
     "whatsapp": "573174393457",
     "maps": "https://maps.google.com/?q=Cafeína+Coffee+Shop+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.png",
+    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -180,11 +180,11 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "./pautantes/finca_la_abundancia/3.jpeg",
+    "imagen": "./pautantes/finca_la_abundancia/3.webp",
     "logo": "",
     "multimedia": {
       "fotos": [
-        "./pautantes/finca_la_abundancia/3.jpeg",
+        "./pautantes/finca_la_abundancia/3.webp",
         "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
         "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
         "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
@@ -215,12 +215,12 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.png",
-    "logo": "./pautantes/hotel-lumina/logo_hotel_lumina.png",
+    "imagen": "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+    "logo": "./pautantes/hotel-lumina/logo_hotel_lumina.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.png",
-        "./pautantes/hotel-lumina/logo_hotel_lumina.png"
+        "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+        "./pautantes/hotel-lumina/logo_hotel_lumina.webp"
       ],
       "videos": []
     },
@@ -249,10 +249,10 @@
     "whatsapp": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/hotel-palta/logo_palta_hotel.png",
+    "logo": "./pautantes/hotel-palta/logo_palta_hotel.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hotel-palta/logo_palta_hotel.png"
+        "./pautantes/hotel-palta/logo_palta_hotel.webp"
       ],
       "videos": []
     },
@@ -281,10 +281,10 @@
     "whatsapp": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/lumina_hotel/logo_lumina_hotel.png",
+    "logo": "./pautantes/lumina_hotel/logo_lumina_hotel.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/lumina_hotel/logo_lumina_hotel.png"
+        "./pautantes/lumina_hotel/logo_lumina_hotel.webp"
       ],
       "videos": []
     },
@@ -313,10 +313,10 @@
     "whatsapp": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/mirador-encanto/logo_mirador_encanto.png",
+    "logo": "./pautantes/mirador-encanto/logo_mirador_encanto.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/mirador-encanto/logo_mirador_encanto.png"
+        "./pautantes/mirador-encanto/logo_mirador_encanto.webp"
       ],
       "videos": []
     },
@@ -345,10 +345,10 @@
     "whatsapp": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.png",
+    "logo": "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.png"
+        "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
       ],
       "videos": []
     },
@@ -411,7 +411,7 @@
     "telefono": "+57 300 000 0103",
     "whatsapp": "5730000000103",
     "maps": "https://maps.google.com/?q=Queso+%26+Café+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.png",
+    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -481,15 +481,15 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "./pautantes/turismo_panaca/foto_turismo_1.png",
-    "logo": "./pautantes/turismo_panaca/logo_turismo_panaca.png",
+    "imagen": "./pautantes/turismo_panaca/foto_turismo_1.webp",
+    "logo": "./pautantes/turismo_panaca/logo_turismo_panaca.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/turismo_panaca/foto_turismo_1.png",
-        "./pautantes/turismo_panaca/foto_turismo_2.png",
-        "./pautantes/turismo_panaca/foto_turismo_3.png",
-        "./pautantes/turismo_panaca/foto_turismo_4.png",
-        "./pautantes/turismo_panaca/logo_turismo_panaca.png"
+        "./pautantes/turismo_panaca/foto_turismo_1.webp",
+        "./pautantes/turismo_panaca/foto_turismo_2.webp",
+        "./pautantes/turismo_panaca/foto_turismo_3.webp",
+        "./pautantes/turismo_panaca/foto_turismo_4.webp",
+        "./pautantes/turismo_panaca/logo_turismo_panaca.webp"
       ],
       "videos": []
     },
@@ -520,7 +520,7 @@
     "telefono": "+57 311 701 1653",
     "whatsapp": "573117011653",
     "maps": "https://maps.google.com/?q=Anatolia+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/anatolia.png",
+    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -567,7 +567,7 @@
     "telefono": "+57 317 442 6044",
     "whatsapp": "573174426044",
     "maps": "https://maps.google.com/?q=Reserva+Natural+Cascadas+de+Río+Verde+Cordoba",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -611,7 +611,7 @@
     "telefono": "+57 314 562 1785",
     "whatsapp": "573145621785",
     "maps": "https://maps.google.com/?q=Classic+Arepa+Town+Fast+Food+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/arepa_town.png",
+    "imagen": "./pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -658,11 +658,11 @@
     "whatsapp": "5730000000099",
     "maps": "https://soleden.co",
     "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png",
-    "logo": "./pautantes/complejo-soleden/logo_comfenalco_quindio.png",
+    "logo": "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/complejo-soleden/logo_comfenalco_quindio.png",
-        "./pautantes/complejo-soleden/logo_hotel_barranqueros.png"
+        "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+        "./pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
       ],
       "videos": []
     },
@@ -703,7 +703,7 @@
     "telefono": "+57 302 347 8080",
     "whatsapp": "573023478080",
     "maps": "https://maps.google.com/?q=Dos+Cielos+Boutique+de+Licores+Armenia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.png",
+    "imagen": "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -748,7 +748,7 @@
     "telefono": "+57 310 396 7951",
     "whatsapp": "573103967951",
     "maps": "https://www.calarca.net/ecoparquepenasblancas",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -792,7 +792,7 @@
     "telefono": "+57 317 112 9239",
     "whatsapp": "573171129239",
     "maps": "https://www.laberintomilcaminos.com",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -836,7 +836,7 @@
     "telefono": "+57 320 955 5062",
     "whatsapp": "573209555062",
     "maps": "https://maps.google.com/?q=Finca+Las+Flores+Genova",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -924,7 +924,7 @@
     "telefono": "+57 322 839 1293",
     "whatsapp": "573228391293",
     "maps": "https://maps.google.com/?q=John+Chewing+Food+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.png",
+    "imagen": "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -968,7 +968,7 @@
     "telefono": "+57 316 480 5446",
     "whatsapp": "573164805446",
     "maps": "https://maps.google.com/?q=La+Feria+del+Plátano+Armenia",
-    "imagen": "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.png",
+    "imagen": "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1011,7 +1011,7 @@
     "telefono": "+57 310 214 7135",
     "whatsapp": "573102147135",
     "maps": "https://maps.google.com/?q=La+Fogata+Express+Circasia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.png",
+    "imagen": "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1056,7 +1056,7 @@
     "telefono": "+57 312 248 0291",
     "whatsapp": "573122480291",
     "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/la_fogata.png",
+    "imagen": "./pautas_publicitarias/Cocteles_licores/la_fogata.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1101,7 +1101,7 @@
     "telefono": "+57 311 389 4646",
     "whatsapp": "573113894646",
     "maps": "https://www.granjamamalulu.com",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1144,7 +1144,7 @@
     "telefono": "+57 304 245 1420",
     "whatsapp": "573042451420",
     "maps": "https://maps.google.com/?q=MostRicos+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/mostricos.png",
+    "imagen": "./pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1234,7 +1234,7 @@
     "telefono": "+57 300 000 0102",
     "whatsapp": "5730000000102",
     "maps": "https://maps.google.com/?q=Reina+Querida+Armenia",
-    "imagen": "./pautas_publicitarias/postres_y_dulces/reina__querida.png",
+    "imagen": "./pautas_publicitarias/postres_y_dulces/reina__querida.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1278,7 +1278,7 @@
     "telefono": "+57 318 601 1957",
     "whatsapp": "573186011957",
     "maps": "https://maps.google.com/?q=Restaurante+Magangué+Altavista+Armenia",
-    "imagen": "./pautas_publicitarias/comida_de_mar/restaurante_magangue.png",
+    "imagen": "./pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1322,7 +1322,7 @@
     "telefono": "+57 321 407 7605",
     "whatsapp": "573214077605",
     "maps": "https://maps.google.com/?q=SánDukes+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.png",
+    "imagen": "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1366,7 +1366,7 @@
     "telefono": "+57 310 398 3619",
     "whatsapp": "573103983619",
     "maps": "https://maps.google.com/?q=Artesanías+Turrón+y+Café+Armenia",
-    "imagen": "./pautas_publicitarias/artesanias/artesanias_turronycafe.png",
+    "imagen": "./pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1406,7 +1406,7 @@
     "telefono": "+57 301 204 2819",
     "whatsapp": "573012042819",
     "maps": "https://maps.google.com/?q=Buen+Vuelo+Tours+Armenia",
-    "imagen": "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.png",
+    "imagen": "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1445,7 +1445,7 @@
     "telefono": "+57 316 402 6653",
     "whatsapp": "573164026653",
     "maps": "https://maps.google.com/?q=Camino+al+Fútbol+Armenia",
-    "imagen": "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.png",
+    "imagen": "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1492,7 +1492,7 @@
     "telefono": "+57 304 610 2606",
     "whatsapp": "573046102606",
     "maps": "https://maps.google.com/?q=Centro+Comercial+SanSur+Armenia",
-    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.png",
+    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1533,7 +1533,7 @@
     "telefono": "+57 320 617 8498",
     "whatsapp": "573206178498",
     "maps": "https://maps.google.com/?q=Cerámicas+El+Alfarero+Circasia",
-    "imagen": "./pautas_publicitarias/artesanias/ceramicas_alfarero.jpg",
+    "imagen": "./pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1573,7 +1573,7 @@
     "telefono": "+57 315 486 1761",
     "whatsapp": "573154861761",
     "maps": "https://maps.google.com/?q=Confia+Seguros+Armenia",
-    "imagen": "./pautas_publicitarias/seguros/seguros_confia.png",
+    "imagen": "./pautas_publicitarias/seguros/seguros_confia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1615,7 +1615,7 @@
     "telefono": "+57 300 000 0025",
     "whatsapp": "5730000000025",
     "maps": "https://maps.google.com/?q=Diana+Seguros+Armenia",
-    "imagen": "./assets/images/decoraciones/2151973988.jpg",
+    "imagen": "./assets/images/decoraciones/2151973988.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1656,7 +1656,7 @@
     "telefono": "+57 302 215 3132",
     "whatsapp": "573022153132",
     "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_joselu.png",
+    "imagen": "./pautas_publicitarias/Transportes/transportes_joselu.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1697,7 +1697,7 @@
     "telefono": "+57 321 899 5839",
     "whatsapp": "573218995839",
     "maps": "https://maps.google.com/?q=Juan+Arrubla+Armenia",
-    "imagen": "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.png",
+    "imagen": "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1736,7 +1736,7 @@
     "telefono": "+57 311 704 3170",
     "whatsapp": "573117043170",
     "maps": "https://maps.google.com/?q=Mocca+Aventura+y+Café",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_mocca.png",
+    "imagen": "./pautas_publicitarias/Transportes/transportes_mocca.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1776,7 +1776,7 @@
     "telefono": "+57 313 683 3186",
     "whatsapp": "573136833186",
     "maps": "https://maps.google.com/?q=Orquesta+Quinta+Base+Armenia",
-    "imagen": "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.png",
+    "imagen": "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1817,7 +1817,7 @@
     "telefono": "+57 311 542 2222",
     "whatsapp": "573115422222",
     "maps": "https://maps.google.com/?q=Radio+Taxi+del+Quindío",
-    "imagen": "./pautas_publicitarias/Transportes/radio_taxi.png",
+    "imagen": "./pautas_publicitarias/Transportes/radio_taxi.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1859,7 +1859,7 @@
     "telefono": "+57 300 590 8383",
     "whatsapp": "573005908383",
     "maps": "https://www.unioncafetera.com",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_union_cafetera.png",
+    "imagen": "./pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1906,7 +1906,7 @@
     "telefono": "+57 300 000 0101",
     "whatsapp": "5730000000101",
     "maps": "https://www.unicentrodearmenia.com",
-    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.png",
+    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -1947,16 +1947,16 @@
     "telefono": "+57 310 575 2469",
     "whatsapp": "573105752469",
     "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.png",
-    "logo": "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+    "logo": "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/alma-nativa-hotel-campestre/foto_casa.png",
-        "./pautantes/alma-nativa-hotel-campestre/foto_comedor.png",
-        "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.png",
-        "./pautantes/alma-nativa-hotel-campestre/foto_piscina.png",
-        "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.png",
-        "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.png"
+        "./pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+        "./pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+        "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+        "./pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+        "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
+        "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
       ],
       "videos": []
     },
@@ -1998,7 +1998,7 @@
     "telefono": "+57 315 699 9060",
     "whatsapp": "573156999060",
     "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2062,11 +2062,11 @@
     "telefono": "+57 312 298 668",
     "whatsapp": "57312298668",
     "maps": "https://maps.google.com/?q=Finca+El+Ocaso+Salento",
-    "imagen": "./pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.png",
-    "logo": "./pautantes/finca-cafetera-el-ocaso/logo_ocaso.png",
+    "imagen": "./pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
+    "logo": "./pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
     "multimedia": {
       "fotos": [
-        "foto_casa_ocaso.png"
+        "foto_casa_ocaso.webp"
       ],
       "videos": [
         "https://www.youtube.com/watch?v=uE5cEDRVIhA"
@@ -2113,11 +2113,11 @@
     "telefono": "+57 320 683 4432",
     "whatsapp": "573206834432",
     "maps": "https://maps.google.com/?q=Hacienda+Moraleja+Calarca",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.png",
-    "logo": "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+    "logo": "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.png"
+        "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
       ],
       "videos": []
     },
@@ -2160,7 +2160,7 @@
     "telefono": "+57 311 418 7558",
     "whatsapp": "573114187558",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2205,7 +2205,7 @@
     "telefono": "+57 320 256 8458",
     "whatsapp": "573202568458",
     "maps": "https://maps.google.com/?q=Hotel+Delirio+Campestre+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2250,7 +2250,7 @@
     "telefono": "+57 317 647 1482",
     "whatsapp": "573176471482",
     "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.png",
+    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2295,7 +2295,7 @@
     "telefono": "+57 310 831 4719",
     "whatsapp": "573108314719",
     "maps": "https://maps.google.com/?q=Hotel+San+Jerónimo+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.png",
+    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2342,7 +2342,7 @@
     "telefono": "+57 320 770 7079",
     "whatsapp": "573207707079",
     "maps": "https://maps.google.com/?q=Isa+Victory+Hotel+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.png",
+    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2390,7 +2390,7 @@
     "telefono": "+57 312 328 1021",
     "whatsapp": "573123281021",
     "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
@@ -2435,7 +2435,7 @@
     "telefono": "+57 313 732 1433",
     "whatsapp": "573137321433",
     "maps": "https://maps.google.com/?q=Linaje+Salvaje+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.png",
+    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],

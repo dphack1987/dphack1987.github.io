@@ -27,7 +27,7 @@ function generateOrganizationSchema() {
     "@type": "Organization",
     "name": "Mapa Turístico del Quindío",
     "url": "https://www.mapaturisticodelquindio.com",
-    "logo": "https://www.mapaturisticodelquindio.com/assets/images/logo.png",
+    "logo": "https://www.mapaturisticodelquindio.com/assets/images/logo.webp",
     "description": "Directorio turístico completo del Quindío con hoteles, restaurantes, y atractivos",
     "sameAs": [
       "https://www.facebook.com/mapaturisticodelquindio",

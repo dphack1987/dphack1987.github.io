@@ -594,7 +594,7 @@ const TEMPLATES = {
   </section>
 
   <footer class="footer">
-    <img src="../assets/images/logo_mapa/logo.png" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <img src="../assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
     <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
   <script src="../assets/js/app.js"></script>
@@ -1087,7 +1087,7 @@ const TEMPLATES = {
     ${generarSeccionNegociosCercanos(negocio, municipio)}
   </div>
   <footer class="footer">
-    <img src="../assets/images/logo_mapa/logo.png" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <img src="../assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
     <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
   <script src="../assets/js/app.js"></script>

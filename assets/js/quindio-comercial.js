@@ -8,19 +8,19 @@ function resolveAssetPath(src) {
 const commercialHeroItems = [
   {
     type: 'image',
-    src: resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/anatolia.png'),
+    src: resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp'),
     title: 'Cafés especiales y ambiente local',
     subtitle: 'Descubre el mejor café del Quindío con servicio directo por WhatsApp.'
   },
   {
     type: 'image',
-    src: resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_fogon.png'),
+    src: resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_fogon.webp'),
     title: 'Sabores típicos con historia',
     subtitle: 'Platos, postres y rutas gastronómicas para turistas exigentes.'
   },
   {
     type: 'image',
-    src: resolveAssetPath('./pautas_publicitarias/artesanias/artesanias_turronycafe.png'),
+    src: resolveAssetPath('./pautas_publicitarias/artesanias/artesanias_turronycafe.webp'),
     title: 'Tiendas artesanales vibrantes',
     subtitle: 'Lleva un recuerdo auténtico de la región.'
   }
@@ -31,36 +31,36 @@ const commercialStories = [
     id: 'story-1',
     title: 'Menú estrella',
     subtitle: 'Sabores del Quindío',
-    image: resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.png'),
+    image: resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp'),
     content: '<p>Conoce el menú que más piden los turistas: platos típicos, café artesanal y postres caseros.</p>',
     media: [
-      resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.png'),
-      resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.png'),
-      resolveAssetPath('./pautas_publicitarias/postres_y_dulces/reina__querida.png')
+      resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp'),
+      resolveAssetPath('./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp'),
+      resolveAssetPath('./pautas_publicitarias/postres_y_dulces/reina__querida.webp')
     ]
   },
   {
     id: 'story-2',
     title: 'Ambiente ideal',
     subtitle: 'Café y confort',
-    image: resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.png'),
+    image: resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp'),
     content: '<p>Ambientes creados para encuentros, trabajo remoto y después de un paseo turístico.</p>',
     media: [
-      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.png'),
-      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.png'),
-      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.png')
+      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp'),
+      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp'),
+      resolveAssetPath('./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp')
     ]
   },
   {
     id: 'story-3',
     title: 'Compras rápidas',
     subtitle: 'Productos locales',
-    image: resolveAssetPath('./pautas_publicitarias/artesanias/ceramicas_alfarero.jpg'),
+    image: resolveAssetPath('./pautas_publicitarias/artesanias/ceramicas_alfarero.webp'),
     content: '<p>Encuentra ropa, artesanías y regalos en tiendas que atienden por reserva o WhatsApp.</p>',
     media: [
-      resolveAssetPath('./pautas_publicitarias/artesanias/ceramicas_alfarero.jpg'),
-      resolveAssetPath('./pautas_publicitarias/artesanias/artesanias_turronycafe.png'),
-      resolveAssetPath('./pautas_publicitarias/Centros Comerciales/centro_comercial_unicentro.png')
+      resolveAssetPath('./pautas_publicitarias/artesanias/ceramicas_alfarero.webp'),
+      resolveAssetPath('./pautas_publicitarias/artesanias/artesanias_turronycafe.webp'),
+      resolveAssetPath('./pautas_publicitarias/Centros Comerciales/centro_comercial_unicentro.webp')
     ]
   }
 ];

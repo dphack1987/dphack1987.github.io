@@ -121,7 +121,7 @@
     "descripcion": "Parque diseñado para viajar, aprender y compartir experiencias de agricultura y emprendimiento rural.",
     "ubicacion": "Montenegro, Quindío",
     "website": "www.panaca.co",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/panaca.png"
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/panaca.webp"
   },
   {
     "id": "turismo-panaca",
@@ -131,7 +131,7 @@
     "ubicacion": "Quimbaya, Quindío",
     "telefono": "+57 317 442 6044",
     "whatsapp": "573174426044",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/panaca.png"
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/panaca.webp"
   },
   {
     "id": "finca-la-abundancia",
@@ -141,6 +141,6 @@
     "ubicacion": "Salento, Quindío",
     "telefono": "+57 312 8415370",
     "whatsapp": "573128415370",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/finca_la_abundancia.png"
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/finca_la_abundancia.webp"
   }
 ]
