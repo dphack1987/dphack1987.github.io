@@ -2583,7 +2583,7 @@ const NEGOCIOS = [
     "categoria": "artesanias",
     "tipo": "Artesanía",
     "municipioId": "Circasia",
-    "descripcion": "Puesto de alfarería en el Centro Artesanal Plaza de Bolívar, Circasia.",
+    "descripcion": "Taller de alfarería en Circasia: modela tu propia vasija en arcilla y llévate un recuerdo hecho por tus manos, arte y cultura del Quindío.",
     "descripcionLong": "Puesto de alfarería en el Centro Artesanal Plaza de Bolívar, Circasia.",
     "direccion": "Centro Artesanal Plaza de Bolívar, Circasia - Quindío",
     "servicios": [
@@ -2638,7 +2638,7 @@ const NEGOCIOS = [
       ]
     },
     "transporte": [],
-    "desc": "Puesto de alfarería en el Centro Artesanal Plaza de Bolívar, Circasia.",
+    "desc": "Taller de alfarería en Circasia: modela tu propia vasija en arcilla y llévate un recuerdo hecho por tus manos, arte y cultura del Quindío.",
     "municipio": "Circasia"
   },
   {
