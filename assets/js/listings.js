@@ -27,7 +27,7 @@
       telefono: item.telefono || (item.telefonos && item.telefonos[0]) || item.contacto || '',
       whatsapp: item.whatsapp || item.whatsApp || '',
       maps: item.maps || item.website || '',
-      imagen: item.imagen || item.imagenes || item.image || './assets/images/decoraciones/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg',
+      imagen: item.imagen || item.imagenes || item.image || './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp',
       nivel: item.nivel || 'estandar'
     };
   }

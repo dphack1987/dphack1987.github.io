@@ -2347,14 +2347,14 @@
       "email": "luchorecuca@hotmail.com",
       "url": "www.recuca.com",
       "maps": "https://maps.google.com/?q=Recuca+Calarca",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/recuca.png",
+      "imagen": "./assets/images/paisajes/48159.webp",
       "logo": "",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/recuca.png"
+        "./assets/images/paisajes/48159.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [

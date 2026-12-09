@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#059669">
   <meta property="og:title" content="Mapa Turístico del Quindío 2026: Guía, Rutas y Sitios Web">
   <meta property="og:description" content="Descubre el Quindío como nunca antes: mapas interactivos, 70+ hoteles y fincas con reserva directa por WhatsApp. Sin comisiones, sin intermediarios.">
-  <meta property="og:image" content="https://www.mapaturisticodelquindio.com/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg">
+  <meta property="og:image" content="https://www.mapaturisticodelquindio.com/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp">
   <meta property="og:url" content="https://www.mapaturisticodelquindio.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
@@ -21,7 +21,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mapa Turístico del Quindío 2026">
   <meta name="twitter:description" content="Mapas interactivos, hoteles, fincas y turismo en el Quindío. Reserva directa por WhatsApp.">
-  <meta name="twitter:image" content="https://www.mapaturisticodelquindio.com/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg">
+  <meta name="twitter:image" content="https://www.mapaturisticodelquindio.com/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -130,7 +130,7 @@
   <script src="/assets/js/nav.js"></script>
 
   <section class="hero" id="inicio">
-    <div class="hero-bg" style="background-image:url('/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg')"></div>
+    <div class="hero-bg" style="background-image:url('/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp')"></div>
     <div class="hero-overlay"></div>
     <div class="hero-decor"></div>
     <div class="hero-inner">
@@ -216,6 +216,7 @@
         <a href="https://mapa-circasia-digital-2.vercel.app/" target="_blank" rel="noopener" class="mapa-link">🗺️ Mapa Circasia 2025</a>
         <a href="https://mapa-calarca-2026.vercel.app/" target="_blank" rel="noopener" class="mapa-link">🗺️ Mapa Calarcá 2026</a>
         <a href="https://www.salentoalamano.com" target="_blank" rel="noopener" class="mapa-link">🗺️ Salento a Mano</a>
+        <button type="button" class="mapa-link mapa-qr-btn" data-qr-share data-qr-url="https://www.mapaturisticodelquindio.com/#mapa" id="map-qr-btn">📱 Compartir mapa por QR</button>
       </div>
     </div>
   </section>
@@ -225,7 +226,7 @@
       <div class="paisaje-item" style="grid-column:span 2"><img src="/assets/images/paisajes/48159.webp" alt="Paisaje Quindío" loading="lazy"></div>
       <div class="paisaje-item"><img src="/assets/images/paisajes/10834.webp" alt="Paisaje Quindío" loading="lazy"></div>
       <div class="paisaje-item"><img src="/assets/images/paisajes/56855.webp" alt="Paisaje Quindío" loading="lazy"></div>
-      <div class="paisaje-item"><img src="/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg" alt="Paisaje Quindío" loading="lazy"></div>
+      <div class="paisaje-item"><img src="/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp" alt="Paisaje Quindío" loading="lazy"></div>
       <div class="paisaje-item"><img src="/assets/images/117a1a_605549e7c9c74700b15b8335584a6348f000.webp" alt="Paisaje Quindío" loading="lazy"></div>
       <div class="paisaje-item"><img src="/assets/images/5860.webp" alt="Paisaje Quindío" loading="lazy"></div>
     </div>
@@ -419,7 +420,7 @@
   </section>
 
   <div class="decor-strip" style="height:120px">
-    <img src="/assets/images/decoraciones/8940221_4042826.jpg" alt="Decoración" loading="lazy">
+    <img src="/assets/images/decoraciones/8940221_4042181.webp" alt="Decoración" loading="lazy">
   </div>
 
   <section class="pautas-section">
@@ -436,7 +437,7 @@
           <img src="/assets/images/qr-mapa-turistico-elegante.png" alt="QR elegante para acceder al Mapa Turístico del Quindío" style="width:180px;height:180px;border-radius:20px;display:block;margin:0 auto;border:2px solid rgba(5,150,105,0.16);box-shadow:0 10px 24px rgba(5,150,105,0.12);">
           <p style="margin:10px 0 0;color:#6b7280;font-size:0.95rem;">Escanea y entra al portal en segundos</p>
           <button id="share-qr-btn" type="button" style="margin-top:12px;background:#059669;color:white;border:none;border-radius:999px;padding:10px 14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;">
-            📤 Compartir QR
+            📱 Generar QR para compartir
           </button>
         </div>
       </div>
@@ -514,6 +515,24 @@
     <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
 
+  <!-- Modal QR dinámico -->
+  <div id="qr-modal" class="qr-modal" hidden>
+    <div class="qr-modal-card" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+      <button type="button" class="qr-modal-close" id="qr-modal-close" aria-label="Cerrar">×</button>
+      <h3 id="qr-modal-title">📱 Compartir por QR</h3>
+      <p class="qr-modal-sub">Código generado en tu dispositivo · gratis e ilimitado</p>
+      <div id="qr-modal-canvas" class="qr-code-box"></div>
+      <input id="qr-modal-url" class="qr-url-input" readonly aria-label="Enlace para compartir">
+      <div class="qr-actions">
+        <button type="button" id="qr-download" class="qr-btn qr-btn-primary">⬇️ Descargar PNG</button>
+        <button type="button" id="qr-copy" class="qr-btn">📋 Copiar enlace</button>
+        <button type="button" id="qr-native" class="qr-btn" hidden>📤 Compartir</button>
+      </div>
+      <p id="qr-modal-status" class="qr-status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="/assets/js/qrcode.js"></script>
   <script src="/assets/js/geolocation-content.js"></script>
   <script src="/assets/js/datos.js"></script>
   <script src="/assets/js/map-data.geojson" type="application/geo+json"></script>

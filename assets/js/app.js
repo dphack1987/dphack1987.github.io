@@ -80,43 +80,129 @@
 
 
   // ------------------------------
-  // COMPARTIR ACCESO DEL QR
+  // QR DINÁMICO: generar, descargar, compartir (100% cliente, sin API)
   // ------------------------------
   function initQrShare() {
-    const shareBtn = document.getElementById('share-qr-btn');
-    if (!shareBtn) return;
+    const modal = document.getElementById('qr-modal');
+    if (!modal) return;
 
-    const shareUrl = window.location.href;
+    const box = document.getElementById('qr-modal-canvas');
+    const urlInput = document.getElementById('qr-modal-url');
+    const downloadBtn = document.getElementById('qr-download');
+    const copyBtn = document.getElementById('qr-copy');
+    const nativeBtn = document.getElementById('qr-native');
+    const closeBtn = document.getElementById('qr-modal-close');
+    const statusEl = document.getElementById('qr-modal-status');
+    let currentUrl = '';
+    let currentDataUrl = '';
 
-    shareBtn.addEventListener('click', async () => {
-      const shareData = {
-        title: 'Mapa Turístico del Quindío',
-        text: 'Escanea este QR o abre este enlace para entrar al Mapa Turístico del Quindío.',
-        url: shareUrl
-      };
-
-      try {
-        if (navigator.share) {
-          await navigator.share(shareData);
-          shareBtn.textContent = '✅ Compartido';
-        } else if (navigator.clipboard?.writeText) {
-          await navigator.clipboard.writeText(shareUrl);
-          shareBtn.textContent = '✅ Enlace copiado';
-        } else {
-          window.prompt('Copia este enlace para compartirlo:', shareUrl);
-          shareBtn.textContent = '📤 Compartir QR';
-        }
-      } catch (error) {
-        if (error?.name !== 'AbortError') {
-          console.error('No se pudo compartir el QR:', error);
-          shareBtn.textContent = '⚠️ Intenta de nuevo';
-        }
-      } finally {
-        setTimeout(() => {
-          shareBtn.textContent = '📤 Compartir QR';
-        }, 1800);
+    function renderQr(url) {
+      currentUrl = url;
+      if (urlInput) urlInput.value = url;
+      if (typeof qrcode !== 'function') {
+        if (box) box.innerHTML = '<p class="qr-err">Generador no disponible</p>';
+        return;
       }
+      try {
+        const qr = qrcode(0, 'M');
+        qr.addData(url);
+        qr.make();
+        if (box) box.innerHTML = qr.createSvgTag(6, 4);
+        currentDataUrl = qr.createDataURL(8, 4);
+        if (nativeBtn) nativeBtn.hidden = !navigator.share;
+        if (statusEl) statusEl.textContent = '';
+      } catch (err) {
+        if (box) box.innerHTML = '<p class="qr-err">No se pudo generar el QR</p>';
+        console.error('QR error:', err);
+      }
+    }
+
+    function openModal(url) {
+      renderQr(url);
+      modal.hidden = false;
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('[data-qr-share], #share-qr-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const url = btn.getAttribute('data-qr-url') || window.location.href;
+        openModal(url);
+      });
     });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+
+    if (downloadBtn) {
+      downloadBtn.addEventListener('click', () => {
+        const svgEl = box ? box.querySelector('svg') : null;
+        if (!svgEl) return;
+        const size = 512;
+        const svgStr = new XMLSerializer().serializeToString(svgEl);
+        const blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+        const src = URL.createObjectURL(blob);
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, size, size);
+          ctx.drawImage(img, 0, 0, size, size);
+          URL.revokeObjectURL(src);
+          const a = document.createElement('a');
+          a.href = canvas.toDataURL('image/png');
+          a.download = 'qr-mapa-turistico-quindio.png';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          if (statusEl) statusEl.textContent = '✅ PNG descargado';
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(src);
+          if (statusEl) statusEl.textContent = '⚠️ No se pudo generar el PNG';
+        };
+        img.src = src;
+      });
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(currentUrl);
+          if (statusEl) statusEl.textContent = '✅ Enlace copiado';
+          copyBtn.textContent = '✅ Copiado';
+          setTimeout(() => { copyBtn.textContent = '📋 Copiar enlace'; }, 1800);
+        } catch (_) {
+          if (urlInput) { urlInput.focus(); urlInput.select(); }
+          if (statusEl) statusEl.textContent = 'Copia el enlace manualmente';
+        }
+      });
+    }
+
+    if (nativeBtn) {
+      nativeBtn.addEventListener('click', async () => {
+        try {
+          await navigator.share({
+            title: 'Mapa Turístico del Quindío',
+            text: 'Escanea este QR o abre el enlace para ver el mapa turístico del Quindío.',
+            url: currentUrl
+          });
+          if (statusEl) statusEl.textContent = '✅ Compartido';
+        } catch (err) {
+          if (err && err.name !== 'AbortError' && statusEl) statusEl.textContent = '⚠️ No se pudo compartir';
+        }
+      });
+    }
   }
 
 

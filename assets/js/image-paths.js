@@ -1,5 +1,5 @@
 (function () {
-  const PLACEHOLDER = './assets/images/decoraciones/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg';
+  const PLACEHOLDER = './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp';
 
   const PATH_FIXES = {
     './pautas/p1.png': './assets/images/decoraciones/2149015443.webp',
@@ -36,7 +36,7 @@
     './pautas_circasia/pauta5.png': './assets/images/paisajes/48159.webp',
     './pautas_circasia/pauta6.png': './assets/images/paisajes/56855.webp',
     './pautas_circasia/pauta7.png': './assets/images/paisajes/10834.webp',
-    './pautas_circasia/pauta8.png': './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg',
+    './pautas_circasia/pauta8.png': './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp',
     './pautas_publicitarias/Alquiler_de_fincas/casa_campestre_lacosecha.webp': './pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp',
     './pautas_publicitarias/Alquiler_de_fincas/finca_cafetera_el_ocaso.webp': './pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp',
     './pautas_publicitarias/Alquiler_de_fincas/hotel_cafe_cafe_campestre.webp': './pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp',
