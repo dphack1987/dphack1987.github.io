@@ -1251,7 +1251,7 @@ const NEGOCIOS = [
     "email": "",
     "url": "soleden.co",
     "maps": "https://soleden.co",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
     "logo": "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
     "multimedia": {
       "fotos": [
@@ -1591,14 +1591,14 @@ const NEGOCIOS = [
     "email": "comunicaciones@jardinbotanicoquindio.org",
     "url": "",
     "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png",
+    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+      "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [

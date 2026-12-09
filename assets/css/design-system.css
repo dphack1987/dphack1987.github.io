@@ -1,0 +1,648 @@
+/* ============================================================
+   MAPA TURÍSTICO DEL QUINDÍO — DESIGN SYSTEM v1
+   Tokens + tipografía + componentes base.
+   Orden de carga: main.css → design-system.css → evolution.css
+   evolution.css gana en el home; este archivo da la base
+   a todas las páginas que lo carguen.
+   ============================================================ */
+
+:root {
+  /* --- Color: marca --- */
+  --ds-brand-50: #ecfdf5;
+  --ds-brand-100: #d1fae5;
+  --ds-brand-200: #a7f3d0;
+  --ds-brand-300: #6ee7b7;
+  --ds-brand-400: #34d399;
+  --ds-brand-500: #10b981;
+  --ds-brand-600: #059669;
+  --ds-brand-700: #047857;
+  --ds-brand-800: #065f46;
+  --ds-brand-900: #064e3b;
+  --ds-brand-950: #022c22;
+
+  /* --- Color: acento / sol --- */
+  --ds-accent-300: #fcd34d;
+  --ds-accent-400: #fbbf24;
+  --ds-accent-500: #f59e0b;
+  --ds-accent-600: #d97706;
+
+  /* --- Color: tierra / arcilla (artesanía) --- */
+  --ds-clay-100: #ffedd5;
+  --ds-clay-500: #c2410c;
+  --ds-clay-700: #9a3412;
+  --ds-clay-900: #7c2d12;
+
+  /* --- Color: neutros --- */
+  --ds-ink: #0f172a;
+  --ds-ink-2: #1e293b;
+  --ds-muted: #64748b;
+  --ds-muted-2: #94a3b8;
+  --ds-line: #e2e8f0;
+  --ds-line-soft: rgba(15, 23, 42, 0.08);
+  --ds-surface: #ffffff;
+  --ds-surface-2: #f8fafc;
+  --ds-surface-3: #f1f5f9;
+  --ds-overlay: rgba(2, 44, 34, 0.72);
+
+  /* --- Color: semántico --- */
+  --ds-wa: #25d366;
+  --ds-wa-dark: #1ebe5d;
+  --ds-danger: #dc2626;
+
+  /* --- Gradientes --- */
+  --ds-grad-brand: linear-gradient(135deg, #064e3b 0%, #059669 55%, #10b981 100%);
+  --ds-grad-sun: linear-gradient(135deg, #064e3b 0%, #059669 40%, #f59e0b 100%);
+  --ds-grad-soft: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 50%, #ecfeff 100%);
+  --ds-grad-clay: linear-gradient(145deg, #fff7ed 0%, #ffedd5 45%, #fed7aa 100%);
+
+  /* --- Tipografía --- */
+  --ds-font-display: 'Poppins', system-ui, -apple-system, sans-serif;
+  --ds-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --ds-fs-xs: 0.78rem;
+  --ds-fs-sm: 0.875rem;
+  --ds-fs-base: 1rem;
+  --ds-fs-md: 1.0625rem;
+  --ds-fs-lg: clamp(1.15rem, 1.6vw, 1.3rem);
+  --ds-fs-xl: clamp(1.35rem, 2.4vw, 1.75rem);
+  --ds-fs-2xl: clamp(1.7rem, 3.6vw, 2.5rem);
+  --ds-fs-3xl: clamp(2.1rem, 5vw, 3.25rem);
+  --ds-lh-tight: 1.12;
+  --ds-lh-snug: 1.35;
+  --ds-lh-body: 1.7;
+
+  /* --- Espaciado --- */
+  --ds-sp-1: 4px;
+  --ds-sp-2: 8px;
+  --ds-sp-3: 12px;
+  --ds-sp-4: 16px;
+  --ds-sp-5: 24px;
+  --ds-sp-6: 32px;
+  --ds-sp-7: 48px;
+  --ds-sp-8: 64px;
+  --ds-section-y: clamp(48px, 7vw, 80px);
+  --ds-container: 1120px;
+  --ds-container-narrow: 900px;
+
+  /* --- Radios --- */
+  --ds-r-sm: 10px;
+  --ds-r-md: 16px;
+  --ds-r-lg: 24px;
+  --ds-r-xl: 32px;
+  --ds-r-pill: 999px;
+
+  /* --- Sombras --- */
+  --ds-sh-sm: 0 2px 10px rgba(6, 78, 59, 0.07);
+  --ds-sh-md: 0 10px 32px rgba(6, 78, 59, 0.10);
+  --ds-sh-lg: 0 24px 64px rgba(6, 78, 59, 0.16);
+  --ds-sh-brand: 0 12px 32px rgba(5, 150, 105, 0.28);
+  --ds-sh-wa: 0 10px 28px rgba(37, 211, 102, 0.35);
+
+  /* --- Motion --- */
+  --ds-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ds-dur: 0.35s;
+
+  /* --- Z --- */
+  --ds-z-nav: 900;
+  --ds-z-modal: 10000;
+
+  /* --- Glass --- */
+  --ds-glass: rgba(255, 255, 255, 0.78);
+  --ds-glass-line: rgba(255, 255, 255, 0.55);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--ds-font-body);
+  color: var(--ds-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ds-brand-500);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   TIPOGRAFÍA
+   ============================================================ */
+
+.ds-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ds-font-display);
+  font-size: var(--ds-fs-xs);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--ds-brand-600);
+  background: rgba(5, 150, 105, 0.1);
+  border: 1px solid rgba(5, 150, 105, 0.28);
+  border-radius: var(--ds-r-pill);
+  padding: 7px 18px;
+  margin: 0 0 var(--ds-sp-4);
+  backdrop-filter: blur(8px);
+}
+
+.ds-eyebrow--gold {
+  color: #92400e;
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.ds-eyebrow--light {
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.16);
+  border-color: rgba(251, 191, 36, 0.45);
+}
+
+.ds-title {
+  font-family: var(--ds-font-display);
+  font-weight: 900;
+  font-size: var(--ds-fs-2xl);
+  letter-spacing: -1.2px;
+  line-height: var(--ds-lh-tight);
+  color: var(--ds-brand-900);
+  margin: 0 0 var(--ds-sp-3);
+  text-wrap: balance;
+}
+
+.ds-title em {
+  font-style: normal;
+  background: linear-gradient(120deg, var(--ds-brand-600), var(--ds-accent-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ds-title--light {
+  color: #fff;
+}
+
+.ds-title--light em {
+  background: linear-gradient(120deg, #6ee7b7, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ds-lead {
+  font-size: var(--ds-fs-lg);
+  line-height: var(--ds-lh-body);
+  color: var(--ds-muted);
+  max-width: 640px;
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.ds-lead--light {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.ds-lead--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.ds-title--center {
+  text-align: center;
+}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+
+.ds-section {
+  padding: var(--ds-section-y) var(--ds-sp-5);
+  position: relative;
+}
+
+.ds-section--soft {
+  background: var(--ds-grad-soft);
+}
+
+.ds-section--tint {
+  background: var(--ds-brand-50);
+}
+
+.ds-section--dark {
+  background: var(--ds-brand-950);
+  color: #fff;
+}
+
+.ds-container {
+  max-width: var(--ds-container);
+  margin: 0 auto;
+}
+
+.ds-container--narrow {
+  max-width: var(--ds-container-narrow);
+}
+
+.ds-head {
+  text-align: center;
+  margin-bottom: var(--ds-sp-7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ds-grid {
+  display: grid;
+  gap: var(--ds-sp-5);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+.ds-grid--cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+/* ============================================================
+   BOTONES
+   ============================================================ */
+
+.ds-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: var(--ds-fs-sm);
+  line-height: 1;
+  padding: 14px 26px;
+  border-radius: var(--ds-r-pill);
+  border: 2px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--ds-dur) var(--ds-ease),
+    box-shadow var(--ds-dur) var(--ds-ease),
+    background var(--ds-dur) var(--ds-ease);
+  min-height: 48px;
+}
+
+.ds-btn:hover {
+  transform: translateY(-2px);
+}
+
+.ds-btn:active {
+  transform: translateY(0);
+}
+
+.ds-btn--primary {
+  background: var(--ds-grad-brand);
+  color: #fff;
+  box-shadow: var(--ds-sh-brand);
+}
+
+.ds-btn--primary:hover {
+  box-shadow: 0 16px 40px rgba(5, 150, 105, 0.36);
+}
+
+.ds-btn--accent {
+  background: linear-gradient(135deg, var(--ds-accent-500), var(--ds-accent-400));
+  color: #1a0a00;
+  box-shadow: 0 12px 28px rgba(245, 158, 11, 0.35);
+}
+
+.ds-btn--wa {
+  background: var(--ds-wa);
+  color: #fff;
+  box-shadow: var(--ds-sh-wa);
+}
+
+.ds-btn--wa:hover {
+  background: var(--ds-wa-dark);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.45);
+}
+
+.ds-btn--outline {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.ds-btn--outline:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.ds-btn--ghost {
+  background: #fff;
+  color: var(--ds-brand-800);
+  border-color: var(--ds-brand-200);
+  box-shadow: var(--ds-sh-sm);
+}
+
+.ds-btn--ghost:hover {
+  border-color: var(--ds-brand-500);
+  box-shadow: var(--ds-sh-md);
+}
+
+.ds-btn--lg {
+  padding: 17px 36px;
+  font-size: var(--ds-fs-base);
+}
+
+.ds-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-sp-3);
+}
+
+.ds-btn-row--center {
+  justify-content: center;
+}
+
+/* ============================================================
+   CHIPS
+   ============================================================ */
+
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ds-font-display);
+  font-size: var(--ds-fs-xs);
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: var(--ds-r-pill);
+  background: var(--ds-brand-100);
+  color: var(--ds-brand-800);
+  border: 1px solid var(--ds-brand-200);
+}
+
+.ds-chip--gold {
+  background: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.ds-chip--light {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--ds-clay-700);
+  border-color: rgba(194, 65, 12, 0.2);
+}
+
+/* ============================================================
+   TARJETAS
+   ============================================================ */
+
+.ds-card {
+  background: var(--ds-surface);
+  border-radius: var(--ds-r-lg);
+  border: 1px solid var(--ds-line-soft);
+  box-shadow: var(--ds-sh-md);
+  overflow: hidden;
+  transition: transform var(--ds-dur) var(--ds-ease),
+    box-shadow var(--ds-dur) var(--ds-ease);
+}
+
+.ds-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--ds-sh-lg);
+}
+
+.ds-card__media {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ds-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-card__body {
+  padding: var(--ds-sp-5);
+}
+
+.ds-card__body h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ds-brand-900);
+  margin: 0 0 var(--ds-sp-2);
+}
+
+.ds-card__body p {
+  color: var(--ds-muted);
+  font-size: var(--ds-fs-sm);
+  line-height: 1.65;
+  margin: 0 0 var(--ds-sp-4);
+}
+
+.ds-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: var(--ds-fs-sm);
+  color: var(--ds-brand-700);
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: var(--ds-r-pill);
+  background: var(--ds-brand-50);
+  border: 1px solid var(--ds-brand-200);
+  transition: background var(--ds-dur) var(--ds-ease),
+    transform var(--ds-dur) var(--ds-ease);
+}
+
+.ds-card__link:hover {
+  background: var(--ds-brand-600);
+  color: #fff;
+  border-color: var(--ds-brand-600);
+  transform: translateX(4px);
+}
+
+/* Gradientes de tarjeta por categoría */
+.ds-card__media--cafe { background: linear-gradient(135deg, #8b4513, #a0522d); }
+.ds-card__media--aventura { background: linear-gradient(135deg, #1e3a8a, #3b82f6); }
+.ds-card__media--guia { background: var(--ds-grad-brand); }
+.ds-card__media--finca { background: linear-gradient(135deg, #2d5a27, #4a7c59); }
+.ds-card__media--gastro { background: linear-gradient(135deg, #c0392b, #e74c3c); }
+.ds-card__media--agencia { background: linear-gradient(135deg, #5b21b6, #8b5cf6); }
+
+/* ============================================================
+   PANEL / GLASS
+   ============================================================ */
+
+.ds-panel {
+  background: var(--ds-surface);
+  border-radius: var(--ds-r-lg);
+  border: 1px solid var(--ds-line-soft);
+  box-shadow: var(--ds-sh-md);
+  padding: clamp(24px, 4vw, 40px);
+}
+
+.ds-panel--soft {
+  background: var(--ds-grad-soft);
+  border-color: rgba(5, 150, 105, 0.16);
+  box-shadow: 0 10px 35px rgba(5, 150, 105, 0.08);
+}
+
+.ds-glass {
+  background: var(--ds-glass);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--ds-glass-line);
+}
+
+/* ============================================================
+   STATS
+   ============================================================ */
+
+.ds-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-sp-3);
+}
+
+.ds-stat {
+  background: var(--ds-glass);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  border: 1px solid var(--ds-glass-line);
+  border-radius: 18px;
+  padding: 14px 20px;
+  min-width: 110px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.ds-stat__num {
+  font-family: var(--ds-font-display);
+  font-weight: 900;
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  line-height: 1.1;
+  color: var(--ds-brand-700);
+  letter-spacing: -0.5px;
+}
+
+.ds-stat__label {
+  font-size: var(--ds-fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--ds-muted);
+  margin-top: 4px;
+}
+
+.ds-stat--gold .ds-stat__num { color: var(--ds-accent-600); }
+
+/* ============================================================
+   FORMULARIOS LIGEROS
+   ============================================================ */
+
+.ds-field label {
+  display: block;
+  font-family: var(--ds-font-display);
+  font-size: var(--ds-fs-sm);
+  font-weight: 700;
+  color: var(--ds-brand-900);
+  margin-bottom: 6px;
+}
+
+.ds-field input,
+.ds-field select,
+.ds-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1.5px solid var(--ds-line);
+  border-radius: var(--ds-r-sm);
+  padding: 12px 14px;
+  font-size: var(--ds-fs-base);
+  font-family: var(--ds-font-body);
+  background: #fff;
+  color: var(--ds-ink);
+  transition: border-color var(--ds-dur) var(--ds-ease),
+    box-shadow var(--ds-dur) var(--ds-ease);
+}
+
+.ds-field input:focus,
+.ds-field select:focus,
+.ds-field textarea:focus {
+  outline: none;
+  border-color: var(--ds-brand-500);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15);
+}
+
+/* ============================================================
+   UTILIDADES
+   ============================================================ */
+
+.ds-mt-4 { margin-top: var(--ds-sp-4); }
+.ds-mt-5 { margin-top: var(--ds-sp-5); }
+.ds-mt-6 { margin-top: var(--ds-sp-6); }
+.ds-mb-0 { margin-bottom: 0 !important; }
+.ds-center { text-align: center; }
+.ds-hidden { display: none !important; }
+
+/* Filtros de preferencias (itinerario) */
+.ds-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.ds-filter-chip {
+  padding: 16px 22px;
+  border: 2px solid var(--ds-brand-600);
+  border-radius: var(--ds-r-md);
+  background: #fff;
+  color: var(--ds-brand-600);
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: var(--ds-fs-sm);
+  cursor: pointer;
+  transition: background var(--ds-dur) var(--ds-ease),
+    color var(--ds-dur) var(--ds-ease),
+    transform var(--ds-dur) var(--ds-ease),
+    box-shadow var(--ds-dur) var(--ds-ease);
+}
+
+.ds-filter-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ds-sh-sm);
+}
+
+/* El JS del itinerario pinta inline background/color; estas reglas
+   refuerzan el estado activo sin pisar ese script */
+.ds-filter-chip[style*="background: rgb(5, 150, 105)"],
+.ds-filter-chip[style*="background:#059669"] {
+  box-shadow: var(--ds-sh-brand);
+}
+
+@media (max-width: 640px) {
+  .ds-btn-row .ds-btn {
+    width: 100%;
+  }
+  .ds-stats {
+    width: 100%;
+  }
+  .ds-stat {
+    flex: 1 1 calc(50% - 12px);
+    min-width: 0;
+  }
+}

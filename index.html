@@ -32,6 +32,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/design-system.css">
   <link rel="stylesheet" href="/assets/css/evolution.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
   <script type="application/ld+json">
@@ -135,19 +136,19 @@
     <div class="hero-decor"></div>
     <div class="hero-inner">
       <div class="hero-text">
-        <div class="hero-badge">🌿 El Mapa Turístico del Quindío</div>
-        <h1 class="hero-title">El Mapa Turístico<br><em>del Quindío</em><br>La Guía Oficial 2026</h1>
-        <p class="hero-desc">Descubre alojamientos, sitios turísticos, gastronomía y transporte sin intermediarios en el Eje Cafetero. Más de 70 negocios del Quindío listos para atender tu viaje.</p>
+        <span class="ds-eyebrow ds-eyebrow--light">🌿 Guía oficial 2026 · Eje Cafetero</span>
+        <h1 class="hero-title">Todo el Quindío<br><em>a tu alcance</em></h1>
+        <p class="hero-desc">Mapas interactivos, 70+ negocios con reserva directa por WhatsApp y cero comisiones. Alojamientos, atractivos, gastronomía y transporte en un solo lugar.</p>
         <div class="hero-btns">
-          <a href="/alojamientos.html" class="btn-hero">🏨 Reservar hospedaje</a>
+          <a href="#mapa" class="btn-hero">🗺️ Explorar el mapa</a>
+          <a href="/alojamientos.html" class="btn-hero-outline">🏨 Reservar hospedaje</a>
           <a href="/empresas-de-transporte.html" class="btn-hero-outline">🚍 Solicitar transporte</a>
-          <a href="/mapa-del-quindio.html" class="btn-hero-outline">🗺️ Ver Mapas Turisticos</a>
         </div>
         <div class="hero-stats">
           <div class="hero-stat"><div class="hero-stat-num">70+</div><div class="hero-stat-label">Anunciantes directos</div></div>
           <div class="hero-stat"><div class="hero-stat-num">0%</div><div class="hero-stat-label">Comisiones</div></div>
           <div class="hero-stat"><div class="hero-stat-num">24/7</div><div class="hero-stat-label">WhatsApp directo</div></div>
-          <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Reserve seguro</div></div>
+          <div class="hero-stat"><div class="hero-stat-num">13</div><div class="hero-stat-label">Municipios</div></div>
         </div>
       </div>
       <div class="hero-img-wrap">
@@ -177,25 +178,25 @@
   </section>
 
   <!-- Motor de Ruta Inteligente -->
-  <section style="padding: 64px 24px; background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);">
-    <div style="max-width: 1000px; margin: 0 auto;">
-      <div style="text-align: center; margin-bottom: 40px;">
-        <div style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 20px; background: rgba(5,150,105,0.1); border: 1px solid rgba(5,150,105,0.3); border-radius: 50px; color: #059669; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px; backdrop-filter: blur(10px);">🤖 Personaliza tu experiencia</div>
-        <h2 style="font-family: 'Poppins',sans-serif; font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 900; color: #064e3b; letter-spacing: -1px; margin-bottom: 12px; line-height: 1.1;">Crea tu Itinerario Ideal</h2>
-        <p style="color: #6b7280; font-size: 1.15rem; max-width: 600px; margin: 0 auto; line-height: 1.8;">Selecciona tus preferencias y filtra los negocios que se ajusten a tu estilo de viaje</p>
+  <section class="ds-section ds-section--soft">
+    <div class="ds-container ds-container--narrow">
+      <div class="ds-head">
+        <span class="ds-eyebrow">🤖 Personaliza tu experiencia</span>
+        <h2 class="ds-title ds-title--center">Crea tu <em>itinerario ideal</em></h2>
+        <p class="ds-lead ds-lead--center">Selecciona tus preferencias y filtra los negocios que se ajusten a tu estilo de viaje.</p>
       </div>
-      <div style="background: white; border-radius: 24px; padding: 40px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);">
-        <div id="preferencias-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-bottom: 24px;">
-          <button class="filtro-btn" data-filter="cafe" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">☕ Café</button>
-          <button class="filtro-btn" data-filter="aventura" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">🧗 Aventura</button>
-          <button class="filtro-btn" data-filter="mascotas" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">🐶 Mascotas</button>
-          <button class="filtro-btn" data-filter="gastronomia" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">🍽️ Gastronomía</button>
-          <button class="filtro-btn" data-filter="relax" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">🧘 Relax</button>
-          <button class="filtro-btn" data-filter="familia" style="padding: 16px 24px; border: 2px solid #059669; border-radius: 16px; background: white; color: #059669; font-weight: 700; cursor: pointer; transition: all 0.3s;">👨‍👩‍👧‍👦 Familia</button>
+      <div class="ds-panel">
+        <div id="preferencias-container" class="ds-filter-grid">
+          <button class="filtro-btn ds-filter-chip" data-filter="cafe">☕ Café</button>
+          <button class="filtro-btn ds-filter-chip" data-filter="aventura">🧗 Aventura</button>
+          <button class="filtro-btn ds-filter-chip" data-filter="mascotas">🐶 Mascotas</button>
+          <button class="filtro-btn ds-filter-chip" data-filter="gastronomia">🍽️ Gastronomía</button>
+          <button class="filtro-btn ds-filter-chip" data-filter="relax">🧘 Relax</button>
+          <button class="filtro-btn ds-filter-chip" data-filter="familia">👨‍👩‍👧‍👦 Familia</button>
         </div>
-        <div style="display: flex; gap: 12px;">
-          <button id="generar-itinerario-btn" style="flex: 2; padding: 14px; background: linear-gradient(135deg, #059669 0%, #10b981 100%); color: white; font-size: 16px; font-weight: 700; border: none; border-radius: 12px; cursor: pointer; transition: all 0.3s; box-shadow: 0 4px 15px rgba(5,150,105,0.3);">Generar mi itinerario ideal</button>
-          <button id="limpiar-filtros-btn" style="flex: 1; padding: 14px; background: transparent; color: #6b7280; font-size: 16px; font-weight: 600; border: 1px dashed #d1d5db; border-radius: 12px; cursor: pointer; transition: all 0.3s;">Limpiar</button>
+        <div class="ds-btn-row ds-mt-5">
+          <button id="generar-itinerario-btn" class="ds-btn ds-btn--primary" style="flex:2">✨ Generar mi itinerario ideal</button>
+          <button id="limpiar-filtros-btn" class="ds-btn ds-btn--ghost" style="flex:1">Limpiar</button>
         </div>
       </div>
     </div>
@@ -232,36 +233,38 @@
     </div>
   </div>
 
-  <section style="padding:0;position:relative;overflow:hidden">
-    <div style="background:linear-gradient(135deg,#064e3b 0%,#059669 40%,#f59e0b 100%);padding:56px 32px;text-align:center;position:relative;overflow:hidden">
+  <section class="ds-section" style="padding:0;position:relative;overflow:hidden">
+    <div style="background:var(--ds-grad-sun);padding:clamp(48px,6vw,72px) 24px;text-align:center;position:relative;overflow:hidden">
       <div style="position:absolute;inset:0;background:url('/assets/images/decoraciones/9081966_4092826.webp') center/cover;opacity:.12"></div>
       <div style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0,rgba(255,255,255,.03) 1px,transparent 1px,transparent 20px)"></div>
       <div style="position:relative;z-index:1;max-width:900px;margin:0 auto">
-        <div style="display:inline-flex;align-items:center;gap:8px;padding:7px 20px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:50px;color:#fbbf24;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:20px;backdrop-filter:blur(10px)">📢 Oportunidad comercial</div>
-        <h2 style="font-family:'Poppins',sans-serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;color:white;letter-spacing:-1px;margin-bottom:16px;line-height:1.1">¿Tu negocio llega a<br><span style="background:linear-gradient(135deg,#6ee7b7,#fbbf24);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">miles de turistas?</span></h2>
-        <p style="font-size:1.15rem;color:rgba(255,255,255,.9);max-width:620px;margin:0 auto 36px;line-height:1.8">Publica tu empresa en el <strong style="color:#fbbf24">Mapa Turístico del Quindío</strong> y aparece frente a los turistas que visitan el Eje Cafetero cada mes. Sin comisiones, contacto directo por WhatsApp.</p>
-        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:36px">
-          <div style="text-align:center"><div style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:900;color:#fbbf24">70+</div><div style="font-size:.78rem;color:rgba(255,255,255,.7);font-weight:600;text-transform:uppercase;letter-spacing:1px">Anunciantes activos</div></div>
-          <div style="text-align:center"><div style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:900;color:#6ee7b7">3</div><div style="font-size:.78rem;color:rgba(255,255,255,.7);font-weight:600;text-transform:uppercase;letter-spacing:1px">Mapas interactivos</div></div>
-          <div style="text-align:center"><div style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:900;color:#fbbf24">12</div><div style="font-size:.78rem;color:rgba(255,255,255,.7);font-weight:600;text-transform:uppercase;letter-spacing:1px">Municipios cubiertos</div></div>
-          <div style="text-align:center"><div style="font-family:'Poppins',sans-serif;font-size:2rem;font-weight:900;color:#6ee7b7">$0</div><div style="font-size:.78rem;color:rgba(255,255,255,.7);font-weight:600;text-transform:uppercase;letter-spacing:1px">Comisiones por reserva</div></div>
+        <span class="ds-eyebrow ds-eyebrow--light">📢 Oportunidad comercial</span>
+        <h2 class="ds-title ds-title--light ds-title--center" style="font-size:clamp(1.8rem,4vw,3rem)">¿Tu negocio llega a<br><em>miles de turistas?</em></h2>
+        <p class="ds-lead ds-lead--center ds-lead--light" style="margin-bottom:36px">Publica tu empresa en el <strong style="color:#fbbf24">Mapa Turístico del Quindío</strong> y aparece frente a los turistas que visitan el Eje Cafetero cada mes. Sin comisiones, contacto directo por WhatsApp.</p>
+        <div class="ds-stats ds-btn-row--center" style="justify-content:center;margin-bottom:36px">
+          <div class="ds-stat" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)"><div class="ds-stat__num" style="color:#fbbf24">70+</div><div class="ds-stat__label" style="color:rgba(255,255,255,.75)">Anunciantes activos</div></div>
+          <div class="ds-stat" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)"><div class="ds-stat__num" style="color:#6ee7b7">3</div><div class="ds-stat__label" style="color:rgba(255,255,255,.75)">Mapas interactivos</div></div>
+          <div class="ds-stat" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)"><div class="ds-stat__num" style="color:#fbbf24">13</div><div class="ds-stat__label" style="color:rgba(255,255,255,.75)">Municipios cubiertos</div></div>
+          <div class="ds-stat" style="background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)"><div class="ds-stat__num" style="color:#6ee7b7">$0</div><div class="ds-stat__label" style="color:rgba(255,255,255,.75)">Comisiones por reserva</div></div>
         </div>
-        <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-          <a href="/anunciate.html" style="display:inline-flex;align-items:center;gap:8px;padding:16px 40px;border-radius:50px;background:white;color:#059669;font-weight:800;font-size:1.05rem;box-shadow:0 12px 40px rgba(0,0,0,.25);transition:all .3s;text-decoration:none">📢 Quiero anunciarme</a>
-          <a href="/anunciate.html#planes" style="display:inline-flex;align-items:center;gap:8px;padding:16px 40px;border-radius:50px;background:rgba(255,255,255,.12);color:white;border:2px solid rgba(255,255,255,.4);font-weight:800;font-size:1.05rem;backdrop-filter:blur(10px);transition:all .3s;text-decoration:none">Ver planes y precios</a>
+        <div class="ds-btn-row ds-btn-row--center">
+          <a href="/anunciate.html" class="ds-btn ds-btn--lg" style="background:#fff;color:#059669;box-shadow:0 12px 40px rgba(0,0,0,.25)">📢 Quiero anunciarme</a>
+          <a href="/anunciate.html#planes" class="ds-btn ds-btn--outline ds-btn--lg">Ver planes y precios</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section style="padding: 24px 24px 0;">
-    <div style="max-width: 1120px; margin: 0 auto; padding: 24px; border-radius: 24px; background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%); border: 1px solid rgba(5,150,105,0.16); box-shadow: 0 10px 35px rgba(5,150,105,0.08);">
-      <div style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(5,150,105,0.12);color:#047857;font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:10px;">🧭 Quindío Travel</div>
-      <h2 style="font-family:'Poppins',sans-serif;font-size:clamp(1.3rem,2.2vw,1.75rem);font-weight:900;color:#064e3b;margin:0 0 10px;">Nuevos planes turísticos para explorar el Quindío</h2>
-      <p style="margin:0 0 16px;color:#475569;line-height:1.7;">Promocionamos propuestas de transporte especial y taxi para recorrer municipios, atractivos y rutas de forma cómoda y segura.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="/planes-turisticos.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#059669,#10b981);color:white;font-weight:700;text-decoration:none;">Ver planes turísticos</a>
-        <a href="/empresas-de-transporte.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:white;color:#065f46;border:1px solid rgba(5,150,105,0.2);font-weight:700;text-decoration:none;">Ir a transporte</a>
+  <section class="ds-section" style="padding-bottom:0">
+    <div class="ds-container">
+      <div class="ds-panel ds-panel--soft">
+        <span class="ds-chip ds-mb-0">🧭 Quindío Travel</span>
+        <h2 class="ds-title" style="font-size:clamp(1.3rem,2.2vw,1.75rem);margin-top:12px">Nuevos planes turísticos para explorar el Quindío</h2>
+        <p class="ds-lead" style="font-size:1rem;margin-bottom:16px">Promocionamos propuestas de transporte especial y taxi para recorrer municipios, atractivos y rutas de forma cómoda y segura.</p>
+        <div class="ds-btn-row">
+          <a href="/planes-turisticos.html" class="ds-btn ds-btn--primary">Ver planes turísticos</a>
+          <a href="/empresas-de-transporte.html" class="ds-btn ds-btn--ghost">Ir a transporte</a>
+        </div>
       </div>
     </div>
   </section>
@@ -273,13 +276,13 @@
         <h2 class="sec-h2">Reserva directo por WhatsApp</h2>
         <p class="sec-sub">Elige tu hospedaje y contacta al operador sin intermediarios. Precios claros, disponibilidad real y respuesta rápida.</p>
       </div>
-      <div style="margin: 0 0 24px; padding: 20px; border-radius: 20px; background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%); border: 1px solid rgba(5,150,105,0.16);">
-        <h3 style="margin: 0 0 10px; color: #064e3b; font-size: 20px; font-weight: 800;">Guía rápida para tu viaje</h3>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-          <a href="/alojamientos.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: white; color: #065f46; font-weight: 700; text-decoration: none; border: 1px solid #d1fae5;">🏨 Buscar alojamiento</a>
-          <a href="/empresas-de-transporte.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: white; color: #065f46; font-weight: 700; text-decoration: none; border: 1px solid #d1fae5;">🚍 Solicitar transporte</a>
-          <a href="/municipios-del-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: white; color: #065f46; font-weight: 700; text-decoration: none; border: 1px solid #d1fae5;">🗺️ Ver municipios</a>
-          <a href="/sitios-turisticos.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 999px; background: white; color: #065f46; font-weight: 700; text-decoration: none; border: 1px solid #d1fae5;">🎡 Ver atractivos</a>
+      <div class="ds-center">
+        <span class="ds-eyebrow ds-eyebrow--gold">Guía rápida para tu viaje</span>
+        <div class="ds-btn-row ds-btn-row--center ds-mt-4">
+          <a href="/alojamientos.html" class="ds-btn ds-btn--ghost">🏨 Buscar alojamiento</a>
+          <a href="/empresas-de-transporte.html" class="ds-btn ds-btn--ghost">🚍 Solicitar transporte</a>
+          <a href="/municipios-del-quindio.html" class="ds-btn ds-btn--ghost">🗺️ Ver municipios</a>
+          <a href="/sitios-turisticos.html" class="ds-btn ds-btn--ghost">🎡 Ver atractivos</a>
         </div>
       </div>
       <div class="cat-grid">
@@ -302,53 +305,53 @@
         <p class="sec-sub">Todo lo que necesitas para tu viaje en un solo lugar</p>
       </div>
       <div id="negocios-filtrados-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 32px;"></div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 32px;">
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(16, 185, 129, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">☕</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Cultura Cafetera</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Tours de café, fincas y el Paisaje Cultural Cafetero</p>
-            <a href="/cultura-cafetera-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Explorar →</a>
+      <div class="ds-grid ds-grid--cards ds-mt-6">
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--cafe">☕</div>
+          <div class="ds-card__body">
+            <h3>Cultura Cafetera</h3>
+            <p>Tours de café, fincas y el Paisaje Cultural Cafetero, Patrimonio de la Humanidad.</p>
+            <a href="/cultura-cafetera-quindio.html" class="ds-card__link">Explorar →</a>
           </div>
         </div>
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(30, 58, 138, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">🎢</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Parques y Aventura</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Parques temáticos, canopy, rafting y actividades extremas</p>
-            <a href="/parques-aventura-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Explorar →</a>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--aventura">🎢</div>
+          <div class="ds-card__body">
+            <h3>Parques y Aventura</h3>
+            <p>Parques temáticos, canopy, rafting y actividades extremas para toda la familia.</p>
+            <a href="/parques-aventura-quindio.html" class="ds-card__link">Explorar →</a>
           </div>
         </div>
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(5, 150, 105, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #059669 0%, #10b981 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">🧭</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Guía de Turismo</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Cómo llegar, transporte, itinerarios y consejos prácticos</p>
-            <a href="/guia-turismo-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #059669 0%, #10b981 100%); color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Explorar →</a>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--guia">🧭</div>
+          <div class="ds-card__body">
+            <h3>Guía de Turismo</h3>
+            <p>Cómo llegar, transporte, itinerarios y consejos prácticos para tu viaje.</p>
+            <a href="/guia-turismo-quindio.html" class="ds-card__link">Explorar →</a>
           </div>
         </div>
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(16, 185, 129, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #2d5a27 0%, #4a7c59 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">🏠</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Alquiler de Fincas</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Disfruta de la naturaleza en fincas cafeteras y campestres</p>
-            <a href="/alquiler-finca-hoteles.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #059669 0%, #10b981 100%); color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Ver fincas →</a>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--finca">🏠</div>
+          <div class="ds-card__body">
+            <h3>Alquiler de Fincas</h3>
+            <p>Disfruta de la naturaleza en fincas cafeteras y campestres con reserva directa.</p>
+            <a href="/alquiler-finca-hoteles.html" class="ds-card__link">Ver fincas →</a>
           </div>
         </div>
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(245, 158, 11, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">🍽️</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Gastronomía Típica</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Sabores auténticos del Quindío en los mejores restaurantes</p>
-            <a href="/quindio-comercial.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%); color: #1a0a00; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Ver restaurantes →</a>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--gastro">🍽️</div>
+          <div class="ds-card__body">
+            <h3>Gastronomía Típica</h3>
+            <p>Sabores auténticos del Quindío en los mejores restaurantes del Eje Cafetero.</p>
+            <a href="/quindio-comercial.html" class="ds-card__link">Ver restaurantes →</a>
           </div>
         </div>
-        <div style="background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 40px rgba(139, 92, 246, 0.15); transition: transform 0.3s ease;" class="category-card">
-          <div style="height: 160px; background: linear-gradient(135deg, #5b21b6 0%, #8b5cf6 100%); display: flex; align-items: center; justify-content: center; font-size: 64px;">🎒</div>
-          <div style="padding: 24px;">
-            <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">Agencias Turísticas</h3>
-            <p style="color: #6b7280; font-size: 14px; margin-bottom: 20px;">Tours, planes y experiencias organizadas para ti</p>
-            <a href="/agencias-operadoras-turisticas.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: linear-gradient(135deg, #5b21b6 0%, #8b5cf6 100%); color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">Ver agencias →</a>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--agencia">🎒</div>
+          <div class="ds-card__body">
+            <h3>Agencias Turísticas</h3>
+            <p>Tours, planes y experiencias organizadas para ti, con contacto directo.</p>
+            <a href="/agencias-operadoras-turisticas.html" class="ds-card__link">Ver agencias →</a>
           </div>
         </div>
       </div>
@@ -431,12 +434,12 @@
         <p class="sec-sub">Encuentra habitaciones, fincas y actividades con reserva directa por WhatsApp y atención personalizada.</p>
       </div>
 
-      <div style="display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;margin:24px 0 8px;">
-        <div style="background:white;border:1px solid rgba(5,150,105,0.16);border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(5,150,105,0.08);text-align:center;max-width:260px;">
-          <p style="margin:0 0 10px;color:#064e3b;font-weight:800;">Accede rápido desde tu celular</p>
+      <div class="ds-center ds-mt-5" style="display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;margin:24px 0 8px;">
+        <div class="ds-card" style="max-width:280px;text-align:center;padding:24px;">
+          <p style="margin:0 0 10px;color:var(--ds-brand-900);font-weight:800;font-family:var(--ds-font-display)">Accede rápido desde tu celular</p>
           <img src="/assets/images/qr-mapa-turistico-elegante.png" alt="QR elegante para acceder al Mapa Turístico del Quindío" style="width:180px;height:180px;border-radius:20px;display:block;margin:0 auto;border:2px solid rgba(5,150,105,0.16);box-shadow:0 10px 24px rgba(5,150,105,0.12);">
-          <p style="margin:10px 0 0;color:#6b7280;font-size:0.95rem;">Escanea y entra al portal en segundos</p>
-          <button id="share-qr-btn" type="button" style="margin-top:12px;background:#059669;color:white;border:none;border-radius:999px;padding:10px 14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px;">
+          <p style="margin:10px 0 0;color:var(--ds-muted);font-size:0.95rem;">Escanea y entra al portal en segundos</p>
+          <button id="share-qr-btn" type="button" class="ds-btn ds-btn--wa ds-mt-4" style="margin-top:12px">
             📱 Generar QR para compartir
           </button>
         </div>

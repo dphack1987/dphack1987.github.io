@@ -60,7 +60,7 @@ const commercialStories = [
     media: [
       resolveAssetPath('./pautas_publicitarias/artesanias/ceramicas_alfarero.webp'),
       resolveAssetPath('./pautas_publicitarias/artesanias/artesanias_turronycafe.webp'),
-      resolveAssetPath('./pautas_publicitarias/Centros Comerciales/centro_comercial_unicentro.webp')
+      resolveAssetPath('./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp')
     ]
   }
 ];

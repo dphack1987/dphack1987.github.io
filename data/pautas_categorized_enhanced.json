@@ -12,7 +12,7 @@
           "telefono": "+57 300 000 0099",
           "whatsapp": "5730000000099",
           "maps": "https://soleden.co",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -38,7 +38,7 @@
           "telefono": "+57 310 404 5223",
           "whatsapp": "573104045223",
           "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -51,7 +51,7 @@
           "telefono": "+57 300 000 0100",
           "whatsapp": "5730000000100",
           "maps": "https://maps.google.com/?q=PANACA+Quindio",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -77,7 +77,7 @@
           "telefono": "+57 300 000 0100",
           "whatsapp": "5730000000100",
           "maps": "https://maps.google.com/?q=PANACA+Quindio",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       }
     ]
@@ -240,7 +240,7 @@
       },
       {
         "filename": "Complejo_Turístico_y_Deportivo_Soledén.png",
-        "file": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png",
+        "file": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
         "matched": true,
         "pautante": {
           "id": "complejo-soleden",
@@ -248,7 +248,7 @@
           "telefono": "+57 300 000 0099",
           "whatsapp": "5730000000099",
           "maps": "https://soleden.co",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -279,7 +279,7 @@
       },
       {
         "filename": "Granja_agricola_mama_lulu.png",
-        "file": "./pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.png",
+        "file": "./pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp",
         "matched": true,
         "pautante": {
           "id": "la-pequena-granja-mama-lulu",
@@ -300,7 +300,7 @@
           "telefono": "+57 310 404 5223",
           "whatsapp": "573104045223",
           "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -339,7 +339,7 @@
           "telefono": "+57 300 000 0100",
           "whatsapp": "5730000000100",
           "maps": "https://maps.google.com/?q=PANACA+Quindio",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -577,7 +577,7 @@
       },
       {
         "filename": "Complejo_Turístico_y_Deportivo_Soledén.png",
-        "file": "./pautas_publicitarias/Deportes_y_entretenimiento/Complejo_Turístico_y_Deportivo_Soledén.png",
+        "file": "./pautas_publicitarias/Deportes_y_entretenimiento/Complejo_Turístico_y_Deportivo_Soledén.webp",
         "matched": true,
         "pautante": {
           "id": "complejo-soleden",
@@ -585,7 +585,7 @@
           "telefono": "+57 300 000 0099",
           "whatsapp": "5730000000099",
           "maps": "https://soleden.co",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       }
     ]
@@ -846,7 +846,7 @@
           "telefono": "+57 310 404 5223",
           "whatsapp": "573104045223",
           "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
@@ -872,7 +872,7 @@
           "telefono": "+57 300 000 0099",
           "whatsapp": "5730000000099",
           "maps": "https://soleden.co",
-          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.png"
+          "imagen_field": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
         }
       },
       {
