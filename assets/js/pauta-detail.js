@@ -1,6 +1,6 @@
 (function(){
   function getQueryParam(name){const params=new URLSearchParams(window.location.search);return params.get(name)}
-  function loadPautantes(){return fetch('./data/pautantes.json').then(res=>res.json())}
+  function loadPautantes(){return fetch('/data/pautantes.json').then(res=>res.json())}
   function renderPauta(pauta){
     if(!pauta){document.getElementById('pauta-root').innerHTML='<p style="color:#dc2626;font-weight:700">Pauta no encontrada.</p>';return}
     document.title = pauta.nombre + ' | ' + (pauta.tipo || 'Servicio') + ' Quindío';

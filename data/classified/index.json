@@ -1,54 +1,106 @@
 {
   "agencias_y_operadores": {
     "count": 4,
-    "file": "data/classified/agencias_y_operadores.json"
+    "file": "data/classified/agencias_y_operadores.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "guias_turisticos": {
     "count": 1,
-    "file": "data/classified/guias_turisticos.json"
+    "file": "data/classified/guias_turisticos.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "alojamientos": {
     "count": 11,
-    "file": "data/classified/alojamientos.json"
+    "file": "data/classified/alojamientos.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "atractivos_y_experiencias": {
     "count": 12,
-    "file": "data/classified/atractivos_y_experiencias.json"
+    "file": "data/classified/atractivos_y_experiencias.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "transporte": {
     "count": 5,
-    "file": "data/classified/transporte.json"
+    "file": "data/classified/transporte.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "gastronomia": {
     "count": 12,
-    "file": "data/classified/gastronomia.json"
+    "file": "data/classified/gastronomia.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "tiendas_de_cafe": {
     "count": 5,
-    "file": "data/classified/tiendas_de_cafe.json"
+    "file": "data/classified/tiendas_de_cafe.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "centros_comerciales": {
     "count": 2,
-    "file": "data/classified/centros_comerciales.json"
+    "file": "data/classified/centros_comerciales.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "artesanias": {
     "count": 2,
-    "file": "data/classified/artesanias.json"
+    "file": "data/classified/artesanias.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "deportes_y_entretenimiento": {
     "count": 1,
-    "file": "data/classified/deportes_y_entretenimiento.json"
+    "file": "data/classified/deportes_y_entretenimiento.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "grupos_musicales": {
     "count": 1,
-    "file": "data/classified/grupos_musicales.json"
+    "file": "data/classified/grupos_musicales.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "postres_y_dulces": {
     "count": 1,
-    "file": "data/classified/postres_y_dulces.json"
+    "file": "data/classified/postres_y_dulces.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   "seguros": {
     "count": 1,
-    "file": "data/classified/seguros.json"
+    "file": "data/classified/seguros.json",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 }

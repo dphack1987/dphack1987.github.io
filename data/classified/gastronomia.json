@@ -6,7 +6,11 @@
     "descripcion": "Boutique de licores en Armenia.",
     "instagram": "@doscielos.axm",
     "telefono": "3023478080",
-    "ubicacion": "Carrera 14 # 14Norte - 30"
+    "ubicacion": "Carrera 14 # 14Norte - 30",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "cantina-el-desmadre",
@@ -15,7 +19,11 @@
     "descripcion": "Cantina con ambiente juvenil y reservaciones en Armenia.",
     "instagram": "@eldesmadrecantina.axm",
     "ubicacion": "Cra 16 # 21N, Barrio Laureles, Armenia",
-    "telefono": "+573137768567"
+    "telefono": "+573137768567",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "la-fogata-steak-house",
@@ -23,7 +31,11 @@
     "tipo": "Restaurante",
     "descripcion": "Restaurante clásico fundado en 1963 en Armenia.",
     "whatsapp": "3122480291",
-    "direccion": "Av Bolivar 14N – 39, Armenia"
+    "direccion": "Av Bolivar 14N – 39, Armenia",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "la-fogata-express",
@@ -31,14 +43,22 @@
     "tipo": "Restaurante",
     "descripcion": "Sucursal express en el Centro Artesanal de Circasia.",
     "direccion": "Centro Artesanal Parque Principal, Piso 3",
-    "telefono": "3102147135"
+    "telefono": "3102147135",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "restaurante-mangague-altavista",
     "nombre": "Restaurante Magangué Altavista",
     "tipo": "Restaurante",
     "descripcion": "Restaurante con sabor tradicional en la calle real de Armenia.",
-    "whatsapp": "+573186011957"
+    "whatsapp": "+573186011957",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "classic-arepa-town-fast-food",
@@ -46,7 +66,11 @@
     "tipo": "Comida rápida",
     "descripcion": "Local de arepas y comida rápida en Armenia.",
     "direccion": "Calle 50 Containers de los naranjos local 10, Armenia",
-    "whatsapp": "3145621785"
+    "whatsapp": "3145621785",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "john-chewing-food",
@@ -56,7 +80,11 @@
     "telefonos": [
       "3228391293",
       "3053413183"
-    ]
+    ],
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "mostricos",
@@ -66,14 +94,22 @@
     "instagram": "@mostricosarmenia",
     "telefonos": [
       "3042451420"
-    ]
+    ],
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "sandukes",
     "nombre": "SánDukes",
     "tipo": "Comida rápida",
     "descripcion": "Sandwichería con opciones saladas y dulces saludables.",
-    "telefono": "3214077605"
+    "telefono": "3214077605",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "el-fogon-cuyabro",
@@ -81,14 +117,22 @@
     "tipo": "Restaurante",
     "descripcion": "Cocina típica de casa con sabor paisa.",
     "direccion": "Parque Sucre, carrera 14 #12-48",
-    "telefono": "3113862329"
+    "telefono": "3113862329",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "el-roble",
     "nombre": "El Roble",
     "tipo": "Restaurante típico",
     "descripcion": "Comida típica en vía Armenia – Pereira.",
-    "telefono": "3175171403"
+    "telefono": "3175171403",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "la-feria-del-platano",
@@ -96,6 +140,10 @@
     "tipo": "Restaurante típico",
     "descripcion": "Restaurante de comida típica con varias sedes.",
     "whatsapp": "+573164805446",
-    "instagram": "@laferiadelplatano"
+    "instagram": "@laferiadelplatano",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

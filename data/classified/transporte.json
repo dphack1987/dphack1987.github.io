@@ -5,7 +5,11 @@
     "tipo": "Taxi 24/7",
     "descripcion": "Servicio de taxis con app disponible para descarga.",
     "telefono": "7462222",
-    "whatsapp": "3115422222"
+    "whatsapp": "3115422222",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "rutas-y-turismo",
@@ -20,7 +24,11 @@
       "rutasturismo01@gmail.com",
       "reservas@rutasyturismo.com"
     ],
-    "website": "www.rutasyturismo.com"
+    "website": "www.rutasyturismo.com",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "joselu-transporte-y-turismo",
@@ -29,7 +37,11 @@
     "descripcion": "Servicio de transporte turístico para rutas y paseos del Eje Cafetero.",
     "telefono": "3022153132",
     "whatsapp": "+573022153132",
-    "email": "gerenciajoselu@gmail.com"
+    "email": "gerenciajoselu@gmail.com",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "mocca-aventura-y-cafe",
@@ -41,7 +53,11 @@
       "3123695751"
     ],
     "instagram": "@mocca_c.f",
-    "facebook": "mocca aventura y café"
+    "facebook": "mocca aventura y café",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "transportes-union-cafetera",
@@ -54,6 +70,10 @@
       "3103099222"
     ],
     "email": "secretariatransequin@gmail.com",
-    "website": "www.unioncafetera.com"
+    "website": "www.unioncafetera.com",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

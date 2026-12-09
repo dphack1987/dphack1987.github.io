@@ -1,4 +1,4 @@
-﻿{
+{
     "slug": "finca-cafetera-el-ocaso",
     "nombre": "Finca Cafetera El Ocaso",
     "municipio": "Salento",
@@ -32,7 +32,7 @@
     ],
     "multimedia": {
         "fotos": [
-            "foto_casa_ocaso.webp"
+            "logo_ocaso.webp"
         ],
         "logo": "logo_ocaso.webp",
         "videos": [

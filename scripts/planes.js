@@ -1,5 +1,5 @@
 const PHONE = window.PlanesConfig?.whatsapp || '573174426044';
-const DATA_PATH = window.PlanesConfig?.dataPath || './data/planes-quindio-travel.json';
+const DATA_PATH = window.PlanesConfig?.dataPath || '/data/planes-quindio-travel.json';
 
 function whatsappLink(phone, text) {
   const base = 'https://wa.me/';

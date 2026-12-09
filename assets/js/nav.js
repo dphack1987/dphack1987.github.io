@@ -5,8 +5,12 @@
 (function () {
   const isRoot = window.location.pathname === '/' || window.location.pathname.endsWith('index.html');
 
-  const depth = (window.location.pathname.match(/\//g) || []).length - 1;
-  const p = depth > 1 ? '../'.repeat(depth - 1) : './';
+  // Profundidad real: nº de carpetas contando desde la raíz del sitio.
+  // / -> ./ | /index.html -> ./ | /negocios/foo.html -> ../ | /a/b/c.html -> ../../
+  const parts = window.location.pathname.split('/').filter(Boolean);
+  const hasFile = parts.length > 0 && /\.[a-z0-9]+$/i.test(parts[parts.length - 1]);
+  const dirDepth = Math.max(0, parts.length - (hasFile ? 1 : 0));
+  const p = dirDepth > 0 ? '../'.repeat(dirDepth) : './';
   const cur = window.location.pathname;
   const active = (href) => cur.includes(href.replace('./', '')) ? ' class="active"' : '';
 

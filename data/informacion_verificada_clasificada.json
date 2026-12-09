@@ -8,7 +8,11 @@
       "ubicacion": "Armenia, Quindío",
       "telefono": "3174426044",
       "email": "quindiotravel@yahoo.com",
-      "website": "www.quindiotravel.net"
+      "website": "www.quindiotravel.net",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "buen-vuelo-tours",
@@ -19,7 +23,11 @@
       "whatsapp": "3012042819",
       "instagram": "@buenvuelotours",
       "email": "reservas@buenvuelotours.com",
-      "website": "www.buenvuelotours.com"
+      "website": "www.buenvuelotours.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "enlaces-viajes-y-turismo",
@@ -27,14 +35,22 @@
       "tipo": "Agencia de viajes y turismo",
       "descripcion": "Agencia especializada en experiencias de turismo en el Quindío.",
       "ubicacion": "Cra 13 A # 1N - 05 Local 3, Armenia, Quindío",
-      "telefono": "3226542124"
+      "telefono": "3226542124",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "turismo-panaca",
       "nombre": "Turismo PANACA",
       "tipo": "Operador turístico",
       "descripcion": "Diseñan experiencias para viajar, aprender y compartir.",
-      "website": "www.panaca.co"
+      "website": "www.panaca.co",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "guias_turisticos": [
@@ -45,7 +61,11 @@
       "descripcion": "Tour guide / Guia cuyabro registrado en el RNT.",
       "rnt": "66504",
       "whatsapp": "+573218995839",
-      "email": "cuyabrito2@gmail.com"
+      "email": "cuyabrito2@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "alojamientos": [
@@ -55,8 +75,15 @@
       "tipo": "Casa campestre",
       "descripcion": "Casa campestre en Km 2.4 vía Armenia - Pueblo Tapao.",
       "ubicacion": "Km 2.4 vía Armenia - Pueblo Tapao, Quindío",
-      "telefonos": ["3156999060", "3103536520"],
-      "email": "casacampestrelacosecha@gmail.com"
+      "telefonos": [
+        "3156999060",
+        "3103536520"
+      ],
+      "email": "casacampestrelacosecha@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-cafetera-el-ocaso",
@@ -65,7 +92,11 @@
       "descripcion": "Finca cafetera con tour, alojamiento y café en Salento.",
       "ubicacion": "Salento, Quindío",
       "telefono": "+573134253669",
-      "website": "www.fincaelocasosalento.com"
+      "website": "www.fincaelocasosalento.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-floresta-hotel-campestre",
@@ -73,10 +104,17 @@
       "tipo": "Hotel campestre",
       "descripcion": "Hotel ecológico con circuito ecológico, piscina y auditorio.",
       "ubicacion": "Km 3 vía Armenia al aeropuerto, Quindío",
-      "telefonos": ["+573123281021", "3155479289"],
+      "telefonos": [
+        "+573123281021",
+        "3155479289"
+      ],
       "instagram": "@florestahotelcampestrearmenia",
       "website": "www.hotelcampestrelafloresta.co",
-      "email": "reservaslaflorestahotel@gmail.com"
+      "email": "reservaslaflorestahotel@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hacienda-moraleja",
@@ -86,7 +124,11 @@
       "ubicacion": "Km 7 Vía Calarcá / Barcelona, Quindío",
       "telefono": "3206834432",
       "email": "haciendamoraleja@gmail.com",
-      "instagram": "@haciendamoraleja"
+      "instagram": "@haciendamoraleja",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "alma-nativa-hotel-campestre",
@@ -96,16 +138,27 @@
       "ubicacion": "Calarcá Vía Barcelona, Vereda La Albania",
       "whatsapp": "+573105752469",
       "instagram": "@almanativahotelcampestre",
-      "website": "www.hotelcampestrealmanativa.com"
+      "website": "www.hotelcampestrealmanativa.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-cafe-cafe-campestre",
       "nombre": "Hotel Café Café Campestre",
       "tipo": "Hotel campestre",
       "descripcion": "Tradición, naturaleza y confort en el Quindío.",
-      "telefonos": ["3114187558", "3118146565"],
+      "telefonos": [
+        "3114187558",
+        "3118146565"
+      ],
       "instagram": "@hotelcampestrecafecafe",
-      "website": "www.hotelcampestrecafecafe.com"
+      "website": "www.hotelcampestrecafecafe.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-delirio-campestre-quindio",
@@ -115,7 +168,11 @@
       "ubicacion": "Km 1 vía Montenegro, Parque del Café, Montenegro",
       "telefono": "3202568458",
       "instagram": "@hoteldelirio",
-      "email": "reservas@deliriocampestre.com"
+      "email": "reservas@deliriocampestre.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "linaje-salvaje",
@@ -123,14 +180,22 @@
       "tipo": "Hotel",
       "descripcion": "Hotel ubicado en vía Albania km 8 vía Calarcá - Barcelona.",
       "whatsapp": "3137321433",
-      "instagram": "@linajesalvajehotel"
+      "instagram": "@linajesalvajehotel",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-el-bosque",
       "nombre": "Hotel El Bosque",
       "tipo": "Hotel",
       "descripcion": "Hotel en el centro de Armenia con buena relación calidad-precio.",
-      "telefono": "3176471482"
+      "telefono": "3176471482",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "isa-victory-hotel",
@@ -138,9 +203,17 @@
       "tipo": "Hotel boutique",
       "descripcion": "Hotel premium con gimnasio, restaurante, coworking y sky club.",
       "ubicacion": "Av Bolívar 21 Norte 47, Armenia",
-      "telefonos": ["067340909", "+573207707079", "3207707019"],
+      "telefonos": [
+        "067340909",
+        "+573207707079",
+        "3207707019"
+      ],
       "email": "reservas@isavictoryhotel.com",
-      "website": "www.isavictoryhotelboutique.com.co"
+      "website": "www.isavictoryhotelboutique.com.co",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-san-jeronimo",
@@ -150,7 +223,11 @@
       "ubicacion": "Cra 14 #14-14, Armenia",
       "telefono": "+573108314719",
       "instagram": "@sanjeronimoarmeniaquindio",
-      "email": "hotelsanjeronimoarmenia@gmail.com"
+      "email": "hotelsanjeronimoarmenia@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "atractivos_y_experiencias": [
@@ -161,14 +238,22 @@
       "descripcion": "Reserva natural con transporte en Willys, guía ambiental y almuerzo.",
       "ubicacion": "Córdoba, Quindío",
       "telefono": "3174426044",
-      "operador": "Quindío Travel"
+      "operador": "Quindío Travel",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "complejo-soleden",
       "nombre": "Complejo Turístico y Deportivo Soledén",
       "tipo": "Complejo recreativo y deportivo",
       "descripcion": "Pasaporte multiatracciones con piscinas, lago, tirolesa y comida.",
-      "website": "soleden.co"
+      "website": "soleden.co",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "ecoparque-penas-blancas",
@@ -176,7 +261,11 @@
       "tipo": "Ecoparque",
       "descripcion": "Alojamiento ancestral en superadobe y experiencias ecológicas.",
       "website": "www.calarca.net/ecoparquepenasblancas",
-      "telefono": "3103967951"
+      "telefono": "3103967951",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-las-flores",
@@ -185,7 +274,11 @@
       "descripcion": "Experiencia del cacao en Génova con recorridos y talleres.",
       "email": "larutadelcacaogenova@gmail.com",
       "instagram": "La ruta del cacao Génova",
-      "telefono": "+573209555062"
+      "telefono": "+573209555062",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-pequena-granja-de-mama-lulu",
@@ -193,9 +286,16 @@
       "tipo": "Turismo académico y científico",
       "descripcion": "Recorridos agroecológicos, posada nativa y restaurante típico.",
       "ubicacion": "Vereda Palermo, Quimbaya",
-      "telefonos": ["3113894646", "3128319359"],
+      "telefonos": [
+        "3113894646",
+        "3128319359"
+      ],
       "email": "granjaluluquimbaya@yahoo.es",
-      "website": "www.granjamamalulu.com"
+      "website": "www.granjamamalulu.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "jardin-botanico-del-quindio",
@@ -204,7 +304,11 @@
       "descripcion": "Centro de conservación con mariposario y avistamiento de aves.",
       "ubicacion": "Av. Centenario No. 15-190, Calarcá",
       "whatsapp": "+573104045223",
-      "email": "comunicaciones@jardinbotanicoquindio.org"
+      "email": "comunicaciones@jardinbotanicoquindio.org",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "el-laberinto-mil-caminos",
@@ -212,7 +316,11 @@
       "tipo": "Atracción turística",
       "descripcion": "Laberinto turístico en Quimbaya con visitas y actividades familiares.",
       "telefono": "3171129239",
-      "website": "www.laberintomilcaminos.com"
+      "website": "www.laberintomilcaminos.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mirador-encanto-filandia",
@@ -221,7 +329,11 @@
       "descripcion": "Mirador con cafetería y vistas panorámicas en Filandia.",
       "ubicacion": "Calle 7 #7-29, Filandia",
       "telefono": "3209369950",
-      "facebook": "encantofilandia"
+      "facebook": "encantofilandia",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "parque-los-arrieros",
@@ -230,7 +342,11 @@
       "descripcion": "Parque familiar de tradición y cultura en Quimbaya.",
       "ubicacion": "Quimbaya, Quindío",
       "whatsapp": "3136107681",
-      "website": "www.parquelosarrieros.com"
+      "website": "www.parquelosarrieros.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "qinti-parque-en-la-montana",
@@ -239,7 +355,11 @@
       "descripcion": "Parque con la Casa Cafetera al Revés y 17 estaciones fotográficas.",
       "ubicacion": "Córdoba, Quindío",
       "telefono": "3126815139",
-      "email": "qintiparque@gmail.com"
+      "email": "qintiparque@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-la-alejandra-territorio-paisaje",
@@ -247,16 +367,31 @@
       "tipo": "Recorrido cacaotero",
       "descripcion": "Experiencia de chocolate del árbol a la taza con alojamiento y transporte.",
       "instagram": "@territoriopaisaje / @laalejandracacao",
-      "telefonos": ["3146573393", "3007921748"]
+      "telefonos": [
+        "3146573393",
+        "3007921748"
+      ],
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "recuca",
       "nombre": "Recuca",
       "tipo": "Recorrido de cultura cafetera",
       "descripcion": "Experiencia del café con visitas guiadas en Calarcá.",
-      "telefonos": ["3108303779", "3113839885", "3108303780"],
+      "telefonos": [
+        "3108303779",
+        "3113839885",
+        "3108303780"
+      ],
       "email": "luchorecuca@hotmail.com",
-      "website": "www.recuca.com"
+      "website": "www.recuca.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "transporte": [
@@ -266,16 +401,30 @@
       "tipo": "Taxi 24/7",
       "descripcion": "Servicio de taxis con app disponible para descarga.",
       "telefono": "7462222",
-      "whatsapp": "3115422222"
+      "whatsapp": "3115422222",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "rutas-y-turismo",
       "nombre": "Rutas y Turismo",
       "tipo": "Agencia de transporte especial",
       "descripcion": "Transporte para eventos, alojamiento rural y guianza especializada.",
-      "telefonos": ["3104631678", "3105386253"],
-      "emails": ["rutasturismo01@gmail.com", "reservas@rutasyturismo.com"],
-      "website": "www.rutasyturismo.com"
+      "telefonos": [
+        "3104631678",
+        "3105386253"
+      ],
+      "emails": [
+        "rutasturismo01@gmail.com",
+        "reservas@rutasyturismo.com"
+      ],
+      "website": "www.rutasyturismo.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "joselu-transporte-y-turismo",
@@ -284,16 +433,27 @@
       "descripcion": "Servicio de transporte turístico para rutas y paseos del Eje Cafetero.",
       "telefono": "3022153132",
       "whatsapp": "+573022153132",
-      "email": "gerenciajoselu@gmail.com"
+      "email": "gerenciajoselu@gmail.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mocca-aventura-y-cafe",
       "nombre": "Mocca Aventura y Café",
       "tipo": "Operadora y transporte turístico",
       "descripcion": "Tours y transporte turístico con enfoque en experiencias cafeteras.",
-      "telefonos": ["3117043170", "3123695751"],
+      "telefonos": [
+        "3117043170",
+        "3123695751"
+      ],
       "instagram": "@mocca_c.f",
-      "facebook": "mocca aventura y café"
+      "facebook": "mocca aventura y café",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "transportes-union-cafetera",
@@ -301,9 +461,16 @@
       "tipo": "Transporte especializado",
       "descripcion": "Transporte escolar, empresarial, de salud y turístico con RNT.",
       "rnt": "65574",
-      "telefonos": ["3005908383", "3103099222"],
+      "telefonos": [
+        "3005908383",
+        "3103099222"
+      ],
       "email": "secretariatransequin@gmail.com",
-      "website": "www.unioncafetera.com"
+      "website": "www.unioncafetera.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "gastronomia": [
@@ -314,7 +481,11 @@
       "descripcion": "Boutique de licores en Armenia.",
       "instagram": "@doscielos.axm",
       "telefono": "3023478080",
-      "ubicacion": "Carrera 14 # 14Norte - 30"
+      "ubicacion": "Carrera 14 # 14Norte - 30",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cantina-el-desmadre",
@@ -323,7 +494,11 @@
       "descripcion": "Cantina con ambiente juvenil y reservaciones en Armenia.",
       "instagram": "@eldesmadrecantina.axm",
       "ubicacion": "Cra 16 # 21N, Barrio Laureles, Armenia",
-      "telefono": "+573137768567"
+      "telefono": "+573137768567",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-fogata-steak-house",
@@ -331,7 +506,11 @@
       "tipo": "Restaurante",
       "descripcion": "Restaurante clásico fundado en 1963 en Armenia.",
       "whatsapp": "3122480291",
-      "direccion": "Av Bolivar 14N – 39, Armenia"
+      "direccion": "Av Bolivar 14N – 39, Armenia",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-fogata-express",
@@ -339,14 +518,22 @@
       "tipo": "Restaurante",
       "descripcion": "Sucursal express en el Centro Artesanal de Circasia.",
       "direccion": "Centro Artesanal Parque Principal, Piso 3",
-      "telefono": "3102147135"
+      "telefono": "3102147135",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "restaurante-mangague-altavista",
       "nombre": "Restaurante Magangué Altavista",
       "tipo": "Restaurante",
       "descripcion": "Restaurante con sabor tradicional en la calle real de Armenia.",
-      "whatsapp": "+573186011957"
+      "whatsapp": "+573186011957",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "classic-arepa-town-fast-food",
@@ -354,14 +541,25 @@
       "tipo": "Comida rápida",
       "descripcion": "Local de arepas y comida rápida en Armenia.",
       "direccion": "Calle 50 Containers de los naranjos local 10, Armenia",
-      "whatsapp": "3145621785"
+      "whatsapp": "3145621785",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "john-chewing-food",
       "nombre": "John Chewing Food",
       "tipo": "Comida rápida",
       "descripcion": "Restaurante con domicilio en el antiguo estadio San José.",
-      "telefonos": ["3228391293", "3053413183"]
+      "telefonos": [
+        "3228391293",
+        "3053413183"
+      ],
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mostricos",
@@ -369,14 +567,24 @@
       "tipo": "Comida rápida",
       "descripcion": "Local de comida rápida famoso por la Bomba Nuclear.",
       "instagram": "@mostricosarmenia",
-      "telefonos": ["3042451420"]
+      "telefonos": [
+        "3042451420"
+      ],
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "sandukes",
       "nombre": "SánDukes",
       "tipo": "Comida rápida",
       "descripcion": "Sandwichería con opciones saladas y dulces saludables.",
-      "telefono": "3214077605"
+      "telefono": "3214077605",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "el-fogon-cuyabro",
@@ -384,14 +592,22 @@
       "tipo": "Restaurante",
       "descripcion": "Cocina típica de casa con sabor paisa.",
       "direccion": "Parque Sucre, carrera 14 #12-48",
-      "telefono": "3113862329"
+      "telefono": "3113862329",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "el-roble",
       "nombre": "El Roble",
       "tipo": "Restaurante típico",
       "descripcion": "Comida típica en vía Armenia – Pereira.",
-      "telefono": "3175171403"
+      "telefono": "3175171403",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-feria-del-platano",
@@ -399,7 +615,11 @@
       "tipo": "Restaurante típico",
       "descripcion": "Restaurante de comida típica con varias sedes.",
       "whatsapp": "+573164805446",
-      "instagram": "@laferiadelplatano"
+      "instagram": "@laferiadelplatano",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "tiendas_de_cafe": [
@@ -409,28 +629,44 @@
       "tipo": "Cafetería",
       "descripcion": "Encuentro de sabores en Armenia.",
       "direccion": "Avenida 19 # 35 norte 41, Armenia",
-      "telefono": "3117011653"
+      "telefono": "3117011653",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cafe-la-terraza",
       "nombre": "Café La Terraza",
       "tipo": "Cafetería",
       "descripcion": "Café de origen fresco en la Plaza de Bolívar.",
-      "telefono": "3164469365"
+      "telefono": "3164469365",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cafe-sensorial",
       "nombre": "Café Sensorial",
       "tipo": "Cafetería",
       "descripcion": "Espresso, latte y cold brew en Parque Fundadores.",
-      "telefono": "3117113473"
+      "telefono": "3117113473",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "queso-y-cafe",
       "nombre": "Queso & Café",
       "tipo": "Cafetería",
       "descripcion": "Pan de bono y café en Laureles, Armenia.",
-      "direccion": "Calle 22 Norte Cra 14 - 28, Armenia"
+      "direccion": "Calle 22 Norte Cra 14 - 28, Armenia",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cafeina-coffee-shop",
@@ -438,9 +674,16 @@
       "tipo": "Tienda de café y academia",
       "descripcion": "Café, capacitación en barismo y cata en Armenia.",
       "direccion": "Calle 17N #10-30 Barrio El Nogal, Armenia",
-      "telefonos": ["3174393457", "3152271880"],
+      "telefonos": [
+        "3174393457",
+        "3152271880"
+      ],
       "email": "cafeinacoffeeshop@gmail.com",
-      "instagram": "@Cafeina.coffeeshop"
+      "instagram": "@Cafeina.coffeeshop",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "centros_comerciales": [
@@ -450,14 +693,25 @@
       "tipo": "Centro comercial",
       "descripcion": "Centro comercial con moda, tecnología, comida y entretenimiento.",
       "direccion": "Cra 18 # 59-37, Armenia",
-      "telefonos": ["3046102606", "6067358850"]
+      "telefonos": [
+        "3046102606",
+        "6067358850"
+      ],
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "unicentro-armenia",
       "nombre": "Unicentro Armenia",
       "tipo": "Centro comercial",
       "descripcion": "Centro comercial con tiendas, entretenimiento y redes activas.",
-      "instagram": "@UNICENTROARMENIAOFICIAL"
+      "instagram": "@UNICENTROARMENIAOFICIAL",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "artesanias": [
@@ -467,8 +721,15 @@
       "tipo": "Artesanías y dulcería",
       "descripcion": "Artesanías, bisutería y dulcería en Armenia.",
       "direccion": "Cra 14 # 14-43, Armenia",
-      "telefonos": ["6067339858", "3103983619"],
-      "instagram": "@turronycafeaxm"
+      "telefonos": [
+        "6067339858",
+        "3103983619"
+      ],
+      "instagram": "@turronycafeaxm",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "ceramicas-el-alfarero",
@@ -476,7 +737,11 @@
       "tipo": "Artesanías",
       "descripcion": "Alfarería con vasijas de arcilla en Circasia.",
       "direccion": "Centro Artesanal Plaza de Bolívar, Circasia",
-      "telefono": "3206178498"
+      "telefono": "3206178498",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "deportes_y_entretenimiento": [
@@ -486,7 +751,11 @@
       "tipo": "Formación deportiva",
       "descripcion": "Formación deportiva integral con espíritu y valores.",
       "email": "caminoalfutbolarmenia@gmail.com",
-      "telefono": "3164026653"
+      "telefono": "3164026653",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "grupos_musicales": [
@@ -495,7 +764,11 @@
       "nombre": "Orquesta Quinta Base",
       "tipo": "Orquesta",
       "descripcion": "Orquesta para eventos con experiencia y repertorio completo.",
-      "telefono": "3136833186"
+      "telefono": "3136833186",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "postres_y_dulces": [
@@ -504,7 +777,11 @@
       "nombre": "Reina Querida",
       "tipo": "Piononos y cremas",
       "descripcion": "Postres tradicionales y cremas artesanales en Armenia.",
-      "direccion": "Calle 22 Norte 14-40 Edificio Zona-L lc 6, Armenia"
+      "direccion": "Calle 22 Norte 14-40 Edificio Zona-L lc 6, Armenia",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "seguros": [
@@ -515,7 +792,11 @@
       "descripcion": "Asesoría en gestión, tendencias y riesgos.",
       "contacto": "Diana María Prieto Correa",
       "telefono": "3154861761",
-      "email": "diana.prieto@asesorsura.com"
+      "email": "diana.prieto@asesorsura.com",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ]
 }

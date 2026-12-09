@@ -21,18 +21,27 @@ const MUNICIPIOS = [
   { id:'la-tebaida', nombre:'La Tebaida', emoji:'🌞', desc:'Clima cálido, portal de entrada al Quindío.', lat:4.45, lng:-75.7833, km:15 }
 ];
 
+function absPath(v) {
+  if (typeof v !== 'string' || !v) return v;
+  if (v.startsWith('./')) return '/' + v.slice(2);
+  if (v.startsWith('../')) return '/' + v.replace(/^(\.\.\/)+/, '');
+  return v;
+}
+
 const NEGOCIOS = masterData.negocios.map(item => ({
   ...item,
   id: item.id,
   slug: item.slug,
-  imagen: item.imagen,
+  imagen: absPath(item.imagen),
+  logo: absPath(item.logo),
   nombre: item.nombre,
   desc: item.descripcion,
   municipio: item.municipioId,
   lat: item.lat,
   lng: item.lng,
   telefono: item.telefono,
-  whatsapp: item.whatsapp
+  whatsapp: item.whatsapp,
+  imagenes: Array.isArray(item.imagenes) ? item.imagenes.map(absPath) : item.imagenes
 }));
 
 const ITINERARIOS = [
@@ -119,16 +128,16 @@ function generatePageHTML(tipo, data) {
   <meta name="description" content="${desc}">
   <meta name="theme-color" content="#059669">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
 </head>
 <body>
-  <script src="./assets/js/nav.js"></script>
+  <script src="/assets/js/nav.js"></script>
   ${content}
   <footer>
     <div class="footer-bottom">© 2026 www.mapaturisticodelquindio.com</div>
   </footer>
-  <script src="./assets/js/datos.js"></script>
-  <script src="./assets/js/app.js"></script>
+  <script src="/assets/js/datos.js"></script>
+  <script src="/assets/js/app.js"></script>
 </body>
 </html>`;
 }

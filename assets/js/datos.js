@@ -140,14 +140,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Café+La+Terraza+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
+    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp"
+      "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -208,14 +208,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Café+Sensorial+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
+    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp"
+      "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -277,14 +277,14 @@ const NEGOCIOS = [
     "email": "cafeinacoffeeshop@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Cafeína+Coffee+Shop+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
+    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp"
+      "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -397,22 +397,22 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "",
-    "imagen": "./pautantes/finca_la_abundancia/3.webp",
+    "imagen": "/pautantes/finca_la_abundancia/3.webp",
     "logo": "",
     "multimedia": {
       "fotos": [
-        "./pautantes/finca_la_abundancia/3.webp",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
+        "/pautantes/finca_la_abundancia/3.webp",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/finca_la_abundancia/3.webp",
-      "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
-      "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
-      "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
+      "/pautantes/finca_la_abundancia/3.webp",
+      "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
+      "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
+      "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -466,18 +466,18 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "",
-    "imagen": "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-    "logo": "./pautantes/hotel-lumina/logo_hotel_lumina.webp",
+    "imagen": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+    "logo": "/pautantes/hotel-lumina/logo_hotel_lumina.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-        "./pautantes/hotel-lumina/logo_hotel_lumina.webp"
+        "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+        "/pautantes/hotel-lumina/logo_hotel_lumina.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-      "./pautantes/hotel-lumina/logo_hotel_lumina.webp"
+      "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+      "/pautantes/hotel-lumina/logo_hotel_lumina.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -532,15 +532,15 @@ const NEGOCIOS = [
     "url": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/hotel-palta/logo_palta_hotel.webp",
+    "logo": "/pautantes/hotel-palta/logo_palta_hotel.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hotel-palta/logo_palta_hotel.webp"
+        "/pautantes/hotel-palta/logo_palta_hotel.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/hotel-palta/logo_palta_hotel.webp"
+      "/pautantes/hotel-palta/logo_palta_hotel.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -595,15 +595,15 @@ const NEGOCIOS = [
     "url": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/lumina_hotel/logo_lumina_hotel.webp",
+    "logo": "/pautantes/lumina_hotel/logo_lumina_hotel.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/lumina_hotel/logo_lumina_hotel.webp"
+        "/pautantes/lumina_hotel/logo_lumina_hotel.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/lumina_hotel/logo_lumina_hotel.webp"
+      "/pautantes/lumina_hotel/logo_lumina_hotel.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -658,15 +658,15 @@ const NEGOCIOS = [
     "url": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/mirador-encanto/logo_mirador_encanto.webp",
+    "logo": "/pautantes/mirador-encanto/logo_mirador_encanto.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/mirador-encanto/logo_mirador_encanto.webp"
+        "/pautantes/mirador-encanto/logo_mirador_encanto.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/mirador-encanto/logo_mirador_encanto.webp"
+      "/pautantes/mirador-encanto/logo_mirador_encanto.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -721,15 +721,15 @@ const NEGOCIOS = [
     "url": "",
     "maps": "",
     "imagen": "",
-    "logo": "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
+    "logo": "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
+        "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
+      "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -849,14 +849,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Queso+%26+Café+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
+    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp"
+      "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -969,24 +969,24 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "",
-    "imagen": "./pautantes/turismo_panaca/foto_turismo_1.webp",
-    "logo": "./pautantes/turismo_panaca/logo_turismo_panaca.webp",
+    "imagen": "/pautantes/turismo_panaca/foto_turismo_1.webp",
+    "logo": "/pautantes/turismo_panaca/logo_turismo_panaca.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/turismo_panaca/foto_turismo_1.webp",
-        "./pautantes/turismo_panaca/foto_turismo_2.webp",
-        "./pautantes/turismo_panaca/foto_turismo_3.webp",
-        "./pautantes/turismo_panaca/foto_turismo_4.webp",
-        "./pautantes/turismo_panaca/logo_turismo_panaca.webp"
+        "/pautantes/turismo_panaca/foto_turismo_1.webp",
+        "/pautantes/turismo_panaca/foto_turismo_2.webp",
+        "/pautantes/turismo_panaca/foto_turismo_3.webp",
+        "/pautantes/turismo_panaca/foto_turismo_4.webp",
+        "/pautantes/turismo_panaca/logo_turismo_panaca.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/turismo_panaca/foto_turismo_1.webp",
-      "./pautantes/turismo_panaca/foto_turismo_2.webp",
-      "./pautantes/turismo_panaca/foto_turismo_3.webp",
-      "./pautantes/turismo_panaca/foto_turismo_4.webp",
-      "./pautantes/turismo_panaca/logo_turismo_panaca.webp"
+      "/pautantes/turismo_panaca/foto_turismo_1.webp",
+      "/pautantes/turismo_panaca/foto_turismo_2.webp",
+      "/pautantes/turismo_panaca/foto_turismo_3.webp",
+      "/pautantes/turismo_panaca/foto_turismo_4.webp",
+      "/pautantes/turismo_panaca/logo_turismo_panaca.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1045,14 +1045,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Anatolia+Armenia",
-    "imagen": "./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
+    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
+      "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1115,14 +1115,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Reserva+Natural+Cascadas+de+Río+Verde+Cordoba",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp"
+      "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1182,14 +1182,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Classic+Arepa+Town+Fast+Food+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
+    "imagen": "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Comidas_Rapidas/arepa_town.webp"
+      "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -1251,18 +1251,18 @@ const NEGOCIOS = [
     "email": "",
     "url": "soleden.co",
     "maps": "https://soleden.co",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
-    "logo": "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+    "logo": "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
-        "./pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
+        "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+        "/pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
-      "./pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
+      "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+      "/pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1321,14 +1321,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Dos+Cielos+Boutique+de+Licores+Armenia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
+    "imagen": "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp"
+      "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1389,14 +1389,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "www.calarca.net/ecoparquepenasblancas",
     "maps": "https://www.calarca.net/ecoparquepenasblancas",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
+      "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1456,14 +1456,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "www.laberintomilcaminos.com",
     "maps": "https://www.laberintomilcaminos.com",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
+      "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -1523,14 +1523,14 @@ const NEGOCIOS = [
     "email": "larutadelcacaogenova@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Finca+Las+Flores+Genova",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
+      "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -1591,14 +1591,14 @@ const NEGOCIOS = [
     "email": "comunicaciones@jardinbotanicoquindio.org",
     "url": "",
     "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
+      "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1657,14 +1657,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=John+Chewing+Food+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
+    "imagen": "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp"
+      "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -1724,14 +1724,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=La+Feria+del+Plátano+Armenia",
-    "imagen": "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
+    "imagen": "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp"
+      "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1790,14 +1790,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=La+Fogata+Express+Circasia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
+    "imagen": "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp"
+      "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -1858,14 +1858,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
-    "imagen": "./pautas_publicitarias/Cocteles_licores/la_fogata.webp",
+    "imagen": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Cocteles_licores/la_fogata.webp"
+      "/pautas_publicitarias/Cocteles_licores/la_fogata.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1926,14 +1926,14 @@ const NEGOCIOS = [
     "email": "granjaluluquimbaya@yahoo.es",
     "url": "www.granjamamalulu.com",
     "maps": "https://www.granjamamalulu.com",
-    "imagen": "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp"
+      "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -1992,14 +1992,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=MostRicos+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
+    "imagen": "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Comidas_Rapidas/mostricos.webp"
+      "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2060,14 +2060,14 @@ const NEGOCIOS = [
     "email": "luchorecuca@hotmail.com",
     "url": "www.recuca.com",
     "maps": "https://maps.google.com/?q=Recuca+Calarca",
-    "imagen": "./assets/images/paisajes/48159.webp",
+    "imagen": "/assets/images/paisajes/48159.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./assets/images/paisajes/48159.webp"
+      "/assets/images/paisajes/48159.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2128,14 +2128,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Reina+Querida+Armenia",
-    "imagen": "./pautas_publicitarias/postres_y_dulces/reina__querida.webp",
+    "imagen": "/pautas_publicitarias/postres_y_dulces/reina__querida.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/postres_y_dulces/reina__querida.webp"
+      "/pautas_publicitarias/postres_y_dulces/reina__querida.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2195,14 +2195,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Restaurante+Magangué+Altavista+Armenia",
-    "imagen": "./pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
+    "imagen": "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/comida_de_mar/restaurante_magangue.webp"
+      "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2262,14 +2262,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=SánDukes+Armenia",
-    "imagen": "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
+    "imagen": "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp"
+      "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2327,14 +2327,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Artesanías+Turrón+y+Café+Armenia",
-    "imagen": "./pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
+    "imagen": "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/artesanias/artesanias_turronycafe.webp"
+      "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2393,14 +2393,14 @@ const NEGOCIOS = [
     "email": "reservas@buenvuelotours.com",
     "url": "www.buenvuelotours.com",
     "maps": "https://maps.google.com/?q=Buen+Vuelo+Tours+Armenia",
-    "imagen": "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
+    "imagen": "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp"
+      "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2460,14 +2460,14 @@ const NEGOCIOS = [
     "email": "caminoalfutbolarmenia@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Camino+al+Fútbol+Armenia",
-    "imagen": "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
+    "imagen": "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp"
+      "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2533,14 +2533,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Centro+Comercial+SanSur+Armenia",
-    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
+    "imagen": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp"
+      "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2598,14 +2598,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Cerámicas+El+Alfarero+Circasia",
-    "imagen": "./pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
+    "imagen": "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/artesanias/ceramicas_alfarero.webp"
+      "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2666,14 +2666,14 @@ const NEGOCIOS = [
     "email": "diana.prieto@asesorsura.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Confia+Seguros+Armenia",
-    "imagen": "./pautas_publicitarias/seguros/seguros_confia.webp",
+    "imagen": "/pautas_publicitarias/seguros/seguros_confia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/seguros/seguros_confia.webp"
+      "/pautas_publicitarias/seguros/seguros_confia.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2734,14 +2734,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Diana+Seguros+Armenia",
-    "imagen": "./assets/images/decoraciones/2151973988.webp",
+    "imagen": "/assets/images/decoraciones/2151973988.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./assets/images/decoraciones/2151973988.webp"
+      "/assets/images/decoraciones/2151973988.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2801,14 +2801,14 @@ const NEGOCIOS = [
     "email": "gerenciajoselu@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_joselu.webp",
+    "imagen": "/pautas_publicitarias/Transportes/transportes_joselu.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Transportes/transportes_joselu.webp"
+      "/pautas_publicitarias/Transportes/transportes_joselu.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2866,14 +2866,14 @@ const NEGOCIOS = [
     "email": "cuyabrito2@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Juan+Arrubla+Armenia",
-    "imagen": "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
+    "imagen": "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp"
+      "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -2933,14 +2933,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Mocca+Aventura+y+Café",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_mocca.webp",
+    "imagen": "/pautas_publicitarias/Transportes/transportes_mocca.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Transportes/transportes_mocca.webp"
+      "/pautas_publicitarias/Transportes/transportes_mocca.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -2999,14 +2999,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Orquesta+Quinta+Base+Armenia",
-    "imagen": "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
+    "imagen": "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp"
+      "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3066,14 +3066,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Radio+Taxi+del+Quindío",
-    "imagen": "./pautas_publicitarias/Transportes/radio_taxi.webp",
+    "imagen": "/pautas_publicitarias/Transportes/radio_taxi.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Transportes/radio_taxi.webp"
+      "/pautas_publicitarias/Transportes/radio_taxi.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3134,14 +3134,14 @@ const NEGOCIOS = [
     "email": "secretariatransequin@gmail.com",
     "url": "www.unioncafetera.com",
     "maps": "https://www.unioncafetera.com",
-    "imagen": "./pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
+    "imagen": "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Transportes/transportes_union_cafetera.webp"
+      "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3207,14 +3207,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "WWW.UNICENTRODEARMENIA.COM",
     "maps": "https://www.unicentrodearmenia.com",
-    "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
+    "imagen": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp"
+      "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3274,26 +3274,26 @@ const NEGOCIOS = [
     "email": "",
     "url": "www.hotelcampestrealmanativa.com",
     "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
-    "logo": "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+    "logo": "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
-        "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
+        "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
-      "./pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
-      "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
-      "./pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
-      "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
-      "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
+      "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+      "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+      "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+      "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+      "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
+      "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3353,14 +3353,14 @@ const NEGOCIOS = [
     "email": "casacampestrelacosecha@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
+      "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3440,8 +3440,8 @@ const NEGOCIOS = [
     "email": "contacto@fincaelocasosalento.com",
     "url": "https://web.fincaelocasosalento.com/",
     "maps": "https://maps.google.com/?q=Finca+El+Ocaso+Salento",
-    "imagen": "./pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
-    "logo": "./pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
+    "imagen": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
+    "logo": "/pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
     "multimedia": {
       "fotos": [
         "foto_casa_ocaso.webp"
@@ -3512,16 +3512,16 @@ const NEGOCIOS = [
     "email": "haciendamoraleja@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Hacienda+Moraleja+Calarca",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
-    "logo": "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+    "logo": "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp",
     "multimedia": {
       "fotos": [
-        "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
+        "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
       ],
       "videos": []
     },
     "galeria": [
-      "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
+      "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -3582,14 +3582,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "www.hotelcampestrecafecafe.com",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
+      "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3650,14 +3650,14 @@ const NEGOCIOS = [
     "email": "reservas@deliriocampestre.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Hotel+Delirio+Campestre+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp"
+      "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -3718,14 +3718,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
+      "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3786,14 +3786,14 @@ const NEGOCIOS = [
     "email": "hotelsanjeronimoarmenia@gmail.com",
     "url": "",
     "maps": "https://maps.google.com/?q=Hotel+San+Jerónimo+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp"
+      "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [
@@ -3856,14 +3856,14 @@ const NEGOCIOS = [
     "email": "reservas@isavictoryhotel.com",
     "url": "www.isavictoryhotelboutique.com.co",
     "maps": "https://maps.google.com/?q=Isa+Victory+Hotel+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp"
+      "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3927,14 +3927,14 @@ const NEGOCIOS = [
     "email": "reservaslaflorestahotel@gmail.com",
     "url": "www.hotelcampestrelafloresta.co",
     "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
+      "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
     ],
     "nivel": "premium",
     "palabrasClave": [
@@ -3995,14 +3995,14 @@ const NEGOCIOS = [
     "email": "",
     "url": "",
     "maps": "https://maps.google.com/?q=Linaje+Salvaje+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
     "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
     },
     "galeria": [
-      "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
+      "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
     ],
     "nivel": "estandar",
     "palabrasClave": [

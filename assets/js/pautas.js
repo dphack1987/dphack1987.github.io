@@ -4,7 +4,7 @@
 
   async function loadPautantes(){
     try{
-      const res = await fetch('./data/pautantes.json');
+      const res = await fetch('/data/pautantes.json');
       const data = await res.json();
       // prepare lookup and modal once
       setupModal(data);
@@ -29,7 +29,7 @@
       div.innerHTML = `
         <picture>
           <source type="image/webp" srcset="${webp}">
-          <img src="${p.imagen}" alt="${p.nombre}" loading="lazy" data-pauta-id="${p.id}" style="cursor:zoom-in">
+          <img src="${p.imagen || '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp'}" alt="${p.nombre}" loading="lazy" data-pauta-id="${p.id}" style="cursor:zoom-in">
         </picture>
         <div class="pauta-desc"><strong>${p.nombre}</strong><p>${p.desc||''}</p>
         <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp</a><a href="${detailUrl}" class="btn-maps">📄 Ver ficha</a><a href="#" class="btn-maps" data-pauta-map="${p.maps||'#'}">📍 Llegar</a></div>
@@ -61,7 +61,7 @@
     overlay.id = 'pautaModalOverlay';
     overlay.innerHTML = `
       <div class="pauta-modal" id="pautaModal">
-        <div class="pauta-media"><img src="" alt=""></div>
+        <div class="pauta-media"><img src="/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp" alt=""></div>
         <div class="pauta-body">
           <h3 id="pautaTitle"></h3>
           <p id="pautaDesc"></p>
@@ -94,7 +94,7 @@
     modal.querySelector('.pauta-media').innerHTML = `
       <picture>
         <source type="image/webp" srcset="${webp}">
-        <img src="${item.imagen}" alt="${item.nombre}" loading="lazy">
+        <img src="${item.imagen || '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp'}" alt="${item.nombre}" loading="lazy">
       </picture>`;
     document.getElementById('pautaTitle').textContent = item.nombre;
     document.getElementById('pautaDesc').textContent = item.desc || '';

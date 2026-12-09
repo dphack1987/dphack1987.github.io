@@ -4,12 +4,22 @@
   "slug": "circasia",
   "title": "Circasia, Quindío: El Pueblo más Bonito del Mundo - Guía Oficial 2026",
   "description": "Conoce Circasia, el pueblo más bonito del mundo según National Geographic. Guía completa de alojamientos, sitios turísticos y gastronomía.",
-  "keywords": ["Circasia", "Quindío", "Eje Cafetero", "Pueblo más Bonito del Mundo", "Colombia"],
+  "keywords": [
+    "Circasia",
+    "Quindío",
+    "Eje Cafetero",
+    "Pueblo más Bonito del Mundo",
+    "Colombia"
+  ],
   "coordenadas": {
     "lat": 4.6167,
-    "lng": -75.6333
+    "lng": -75.6333,
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
-  "banner": "./assets/images/paisajes/56855.webp",
+  "banner": "/assets/images/paisajes/56855.webp",
   "atractivos": [],
   "alojamientos": [],
   "gastronomia": [],
@@ -29,6 +39,14 @@
       "addressLocality": "Circasia",
       "addressRegion": "Quindío",
       "addressCountry": "CO"
-    }
-  }
+    },
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+  },
+  "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
 }

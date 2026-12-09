@@ -59,7 +59,7 @@ function getPlanSlug(){
 }
 
 function fetchPriceData(){
-  return fetch('../data/prices.json').then(res=>res.json()).catch(()=> (window._priceData || {}));
+  return fetch('/data/prices.json').then(res=>res.json()).catch(()=> (window._priceData || {}));
 }
 
 function renderGallery(gallery, planSlug){

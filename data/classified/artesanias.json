@@ -9,7 +9,11 @@
       "6067339858",
       "3103983619"
     ],
-    "instagram": "@turronycafeaxm"
+    "instagram": "@turronycafeaxm",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "ceramicas-el-alfarero",
@@ -17,6 +21,10 @@
     "tipo": "Artesanías",
     "descripcion": "Alfarería con vasijas de arcilla en Circasia.",
     "direccion": "Centro Artesanal Plaza de Bolívar, Circasia",
-    "telefono": "3206178498"
+    "telefono": "3206178498",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

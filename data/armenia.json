@@ -4,12 +4,22 @@
   "slug": "armenia",
   "title": "Armenia, Quindío: La Ciudad de la Eterna Primavera - Guía Oficial 2026",
   "description": "Descubre Armenia, la capital del Quindío, la ciudad de la eterna primavera. Alojamientos, sitios turísticos, gastronomía y transporte a un solo clic.",
-  "keywords": ["Armenia", "Quindío", "Ciudad de la Eterna Primavera", "Eje Cafetero", "Colombia"],
+  "keywords": [
+    "Armenia",
+    "Quindío",
+    "Ciudad de la Eterna Primavera",
+    "Eje Cafetero",
+    "Colombia"
+  ],
   "coordenadas": {
     "lat": 4.5339,
-    "lng": -75.6811
+    "lng": -75.6811,
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
-  "banner": "./assets/images/paisajes/48159.webp",
+  "banner": "/assets/images/paisajes/48159.webp",
   "atractivos": [],
   "alojamientos": [],
   "gastronomia": [],
@@ -29,6 +39,14 @@
       "addressLocality": "Armenia",
       "addressRegion": "Quindío",
       "addressCountry": "CO"
-    }
-  }
+    },
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+  },
+  "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
 }

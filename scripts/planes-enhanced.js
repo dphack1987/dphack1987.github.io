@@ -96,7 +96,7 @@ function initEnhanced(){
 
   // attempt to load price JSON files from the given folders
   async function loadPriceFiles(){
-    const candidates = ['./planes_turisticos_transporte_especial/prices.json','./planes_turisticos_transporte_taxi/prices.json','./data/prices.json'];
+    const candidates = ['/planes_turisticos_transporte_especial/prices.json','/planes_turisticos_transporte_taxi/prices.json','/data/prices.json'];
     const aggregated = {};
     for(const url of candidates){
       try{

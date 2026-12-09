@@ -7,7 +7,11 @@
     "ubicacion": "Armenia, Quindío",
     "telefono": "3174426044",
     "email": "quindiotravel@yahoo.com",
-    "website": "www.quindiotravel.net"
+    "website": "www.quindiotravel.net",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "buen-vuelo-tours",
@@ -18,7 +22,11 @@
     "whatsapp": "3012042819",
     "instagram": "@buenvuelotours",
     "email": "reservas@buenvuelotours.com",
-    "website": "www.buenvuelotours.com"
+    "website": "www.buenvuelotours.com",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "enlaces-viajes-y-turismo",
@@ -26,13 +34,21 @@
     "tipo": "Agencia de viajes y turismo",
     "descripcion": "Agencia especializada en experiencias de turismo en el Quindío.",
     "ubicacion": "Cra 13 A # 1N - 05 Local 3, Armenia, Quindío",
-    "telefono": "3226542124"
+    "telefono": "3226542124",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "turismo-panaca",
     "nombre": "Turismo PANACA",
     "tipo": "Operador turístico",
     "descripcion": "Diseñan experiencias para viajar, aprender y compartir.",
-    "website": "www.panaca.co"
+    "website": "www.panaca.co",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

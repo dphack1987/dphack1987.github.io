@@ -8,13 +8,21 @@
     "telefonos": [
       "3046102606",
       "6067358850"
-    ]
+    ],
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "unicentro-armenia",
     "nombre": "Unicentro Armenia",
     "tipo": "Centro comercial",
     "descripcion": "Centro comercial con tiendas, entretenimiento y redes activas.",
-    "instagram": "@UNICENTROARMENIAOFICIAL"
+    "instagram": "@UNICENTROARMENIAOFICIAL",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

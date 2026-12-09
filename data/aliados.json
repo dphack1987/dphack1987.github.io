@@ -14,11 +14,14 @@
     "telefono": "3156999060",
     "whatsapp": "573156999060",
     "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
     "nivel": "premium",
     "piscina": false,
     "pet": false,
-    "lujo": false
+    "lujo": false,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "finca-cafetera-el-ocaso",
@@ -35,11 +38,14 @@
     "telefono": "+573134253669",
     "whatsapp": "573134253669",
     "maps": "www.fincaelocasosalento.com",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp",
     "nivel": "premium",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "la-floresta-hotel-campestre",
@@ -60,11 +66,14 @@
     "telefono": "+573123281021",
     "whatsapp": "573123281021",
     "maps": "www.hotelcampestrelafloresta.co",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
     "nivel": "premium",
     "piscina": true,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "hacienda-moraleja",
@@ -82,11 +91,14 @@
     "telefono": "3206834432",
     "whatsapp": "573206834432",
     "maps": "https://maps.google.com/?q=Hacienda+Moraleja+Calarca",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
     "nivel": "estandar",
     "piscina": false,
     "pet": false,
-    "lujo": false
+    "lujo": false,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "alma-nativa-hotel-campestre",
@@ -103,11 +115,14 @@
     "telefono": "+57 310 575 2469",
     "whatsapp": "+573105752469",
     "maps": "www.hotelcampestrealmanativa.com",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
     "nivel": "premium",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "hotel-cafe-cafe-campestre",
@@ -120,11 +135,14 @@
     "telefono": "3114187558",
     "whatsapp": "",
     "maps": "www.hotelcampestrecafecafe.com",
-    "imagen": "./assets/images/decoraciones/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "nivel": "estandar",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "hotel-delirio-campestre-quindio",
@@ -137,11 +155,14 @@
     "telefono": "3202568458",
     "whatsapp": "",
     "maps": "",
-    "imagen": "./assets/images/decoraciones/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "nivel": "estandar",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "linaje-salvaje",
@@ -159,11 +180,14 @@
     "telefono": "+57 313 732 1433",
     "whatsapp": "3137321433",
     "maps": "https://maps.google.com/?q=Linaje+Salvaje+Quindio",
-    "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
+    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
     "nivel": "estandar",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "hotel-el-bosque",
@@ -181,11 +205,14 @@
     "telefono": "3176471482",
     "whatsapp": "573176471482",
     "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
     "nivel": "premium",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "isa-victory-hotel",
@@ -205,11 +232,14 @@
     "telefono": "067340909",
     "whatsapp": "573207707079",
     "maps": "www.isavictoryhotelboutique.com.co",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
     "nivel": "premium",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   },
   {
     "id": "hotel-san-jeronimo",
@@ -227,10 +257,13 @@
     "telefono": "+573108314719",
     "whatsapp": "573108314719",
     "maps": "https://maps.google.com/?q=Hotel+San+Jerónimo+Armenia",
-    "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
+    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
     "nivel": "estandar",
     "piscina": false,
     "pet": false,
-    "lujo": true
+    "lujo": true,
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

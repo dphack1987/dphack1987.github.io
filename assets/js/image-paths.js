@@ -1,5 +1,5 @@
 (function () {
-  const PLACEHOLDER = './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp';
+  const PLACEHOLDER = '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp';
 
   const PATH_FIXES = {
     './pautas/p1.png': './assets/images/decoraciones/2149015443.webp',
@@ -41,8 +41,8 @@
     './pautas_publicitarias/Alquiler_de_fincas/finca_cafetera_el_ocaso.webp': './pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp',
     './pautas_publicitarias/Alquiler_de_fincas/hotel_cafe_cafe_campestre.webp': './pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp',
     './pautas_publicitarias/Alquiler_de_fincas/hotel_delirio_campestre_quindio.png': PLACEHOLDER,
-    './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp': './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo.webp',
-    './pautas_publicitarias/hoteles_armenia/hotel_san-jeronimo.png': './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo.webp',
+    './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp': './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp',
+    './pautas_publicitarias/hoteles_armenia/hotel_san-jeronimo.png': './pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp',
     './pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp': './pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp',
     './pautas_publicitarias/Comidas_Rapidas/arepa_town.webp': './pautas_publicitarias/Comidas_Rapidas/arepa_town.webp',
     './pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp': './pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp',

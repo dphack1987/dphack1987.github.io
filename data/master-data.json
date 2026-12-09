@@ -23,14 +23,14 @@
         "sitios turísticos Armenia"
       ],
       "textoSeo": "Armenia es la base ideal para descubrir hoteles, restaurantes, transporte y atractivos del Quindío. Desde la ciudad puedes llegar con facilidad a fincas, parques y rutas del Eje Cafetero.",
-      "banner": "./assets/images/paisajes/48159.webp",
+      "banner": "/assets/images/paisajes/48159.webp",
       "ctaPrincipal": {
         "texto": "Reservar alojamiento en Armenia",
-        "url": "./alojamientos.html"
+        "url": "/alojamientos.html"
       },
       "ctaSecundaria": {
         "texto": "Solicitar transporte",
-        "url": "./empresas-de-transporte.html"
+        "url": "/empresas-de-transporte.html"
       },
       "destacados": [
         "Alojamientos",
@@ -45,7 +45,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Armenia_(Colombia)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "circasia",
@@ -69,14 +73,14 @@
         "qué ver en Circasia"
       ],
       "textoSeo": "Circasia combina arquitectura, paisaje y tradición en un municipio perfecto para recorrer en un día o en una escapada de fin de semana por el Quindío.",
-      "banner": "./assets/images/paisajes/56855.webp",
+      "banner": "/assets/images/paisajes/56855.webp",
       "ctaPrincipal": {
         "texto": "Explorar Circasia",
-        "url": "./alojamientos.html"
+        "url": "/alojamientos.html"
       },
       "ctaSecundaria": {
         "texto": "Ver sitios turísticos",
-        "url": "./sitios-turisticos.html"
+        "url": "/sitios-turisticos.html"
       },
       "destacados": [
         "Pueblo patrimonial",
@@ -91,7 +95,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Circasia_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "salento",
@@ -115,14 +123,14 @@
         "turismo en Salento"
       ],
       "textoSeo": "Salento es uno de los municipios más visitados del Quindío, ideal para turismo de naturaleza, fotografía, gastronomía y escapadas románticas.",
-      "banner": "./assets/images/paisajes/10834.webp",
+      "banner": "/assets/images/paisajes/10834.webp",
       "ctaPrincipal": {
         "texto": "Planear viaje a Salento",
-        "url": "./alojamientos.html"
+        "url": "/alojamientos.html"
       },
       "ctaSecundaria": {
         "texto": "Ver rutas y sitios",
-        "url": "./sitios-turisticos.html"
+        "url": "/sitios-turisticos.html"
       },
       "destacados": [
         "Valle del Cocora",
@@ -137,7 +145,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Salento_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "montenegro",
@@ -160,7 +172,7 @@
         "turismo Montenegro"
       ],
       "textoSeo": "Montenegro ofrece una mezcla de cultura cafetera, naturaleza y actividades para familias y viajeros que buscan vivir el Quindío de forma activa.",
-      "banner": "./assets/images/paisajes/5860.webp",
+      "banner": "/assets/images/5860.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -169,7 +181,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Montenegro_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "filandia",
@@ -192,7 +208,7 @@
         "turismo Filandia"
       ],
       "textoSeo": "Filandia es perfecto para quienes buscan paisaje, tranquilidad y un ambiente romántico en el corazón del Quindío.",
-      "banner": "./assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg",
+      "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -201,7 +217,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Filandia"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "calarca",
@@ -224,7 +244,7 @@
         "turismo Calarcá"
       ],
       "textoSeo": "Calarcá es un punto estratégico para disfrutar del café, la gastronomía, el hospedaje y las rutas del Quindío con mucha comodidad.",
-      "banner": "./assets/images/paisajes/48159.webp",
+      "banner": "/assets/images/paisajes/48159.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -233,7 +253,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Calarc%C3%A1"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-tebaida",
@@ -256,7 +280,7 @@
         "turismo La Tebaida"
       ],
       "textoSeo": "La Tebaida ofrece tranquilidad, naturaleza y espacios ideales para descansar en el Quindío con una experiencia más pausada.",
-      "banner": "./assets/images/paisajes/56855.webp",
+      "banner": "/assets/images/paisajes/56855.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -265,7 +289,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/La_Tebaida"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "ginebra",
@@ -288,7 +316,7 @@
         "turismo en Ginebra"
       ],
       "textoSeo": "Ginebra es una opción perfecta para quienes buscan un destino más tranquilo, cercano a la naturaleza y cercano a las rutas del Quindío.",
-      "banner": "./assets/images/paisajes/10834.webp",
+      "banner": "/assets/images/paisajes/10834.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -297,7 +325,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Ginebra_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "quimbaya",
@@ -320,7 +352,7 @@
         "turismo Quimbaya"
       ],
       "textoSeo": "Quimbaya ofrece una experiencia auténtica del Eje Cafetero con su arquitectura tradicional, fincas cafeteras y ambiente tranquilo, ideal para desconectar y disfrutar de la cultura del café.",
-      "banner": "./assets/images/paisajes/67890.jpg",
+      "banner": "/assets/images/paisajes/10834.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -329,7 +361,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Quimbaya"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "buenavista",
@@ -352,7 +388,7 @@
         "naturaleza"
       ],
       "textoSeo": "Buenavista es el destino ideal para los amantes de la naturaleza y las vistas panorámicas, con senderos, reservas naturales y una experiencia tranquila en el corazón del Quindío.",
-      "banner": "./assets/images/paisajes/78901.jpg",
+      "banner": "/assets/images/paisajes/48159.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -361,7 +397,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Buenavista_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "pijao",
@@ -384,7 +424,7 @@
         "turismo rural"
       ],
       "textoSeo": "Pijao es joya cafetera del Quindío con paisajes montañosos, fincas tradicionales y una experiencia rural auténtica. Perfecto para quienes buscan desconectar en la naturaleza.",
-      "banner": "./assets/images/paisajes/89012.jpg",
+      "banner": "/assets/images/paisajes/56855.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -393,7 +433,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/Pijao"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cordoba",
@@ -416,7 +460,7 @@
         "turismo rural"
       ],
       "textoSeo": "Córdoba ofrece un escape rural tranquilo con paisajes verdes, agricultura tradicional y una experiencia auténtica del campo quindiano, ideal para descansar y reconectar.",
-      "banner": "./assets/images/paisajes/90123.jpg",
+      "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -425,7 +469,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "genova",
@@ -448,7 +496,7 @@
         "ecoturismo"
       ],
       "textoSeo": "Génova es el paraíso natural del Quindío con reservas ecológicas, senderos montañosos y biodiversidad excepcional. El destino perfecto para amantes de la naturaleza y el ecoturismo.",
-      "banner": "./assets/images/paisajes/01234.jpg",
+      "banner": "/assets/images/paisajes/Quindío.webp",
       "author": {
         "name": "Equipo Mapa Turístico del Quindío",
         "email": "contacto@mapaturisticodelquindio.com",
@@ -457,7 +505,11 @@
       "schema": {
         "@type": "City",
         "sameAs": "https://es.wikipedia.org/wiki/G%C3%A9nova_(Quind%C3%ADo)"
-      }
+      },
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "negocios": [
@@ -485,14 +537,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Café+La+Terraza+Armenia",
-      "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp"
+        "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -524,7 +576,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cafe-sensorial",
@@ -551,14 +605,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Café+Sensorial+Armenia",
-      "imagen": "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp"
+        "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -590,7 +644,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cafeina-coffee-shop",
@@ -618,14 +674,14 @@
       "email": "cafeinacoffeeshop@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Cafeína+Coffee+Shop+Armenia",
-      "imagen": "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp"
+        "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -657,7 +713,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-la-alejandra-territorio-paisaje",
@@ -677,8 +735,8 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
@@ -714,7 +772,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca_la_abundancia",
@@ -734,22 +794,22 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "./pautantes/finca_la_abundancia/3.webp",
-      "logo": "",
+      "imagen": "/pautantes/finca_la_abundancia/3.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/finca_la_abundancia/3.webp",
-          "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
-          "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
-          "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
+          "/pautantes/finca_la_abundancia/3.webp",
+          "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
+          "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
+          "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/finca_la_abundancia/3.webp",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
-        "./pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
+        "/pautantes/finca_la_abundancia/3.webp",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -781,7 +841,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-lumina",
@@ -801,18 +863,18 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-      "logo": "./pautantes/hotel-lumina/logo_hotel_lumina.webp",
+      "imagen": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+      "logo": "/pautantes/hotel-lumina/logo_hotel_lumina.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-          "./pautantes/hotel-lumina/logo_hotel_lumina.webp"
+          "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+          "/pautantes/hotel-lumina/logo_hotel_lumina.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-        "./pautantes/hotel-lumina/logo_hotel_lumina.webp"
+        "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+        "/pautantes/hotel-lumina/logo_hotel_lumina.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -844,7 +906,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-palta",
@@ -864,16 +928,16 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "./pautantes/hotel-palta/logo_palta_hotel.webp",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/pautantes/hotel-palta/logo_palta_hotel.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/hotel-palta/logo_palta_hotel.webp"
+          "/pautantes/hotel-palta/logo_palta_hotel.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/hotel-palta/logo_palta_hotel.webp"
+        "/pautantes/hotel-palta/logo_palta_hotel.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -905,7 +969,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "lumina_hotel",
@@ -925,16 +991,16 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "./pautantes/lumina_hotel/logo_lumina_hotel.webp",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/pautantes/lumina_hotel/logo_lumina_hotel.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/lumina_hotel/logo_lumina_hotel.webp"
+          "/pautantes/lumina_hotel/logo_lumina_hotel.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/lumina_hotel/logo_lumina_hotel.webp"
+        "/pautantes/lumina_hotel/logo_lumina_hotel.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -966,7 +1032,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mirador-encanto",
@@ -986,16 +1054,16 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "./pautantes/mirador-encanto/logo_mirador_encanto.webp",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/pautantes/mirador-encanto/logo_mirador_encanto.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/mirador-encanto/logo_mirador_encanto.webp"
+          "/pautantes/mirador-encanto/logo_mirador_encanto.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/mirador-encanto/logo_mirador_encanto.webp"
+        "/pautantes/mirador-encanto/logo_mirador_encanto.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1027,7 +1095,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "parque_los_arrieros",
@@ -1047,16 +1117,16 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
+          "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
+        "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1088,7 +1158,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "qinti-parque-en-la-montana",
@@ -1108,8 +1180,8 @@
       "email": "qintiparque@gmail.com",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
@@ -1145,7 +1217,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "queso-y-cafe",
@@ -1172,14 +1246,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Queso+%26+Café+Armenia",
-      "imagen": "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp"
+        "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -1211,7 +1285,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "restaurante_el_roble",
@@ -1231,8 +1307,8 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "",
-      "logo": "",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
@@ -1268,7 +1344,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "turismo_panaca",
@@ -1288,24 +1366,24 @@
       "email": "",
       "url": "",
       "maps": "",
-      "imagen": "./pautantes/turismo_panaca/foto_turismo_1.webp",
-      "logo": "./pautantes/turismo_panaca/logo_turismo_panaca.webp",
+      "imagen": "/pautantes/turismo_panaca/foto_turismo_1.webp",
+      "logo": "/pautantes/turismo_panaca/logo_turismo_panaca.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/turismo_panaca/foto_turismo_1.webp",
-          "./pautantes/turismo_panaca/foto_turismo_2.webp",
-          "./pautantes/turismo_panaca/foto_turismo_3.webp",
-          "./pautantes/turismo_panaca/foto_turismo_4.webp",
-          "./pautantes/turismo_panaca/logo_turismo_panaca.webp"
+          "/pautantes/turismo_panaca/foto_turismo_1.webp",
+          "/pautantes/turismo_panaca/foto_turismo_2.webp",
+          "/pautantes/turismo_panaca/foto_turismo_3.webp",
+          "/pautantes/turismo_panaca/foto_turismo_4.webp",
+          "/pautantes/turismo_panaca/logo_turismo_panaca.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/turismo_panaca/foto_turismo_1.webp",
-        "./pautantes/turismo_panaca/foto_turismo_2.webp",
-        "./pautantes/turismo_panaca/foto_turismo_3.webp",
-        "./pautantes/turismo_panaca/foto_turismo_4.webp",
-        "./pautantes/turismo_panaca/logo_turismo_panaca.webp"
+        "/pautantes/turismo_panaca/foto_turismo_1.webp",
+        "/pautantes/turismo_panaca/foto_turismo_2.webp",
+        "/pautantes/turismo_panaca/foto_turismo_3.webp",
+        "/pautantes/turismo_panaca/foto_turismo_4.webp",
+        "/pautantes/turismo_panaca/logo_turismo_panaca.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1337,7 +1415,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "anatolia",
@@ -1362,14 +1442,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Anatolia+Armenia",
-      "imagen": "./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
+        "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1401,7 +1481,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "cascadas-rio-verde",
@@ -1430,14 +1512,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Reserva+Natural+Cascadas+de+Río+Verde+Cordoba",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp"
+        "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1469,7 +1551,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "arepa-town",
@@ -1495,14 +1579,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Classic+Arepa+Town+Fast+Food+Armenia",
-      "imagen": "./pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Comidas_Rapidas/arepa_town.webp"
+        "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -1534,7 +1618,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "complejo-soleden",
@@ -1562,18 +1648,18 @@
       "email": "",
       "url": "soleden.co",
       "maps": "https://soleden.co",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
-      "logo": "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+      "logo": "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
-          "./pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
+          "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+          "/pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
-        "./pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
+        "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+        "/pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1605,7 +1691,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "dos-cielos-boutique",
@@ -1630,14 +1718,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Dos+Cielos+Boutique+de+Licores+Armenia",
-      "imagen": "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp"
+        "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1669,7 +1757,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "ecoparque-penas-blancas",
@@ -1696,14 +1786,14 @@
       "email": "",
       "url": "www.calarca.net/ecoparquepenasblancas",
       "maps": "https://www.calarca.net/ecoparquepenasblancas",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
+        "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1735,7 +1825,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "el-laberinto-mil-caminos",
@@ -1761,14 +1853,14 @@
       "email": "",
       "url": "www.laberintomilcaminos.com",
       "maps": "https://www.laberintomilcaminos.com",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
+        "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -1800,7 +1892,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-las-flores",
@@ -1826,14 +1920,14 @@
       "email": "larutadelcacaogenova@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Finca+Las+Flores+Genova",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
+        "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -1865,7 +1959,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "jardin-botanico-del-quindio",
@@ -1892,14 +1988,14 @@
       "email": "comunicaciones@jardinbotanicoquindio.org",
       "url": "",
       "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
+        "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -1931,7 +2027,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "john-chewing-food",
@@ -1956,14 +2054,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=John+Chewing+Food+Armenia",
-      "imagen": "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp"
+        "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -1995,7 +2093,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-feria-del-platano",
@@ -2021,14 +2121,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=La+Feria+del+Plátano+Armenia",
-      "imagen": "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp"
+        "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2060,7 +2160,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-fogata-express",
@@ -2085,14 +2187,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=La+Fogata+Express+Circasia",
-      "imagen": "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp"
+        "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2124,7 +2226,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-fogata-steak-house",
@@ -2151,14 +2255,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
-      "imagen": "./pautas_publicitarias/Cocteles_licores/la_fogata.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Cocteles_licores/la_fogata.webp"
+        "/pautas_publicitarias/Cocteles_licores/la_fogata.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2190,7 +2294,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-pequena-granja-mama-lulu",
@@ -2217,14 +2323,14 @@
       "email": "granjaluluquimbaya@yahoo.es",
       "url": "www.granjamamalulu.com",
       "maps": "https://www.granjamamalulu.com",
-      "imagen": "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp"
+        "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2256,7 +2362,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mostricos",
@@ -2281,14 +2389,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=MostRicos+Armenia",
-      "imagen": "./pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Comidas_Rapidas/mostricos.webp"
+        "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2320,7 +2428,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "recuca",
@@ -2347,14 +2457,14 @@
       "email": "luchorecuca@hotmail.com",
       "url": "www.recuca.com",
       "maps": "https://maps.google.com/?q=Recuca+Calarca",
-      "imagen": "./assets/images/paisajes/48159.webp",
-      "logo": "",
+      "imagen": "/assets/images/paisajes/48159.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./assets/images/paisajes/48159.webp"
+        "/assets/images/paisajes/48159.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2386,7 +2496,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "reina-querida",
@@ -2413,14 +2525,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Reina+Querida+Armenia",
-      "imagen": "./pautas_publicitarias/postres_y_dulces/reina__querida.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/postres_y_dulces/reina__querida.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/postres_y_dulces/reina__querida.webp"
+        "/pautas_publicitarias/postres_y_dulces/reina__querida.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2452,7 +2564,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "restaurante-magangue-altavista",
@@ -2478,14 +2592,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Restaurante+Magangué+Altavista+Armenia",
-      "imagen": "./pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/comida_de_mar/restaurante_magangue.webp"
+        "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2517,7 +2631,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "sandukes",
@@ -2543,14 +2659,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=SánDukes+Armenia",
-      "imagen": "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp"
+        "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2582,7 +2698,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "artesanias-turron-y-cafe",
@@ -2606,14 +2724,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Artesanías+Turrón+y+Café+Armenia",
-      "imagen": "./pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/artesanias/artesanias_turronycafe.webp"
+        "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2645,7 +2763,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "buen-vuelo-tours",
@@ -2670,14 +2790,14 @@
       "email": "reservas@buenvuelotours.com",
       "url": "www.buenvuelotours.com",
       "maps": "https://maps.google.com/?q=Buen+Vuelo+Tours+Armenia",
-      "imagen": "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp"
+        "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2709,7 +2829,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "camino-al-futbol",
@@ -2735,14 +2857,14 @@
       "email": "caminoalfutbolarmenia@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Camino+al+Fútbol+Armenia",
-      "imagen": "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp"
+        "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2774,7 +2896,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "centro-comercial-sansur",
@@ -2806,14 +2930,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Centro+Comercial+SanSur+Armenia",
-      "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp"
+        "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2845,7 +2969,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "ceramicas-el-alfarero",
@@ -2869,14 +2995,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Cerámicas+El+Alfarero+Circasia",
-      "imagen": "./pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/artesanias/ceramicas_alfarero.webp"
+        "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -2908,7 +3034,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "confia-seguros",
@@ -2935,14 +3063,14 @@
       "email": "diana.prieto@asesorsura.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Confia+Seguros+Armenia",
-      "imagen": "./pautas_publicitarias/seguros/seguros_confia.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/seguros/seguros_confia.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/seguros/seguros_confia.webp"
+        "/pautas_publicitarias/seguros/seguros_confia.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -2974,7 +3102,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "diana-seguros",
@@ -3001,14 +3131,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Diana+Seguros+Armenia",
-      "imagen": "./assets/images/decoraciones/2151973988.webp",
-      "logo": "",
+      "imagen": "/assets/images/decoraciones/2151973988.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./assets/images/decoraciones/2151973988.webp"
+        "/assets/images/decoraciones/2151973988.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -3040,7 +3170,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "joselu-transporte",
@@ -3066,14 +3198,14 @@
       "email": "gerenciajoselu@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
-      "imagen": "./pautas_publicitarias/Transportes/transportes_joselu.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Transportes/transportes_joselu.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Transportes/transportes_joselu.webp"
+        "/pautas_publicitarias/Transportes/transportes_joselu.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -3105,7 +3237,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "juan-arrubla",
@@ -3129,14 +3263,14 @@
       "email": "cuyabrito2@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Juan+Arrubla+Armenia",
-      "imagen": "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp"
+        "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -3168,7 +3302,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "mocca-aventura-y-cafe",
@@ -3194,14 +3330,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Mocca+Aventura+y+Café",
-      "imagen": "./pautas_publicitarias/Transportes/transportes_mocca.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Transportes/transportes_mocca.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Transportes/transportes_mocca.webp"
+        "/pautas_publicitarias/Transportes/transportes_mocca.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3233,7 +3369,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "orquesta-quinta-base",
@@ -3258,14 +3396,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Orquesta+Quinta+Base+Armenia",
-      "imagen": "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp"
+        "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3297,7 +3435,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "radio-taxi-quindio",
@@ -3323,14 +3463,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Radio+Taxi+del+Quindío",
-      "imagen": "./pautas_publicitarias/Transportes/radio_taxi.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Transportes/radio_taxi.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Transportes/radio_taxi.webp"
+        "/pautas_publicitarias/Transportes/radio_taxi.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3362,7 +3502,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "transportes-union-cafetera",
@@ -3389,14 +3531,14 @@
       "email": "secretariatransequin@gmail.com",
       "url": "www.unioncafetera.com",
       "maps": "https://www.unioncafetera.com",
-      "imagen": "./pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Transportes/transportes_union_cafetera.webp"
+        "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3428,7 +3570,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "unicentro-armenia",
@@ -3460,14 +3604,14 @@
       "email": "",
       "url": "WWW.UNICENTRODEARMENIA.COM",
       "maps": "https://www.unicentrodearmenia.com",
-      "imagen": "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp"
+        "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3499,7 +3643,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "alma-nativa-hotel-campestre",
@@ -3525,26 +3671,26 @@
       "email": "",
       "url": "www.hotelcampestrealmanativa.com",
       "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
-      "logo": "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+      "logo": "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
-          "./pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
-          "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
-          "./pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
-          "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
-          "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
+          "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+          "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+          "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+          "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+          "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
+          "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
-        "./pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
-        "./pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
+        "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3576,7 +3722,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "casa-campestre-la-cosecha",
@@ -3602,14 +3750,14 @@
       "email": "casacampestrelacosecha@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
+        "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3641,7 +3789,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "finca-cafetera-el-ocaso",
@@ -3687,8 +3837,8 @@
       "email": "contacto@fincaelocasosalento.com",
       "url": "https://web.fincaelocasosalento.com/",
       "maps": "https://maps.google.com/?q=Finca+El+Ocaso+Salento",
-      "imagen": "./pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
-      "logo": "./pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
+      "imagen": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
+      "logo": "/pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
       "multimedia": {
         "fotos": [
           "foto_casa_ocaso.webp"
@@ -3730,7 +3880,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hacienda-moraleja",
@@ -3757,16 +3909,16 @@
       "email": "haciendamoraleja@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Hacienda+Moraleja+Calarca",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
-      "logo": "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+      "logo": "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp",
       "multimedia": {
         "fotos": [
-          "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
+          "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
         ],
         "videos": []
       },
       "galeria": [
-        "./pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
+        "/pautantes/hacienda-moraleja/logo_hacienda_moraleja.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -3798,7 +3950,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-cafe-cafe",
@@ -3825,14 +3979,14 @@
       "email": "",
       "url": "www.hotelcampestrecafecafe.com",
       "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
+        "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3864,7 +4018,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-delirio-campestre",
@@ -3891,14 +4047,14 @@
       "email": "reservas@deliriocampestre.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Hotel+Delirio+Campestre+Quindio",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp"
+        "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -3930,7 +4086,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-el-bosque",
@@ -3957,14 +4115,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
-      "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
+        "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -3996,7 +4154,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "hotel-san-jeronimo",
@@ -4023,14 +4183,14 @@
       "email": "hotelsanjeronimoarmenia@gmail.com",
       "url": "",
       "maps": "https://maps.google.com/?q=Hotel+San+Jerónimo+Armenia",
-      "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp"
+        "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -4062,7 +4222,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "isa-victory-hotel",
@@ -4091,14 +4253,14 @@
       "email": "reservas@isavictoryhotel.com",
       "url": "www.isavictoryhotelboutique.com.co",
       "maps": "https://maps.google.com/?q=Isa+Victory+Hotel+Armenia",
-      "imagen": "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp"
+        "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -4130,7 +4292,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "la-floresta-hotel-campestre",
@@ -4160,14 +4324,14 @@
       "email": "reservaslaflorestahotel@gmail.com",
       "url": "www.hotelcampestrelafloresta.co",
       "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
+        "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
       ],
       "nivel": "premium",
       "palabrasClave": [
@@ -4199,7 +4363,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "linaje-salvaje",
@@ -4226,14 +4392,14 @@
       "email": "",
       "url": "",
       "maps": "https://maps.google.com/?q=Linaje+Salvaje+Quindio",
-      "imagen": "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
-      "logo": "",
+      "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
       "multimedia": {
         "fotos": [],
         "videos": []
       },
       "galeria": [
-        "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
+        "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
       ],
       "nivel": "estandar",
       "palabrasClave": [
@@ -4265,7 +4431,9 @@
           "Mo-Su 00:00-23:59"
         ]
       },
-      "transporte": []
+      "transporte": [],
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ],
   "categorias": [
@@ -4273,19 +4441,31 @@
       "id": "alojamiento",
       "nombre": "Alojamientos",
       "slug": "alojamientos-quindio",
-      "icono": "🏨"
+      "icono": "🏨",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "sitio-turistico",
       "nombre": "Atractivos Turísticos",
       "slug": "sitios-turisticos-quindio",
-      "icono": "🎡"
+      "icono": "🎡",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     },
     {
       "id": "gastronomia",
       "nombre": "Gastronomía",
       "slug": "gastronomia-quindio",
-      "icono": "🍽️"
+      "icono": "🍽️",
+      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+      "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
     }
   ]
 }

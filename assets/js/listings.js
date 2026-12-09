@@ -1,6 +1,6 @@
 (function(){
   async function loadCategory(category){
-    const paths = [`./data/classified/${category}.json`, `./data/${category}.json`];
+    const paths = [`/data/classified/${category}.json`, `/data/${category}.json`];
     for(const path of paths){
       try{
         const res = await fetch(path);
@@ -27,7 +27,10 @@
       telefono: item.telefono || (item.telefonos && item.telefonos[0]) || item.contacto || '',
       whatsapp: item.whatsapp || item.whatsApp || '',
       maps: item.maps || item.website || '',
-      imagen: item.imagen || item.imagenes || item.image || './assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp',
+      imagen: (typeof item.imagen === 'string' && item.imagen) ? item.imagen
+        : (Array.isArray(item.imagenes) && typeof item.imagenes[0] === 'string' && item.imagenes[0]) ? item.imagenes[0]
+        : (typeof item.image === 'string' && item.image) ? item.image
+        : '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp',
       nivel: item.nivel || 'estandar'
     };
   }

@@ -4,6 +4,10 @@
     "nombre": "Orquesta Quinta Base",
     "tipo": "Orquesta",
     "descripcion": "Orquesta para eventos con experiencia y repertorio completo.",
-    "telefono": "3136833186"
+    "telefono": "3136833186",
+    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
   }
 ]

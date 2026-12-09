@@ -23,7 +23,7 @@
 
   // Load site data for context
   let SITE_DATA = [];
-  fetch('./data/pautantes.json').then(r=>r.json()).then(j=>{SITE_DATA=j}).catch(()=>{SITE_DATA=[]});
+  fetch('/data/pautantes.json').then(r=>r.json()).then(j=>{SITE_DATA=j}).catch(()=>{SITE_DATA=[]});
 
   // Create DOM
   const container = document.createElement('div'); container.id = 'don-chucho-root';

@@ -1135,7 +1135,7 @@
         "tipo": "Seguro de Viaje",
         "municipioId": "armenia",
         "descripcion": "Seguros de viaje para turistas nacionales e internacionales. Protege tu aventura en el Quindío.",
-        "imagen": "./assets/images/decoraciones/2151973988.webp",
+        "imagen": "/assets/images/decoraciones/2151973988.webp",
         "nivel": "estandar",
         "rating": {
           "valor": 4.8,
@@ -1523,7 +1523,7 @@
         "nombre": "Armenia",
         "tipo": "municipio",
         "emoji": "🏙️",
-        "banner": "./assets/images/paisajes/48159.jpg"
+        "banner": "/assets/images/paisajes/48159.webp"
       }
     },
     {
@@ -1540,7 +1540,7 @@
         "nombre": "Circasia",
         "tipo": "municipio",
         "emoji": "🌸",
-        "banner": "./assets/images/paisajes/56855.jpg"
+        "banner": "/assets/images/paisajes/56855.webp"
       }
     },
     {
@@ -1557,7 +1557,7 @@
         "nombre": "Salento",
         "tipo": "municipio",
         "emoji": "🌄",
-        "banner": "./assets/images/paisajes/10834.jpg"
+        "banner": "/assets/images/paisajes/10834.webp"
       }
     },
     {
@@ -1574,7 +1574,7 @@
         "nombre": "Montenegro",
         "tipo": "municipio",
         "emoji": "🎡",
-        "banner": "./assets/images/paisajes/5860.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1591,7 +1591,7 @@
         "nombre": "Filandia",
         "tipo": "municipio",
         "emoji": "🌿",
-        "banner": "./assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1608,7 +1608,7 @@
         "nombre": "Calarcá",
         "tipo": "municipio",
         "emoji": "☕",
-        "banner": "./assets/images/paisajes/48159.jpg"
+        "banner": "/assets/images/paisajes/48159.webp"
       }
     },
     {
@@ -1625,7 +1625,7 @@
         "nombre": "La Tebaida",
         "tipo": "municipio",
         "emoji": "🏡",
-        "banner": "./assets/images/paisajes/56855.jpg"
+        "banner": "/assets/images/paisajes/56855.webp"
       }
     },
     {
@@ -1642,7 +1642,7 @@
         "nombre": "Ginebra",
         "tipo": "municipio",
         "emoji": "🌴",
-        "banner": "./assets/images/paisajes/10834.jpg"
+        "banner": "/assets/images/paisajes/10834.webp"
       }
     },
     {
@@ -1659,7 +1659,7 @@
         "nombre": "Quimbaya",
         "tipo": "municipio",
         "emoji": "🏡",
-        "banner": "./assets/images/paisajes/67890.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1676,7 +1676,7 @@
         "nombre": "Buenavista",
         "tipo": "municipio",
         "emoji": "🌄",
-        "banner": "./assets/images/paisajes/78901.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1693,7 +1693,7 @@
         "nombre": "Pijao",
         "tipo": "municipio",
         "emoji": "☕",
-        "banner": "./assets/images/paisajes/89012.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1710,7 +1710,7 @@
         "nombre": "Córdoba",
         "tipo": "municipio",
         "emoji": "🌾",
-        "banner": "./assets/images/paisajes/90123.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     },
     {
@@ -1727,7 +1727,7 @@
         "nombre": "Génova",
         "tipo": "municipio",
         "emoji": "🏔️",
-        "banner": "./assets/images/paisajes/01234.jpg"
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
       }
     }
   ]
