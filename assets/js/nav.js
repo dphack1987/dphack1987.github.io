@@ -130,6 +130,51 @@
   document.body.insertAdjacentHTML('afterbegin', html);
   document.body.style.paddingTop = 'var(--nav-h, 132px)';
 
+  // Bottom bar sticky mobile: Buscar · WhatsApp · Mapa
+  const salesWa = (window.MTQ_VENTAS_WHATSAPP || '').replace(/\D/g, '');
+  const waHref = salesWa
+    ? 'https://wa.me/' + salesWa + '?text=' + encodeURIComponent('Hola, quiero información sobre el Quindío y el Mapa Turístico.')
+    : `${p}alojamientos.html`;
+  const bottomBar = `
+    <nav class="bottom-bar" aria-label="Acciones rápidas">
+      <button type="button" id="bb-search" aria-label="Buscar">
+        <span class="bb-ico" aria-hidden="true">🔍</span>
+        <span>Buscar</span>
+      </button>
+      <a class="bb-wa" href="${waHref}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <span class="bb-ico" aria-hidden="true">💬</span>
+        <span>WhatsApp</span>
+      </a>
+      <a href="${p}index.html#mapa" aria-label="Mapa">
+        <span class="bb-ico" aria-hidden="true">🗺️</span>
+        <span>Mapa</span>
+      </a>
+    </nav>`;
+  document.body.insertAdjacentHTML('beforeend', bottomBar);
+
+  document.getElementById('bb-search')?.addEventListener('click', () => {
+    const input = document.getElementById('mtq-search-hero') || document.getElementById('mtq-search');
+    if (input) {
+      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      input.focus({ preventScroll: true });
+    }
+  });
+
+  // Cargar config de ventas para el WA del bottom bar (si está después)
+  if (!window.MTQ_VENTAS_WHATSAPP) {
+    const vac = document.createElement('script');
+    vac.src = p + 'assets/js/ventas-config.js';
+    vac.defer = true;
+    vac.onload = () => {
+      const n = (window.MTQ_VENTAS_WHATSAPP || '').replace(/\D/g, '');
+      const link = document.querySelector('.bottom-bar .bb-wa');
+      if (n && link) {
+        link.href = 'https://wa.me/' + n + '?text=' + encodeURIComponent('Hola, quiero información sobre el Quindío y el Mapa Turístico.');
+      }
+    };
+    document.body.appendChild(vac);
+  }
+
   // Floating transporte button (visible en todas las páginas)
   const transporteHref = p + 'empresas-de-transporte.html';
   const transporteHTML = `<div class="floating-transporte"><a class="open-transporte-btn transporte" href="${transporteHref}" aria-label="Solicitar transporte">🚍</a></div>`;
