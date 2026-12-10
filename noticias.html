@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="_Li8khNNIuoHGxeUN4UQHtEExB_Fjy1NpEIn0292dcE">
+  <title>Noticias y eventos del Quindío 2026</title>
+  <meta name="description" content="Noticias, festivales, ferias y eventos del Quindío y el Eje Cafetero. Agenda actualizada para planear tu viaje al Quindío.">
+  <link rel="canonical" href="https://www.mapaturisticodelquindio.com/noticias.html">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta property="og:title" content="Noticias y eventos del Quindío">
+  <meta property="og:description" content="Festivales, ferias y novedades del Quindío para planear tu visita.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mapaturisticodelquindio.com/noticias.html">
+  <meta property="og:image" content="https://www.mapaturisticodelquindio.com/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Noticias y eventos del Quindío",
+    "description": "Festivales, ferias, turismo y novedades del departamento del Quindío.",
+    "url": "https://www.mapaturisticodelquindio.com/noticias.html",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Mapa Turístico del Quindío",
+      "url": "https://www.mapaturisticodelquindio.com"
+    }
+  }
+  </script>
+  <script type="application/ld+json" id="noticias-jsonld">
+  []
+  </script>
+  <style>
+    .news-hero {
+      padding: 140px 24px 40px;
+      background: linear-gradient(135deg, #064e3b 0%, #059669 55%, #ecfdf5 100%);
+      color: #fff;
+    }
+    .news-hero-inner { max-width: 1100px; margin: 0 auto; }
+    .news-hero h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 12px 0 12px;
+    }
+    .news-hero p { max-width: 640px; color: rgba(255,255,255,.9); line-height: 1.7; }
+    .news-body-wrap { padding: 40px 24px 72px; }
+    .news-body-inner { max-width: 1100px; margin: 0 auto; }
+    .news-full-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 8px; }
+    .chip {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.35);
+      background: rgba(255,255,255,.12);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .chip.active, .chip:hover { background: #fff; color: #064e3b; }
+    .chip-dark {
+      border-color: rgba(6,78,59,.15);
+      background: #fff;
+      color: #064e3b;
+    }
+    .chip-dark.active, .chip-dark:hover {
+      background: #059669;
+      color: #fff;
+      border-color: #059669;
+    }
+    .empty-msg { color: #6b7280; padding: 24px 0; }
+  </style>
+</head>
+<body>
+  <script src="/assets/js/nav.js"></script>
+
+  <header class="news-hero">
+    <div class="news-hero-inner">
+      <span class="ds-eyebrow ds-eyebrow--light">Agenda del Quindío</span>
+      <h1>Noticias y eventos<br>del Quindío</h1>
+      <p>Festivales, ferias, temporada alta y novedades de los negocios del mapa. Actualizado para que planifiques tu viaje al Eje Cafetero.</p>
+      <div class="chip-row" id="news-filters">
+        <button type="button" class="chip active" data-cat="all">Todo</button>
+        <button type="button" class="chip" data-cat="Festivales">Festivales</button>
+        <button type="button" class="chip" data-cat="Eventos">Eventos</button>
+        <button type="button" class="chip" data-cat="Turismo">Turismo</button>
+        <button type="button" class="chip" data-cat="Guías">Guías</button>
+        <button type="button" class="chip" data-cat="Noticias">Noticias</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="news-body-wrap">
+    <div class="news-body-inner">
+      <div class="news-full-grid" id="news-full-grid" data-nosnippet></div>
+      <p class="empty-msg" id="news-empty" hidden>No hay noticias en esta categoría por ahora.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <div class="footer-links">
+      <a href="/">Inicio</a>
+      <a href="/municipios-del-quindio.html">Municipios</a>
+      <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/anunciate.html">Anúnciate</a>
+      <a href="/alojamientos.html">🏨 Reservar hospedaje</a>
+    </div>
+    <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
+  </footer>
+
+  <script src="/assets/js/noticias-page.js"></script>
+  <script src="/assets/js/analytics-sheets.js"></script>
+  <script src="/assets/js/metrics.js"></script>
+</body>
+</html>

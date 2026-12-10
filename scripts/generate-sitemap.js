@@ -37,6 +37,7 @@ const STATIC_PAGES = [
   'cultura-cafetera-quindio.html',
   'parques-aventura-quindio.html',
   'guia-turismo-quindio.html',
+  'noticias.html',
   '404.html'
 ].filter(p => isAllowedPath(p));
 

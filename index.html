@@ -88,6 +88,31 @@
         "@type": "Question",
         "name": "¿Puedo reservar una finca para parejas en el Quindío?",
         "acceptedAnswer": {"@type": "Answer","text": "Sí, encuentra fincas campestres y hospedajes ideales para parejas con reserva directa y precios claros."}
+      },
+      {
+        "@type": "Question",
+        "name": "¿Los negocios del mapa son verificados?",
+        "acceptedAnswer": {"@type": "Answer","text": "Sí. Todos los anunciantes pasan por verificación de datos de contacto, ubicación y oferta. Los planes premium destacan con badge dorado."}
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay comisiones por reservar por el mapa?",
+        "acceptedAnswer": {"@type": "Answer","text": "No. La reserva es directa por WhatsApp con el negocio. El mapa no cobra comisiones al turista ni al anunciate en el plan básico."}
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué municipios del Quindío cubre el mapa?",
+        "acceptedAnswer": {"@type": "Answer","text": "Armenia, Circasia, Calarcá, Filandia, Salento, Montenegro, Quimbaya, La Tebaida, Pijao, Córdoba, Génova, Buenavista y Córdoba: 13 municipios del departamento."}
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo anuncio mi negocio en el mapa turístico?",
+        "acceptedAnswer": {"@type": "Answer","text": "Entra a Anúnciate, elige un plan (desde $0/mes) y completa el formulario. Publicamos tu ficha con WhatsApp, mapa y fotos."}
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo solicitar transporte desde el aeropuerto El Edén?",
+        "acceptedAnswer": {"@type": "Answer","text": "Sí. Usa la sección de empresas de transporte o el botón flotante para solicitar taxi, van o Willys hacia Armenia, Circasia, Salento u otro destino."}
       }
     ]
   }
@@ -174,6 +199,58 @@
       <div class="trust-item"><span class="trust-ico">🏛️</span><div><strong>13 municipios</strong><small>Cobertura total del Quindío</small></div></div>
       <div class="trust-item"><span class="trust-ico">🤝</span><div><strong>60+ negocios directos</strong><small>Sin comisiones ni intermediarios</small></div></div>
       <div class="trust-item"><span class="trust-ico">💬</span><div><strong>Reserva por WhatsApp</strong><small>Respuesta rápida y confirmada</small></div></div>
+    </div>
+  </section>
+
+  <!-- Métricas: visitas y países -->
+  <section class="world-metrics" id="world-metrics" aria-label="Visitantes internacionales">
+    <div class="wm-inner">
+      <div class="wm-head">
+        <span class="sec-chip">Alcance global</span>
+        <h2 class="sec-h2" style="margin:8px 0 6px;font-size:clamp(1.3rem,2.4vw,1.75rem)">Nos visitan desde el mundo</h2>
+        <p class="wm-lead" data-metric="lead">Turistas de muchos países exploran el Quindío con nosotros</p>
+      </div>
+      <div class="wm-stats">
+        <div class="wm-stat">
+          <strong data-metric="visitas_mes">—</strong>
+          <span>Visitas este mes</span>
+        </div>
+        <div class="wm-stat">
+          <strong data-metric="visitas_total">—</strong>
+          <span>Visitas totales</span>
+        </div>
+        <div class="wm-stat">
+          <strong data-metric="paises">—</strong>
+          <span>Países</span>
+        </div>
+      </div>
+      <div class="wm-rail-wrap">
+        <div class="wm-track" data-nosnippet aria-hidden="true"></div>
+        <span class="wm-more" data-metric="more" hidden></span>
+      </div>
+      <p class="wm-updated" data-metric="updated"></p>
+    </div>
+  </section>
+
+  <!-- Pautas premium siempre arriba (rota negocios distintos) -->
+  <section class="top-pautas" aria-label="Negocios anunciantes destacados">
+    <div class="top-pautas-inner">
+      <div class="top-pautas-head">
+        <span class="sec-chip">Anunciantes</span>
+        <h2 class="sec-h2" style="margin:8px 0 4px;font-size:clamp(1.3rem,2.4vw,1.75rem)">Negocios destacados del Quindío</h2>
+        <p class="sec-sub" style="margin:0">Reserva directo por WhatsApp · Sin comisiones</p>
+      </div>
+      <div class="top-pautas-rail-wrap">
+        <div class="top-pautas-rail" id="top-pautas-rail" data-nosnippet></div>
+        <div class="top-pautas-controls">
+          <button type="button" id="top-pautas-prev" class="hero-slide-btn" aria-label="Anterior">‹</button>
+          <button type="button" id="top-pautas-next" class="hero-slide-btn" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+      <div class="top-pautas-foot">
+        <a href="/anunciate.html" class="btn-pautas" style="padding:12px 28px;font-size:0.95rem">📢 Aparece aquí · Anúnciate</a>
+        <a href="/sitios-turisticos.html" class="top-pautas-all">Ver todos los servicios →</a>
+      </div>
     </div>
   </section>
 
@@ -508,13 +585,76 @@
     </div>
   </div>
 
+  <!-- FAQ visible (alineado con JSON-LD FAQPage) -->
+  <section class="faq-section" id="faq" aria-label="Preguntas frecuentes">
+    <div class="faq-inner">
+      <div class="sec-head" style="margin-bottom:0">
+        <div class="sec-chip">Ayuda rápida</div>
+        <h2 class="sec-h2">Preguntas frecuentes</h2>
+        <p class="sec-sub">Resuestas claras antes de reservar tu viaje al Quindío</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>¿Dónde puedo reservar hospedaje en el Quindío?</summary>
+          <div class="faq-a">En MapaTuristicoDelQuindio.com puedes reservar hoteles, fincas y hospedajes sin intermediarios, con contacto directo por WhatsApp.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo llegar a Armenia desde el aeropuerto?</summary>
+          <div class="faq-a">Usa nuestra sección de transporte para solicitar un viaje desde el aeropuerto de Armenia a tu destino en el Quindío.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Puedo reservar una finca para parejas en el Quindío?</summary>
+          <div class="faq-a">Sí, encuentra fincas campestres y hospedajes ideales para parejas con reserva directa y precios claros.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Los negocios del mapa son verificados?</summary>
+          <div class="faq-a">Sí. Todos los anunciantes pasan por verificación de datos de contacto, ubicación y oferta. Los planes premium destacan con badge dorado.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Hay comisiones por reservar por el mapa?</summary>
+          <div class="faq-a">No. La reserva es directa por WhatsApp con el negocio. El mapa no cobra comisiones al turista ni al anunciate en el plan básico.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Qué municipios del Quindío cubre el mapa?</summary>
+          <div class="faq-a">Armenia, Circasia, Calarcá, Filandia, Salento, Montenegro, Quimbaya, La Tebaida, Pijao, Córdoba, Génova, Buenavista y más: 13 municipios del departamento.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo anuncio mi negocio en el mapa turístico?</summary>
+          <div class="faq-a">Entra a Anúnciate, elige un plan (desde $0/mes) y completa el formulario. Publicamos tu ficha con WhatsApp, mapa y fotos.</div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Puedo solicitar transporte desde el aeropuerto El Edén?</summary>
+          <div class="faq-a">Sí. Usa la sección de empresas de transporte o el botón flotante para solicitar taxi, van o Willys hacia Armenia, Circasia, Salento u otro destino.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Noticias y eventos del Quindío -->
+  <section class="news-section" id="noticias" aria-label="Noticias y eventos del Quindío">
+    <div class="news-inner">
+      <div class="sec-head">
+        <div class="sec-chip">Agenda</div>
+        <h2 class="sec-h2">Noticias y eventos del Quindío</h2>
+        <p class="sec-sub">Festivales, ferias y novedades para planear tu visita</p>
+      </div>
+      <div class="news-grid" id="news-grid" data-nosnippet></div>
+      <div class="news-foot">
+        <a href="/noticias.html" class="btn-pautas" style="padding:12px 28px;font-size:0.95rem">📰 Ver todas las noticias</a>
+      </div>
+    </div>
+  </section>
+
   <footer class="footer">
     <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
     <div class="footer-links">
       <a href="/municipios-del-quindio.html">Municipios</a>
       <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/noticias.html">Noticias y eventos</a>
+      <a href="/anunciate.html">Anúnciate</a>
       <a href="/alojamientos.html" class="btn-hero">🏨 Reservar hospedaje</a>
         </div>
+    <p class="footer-metrics">🌍 Visitantes de <strong data-footer-paises>18</strong> países · Reserva directa sin comisiones</p>
     <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
 
@@ -541,7 +681,12 @@
   <script src="/assets/js/map-data.geojson" type="application/geo+json"></script>
   <script src="/assets/js/image-paths.js"></script>
   <script src="/assets/js/i18n.js"></script>
+  <script src="/assets/js/whatsapp.js"></script>
+  <script src="/assets/js/analytics-sheets.js"></script>
   <script src="/assets/js/hero-slides.js"></script>
+  <script src="/assets/js/top-pautas.js"></script>
+  <script src="/assets/js/noticias.js"></script>
+  <script src="/assets/js/metrics.js"></script>
   <script src="/assets/js/app.js"></script>
   <script>
     window.addEventListener('load', () => {

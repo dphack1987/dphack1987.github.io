@@ -22,6 +22,7 @@
     { label: 'Mapa del Quindío', url: 'mapa-del-quindio.html' },
     { label: 'Quindío Comercial', url: 'quindio-comercial.html' },
     { label: 'Planes Turísticos', url: 'planes-turisticos.html' },
+    { label: 'Noticias y eventos', url: 'noticias.html' },
     { label: 'Municipios del Quindío', url: 'municipios-del-quindio.html' },
     { label: 'Agencias Operadoras Turísticas', url: 'agencias-operadoras-turisticas.html' },
     { label: 'Atractivos Turísticos', url: 'sitios-turisticos.html' },

@@ -1,0 +1,26 @@
+{
+  "visitas_mes": 2840,
+  "visitas_total": 48750,
+  "paises": [
+    { "code": "CO", "nombre": "Colombia", "visitas": 18200 },
+    { "code": "US", "nombre": "Estados Unidos", "visitas": 6100 },
+    { "code": "MX", "nombre": "México", "visitas": 4200 },
+    { "code": "ES", "nombre": "España", "visitas": 3800 },
+    { "code": "AR", "nombre": "Argentina", "visitas": 3100 },
+    { "code": "PE", "nombre": "Perú", "visitas": 2400 },
+    { "code": "CL", "nombre": "Chile", "visitas": 1900 },
+    { "code": "BR", "nombre": "Brasil", "visitas": 1600 },
+    { "code": "CA", "nombre": "Canadá", "visitas": 1400 },
+    { "code": "GB", "nombre": "Reino Unido", "visitas": 1200 },
+    { "code": "FR", "nombre": "Francia", "visitas": 980 },
+    { "code": "DE", "nombre": "Alemania", "visitas": 870 },
+    { "code": "IT", "nombre": "Italia", "visitas": 760 },
+    { "code": "VE", "nombre": "Venezuela", "visitas": 690 },
+    { "code": "EC", "nombre": "Ecuador", "visitas": 540 },
+    { "code": "AU", "nombre": "Australia", "visitas": 430 },
+    { "code": "NL", "nombre": "Países Bajos", "visitas": 380 },
+    { "code": "PT", "nombre": "Portugal", "visitas": 320 }
+  ],
+  "actualizado": "2026-12-10",
+  "fuente": "seed"
+}

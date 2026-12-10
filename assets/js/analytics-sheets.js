@@ -1,7 +1,7 @@
 /**
  * MAPA TURÍSTICO QUINDÍO - Analytics Tracker
  * Envía eventos a Google Apps Script → Google Sheets
- * 
+ *
  * Configuración requerida:
  * 1. GOOGLE_SHEET_WEBHOOK_URL = URL del Google Apps Script Deploy
  * 2. Data attributes en HTML: data-negocio-slug, data-municipio
@@ -18,7 +18,7 @@ const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzFVx2
 function getOrCreateUserId() {
   const storageKey = 'mtq_analytics_user_id';
   let userId = localStorage.getItem(storageKey);
-  
+
   if (!userId) {
     userId = 'user_' + Date.now() + '_' + Math.random().toString(36).slice(2, 9);
     try {
@@ -27,20 +27,117 @@ function getOrCreateUserId() {
       console.warn('LocalStorage no disponible:', e);
     }
   }
-  
+
   return userId;
+}
+
+// ============================================
+// PAÍS DEL VISITANTE (timezone + locale)
+// ============================================
+const TZ_TO_COUNTRY = {
+  'America/Bogota': { code: 'CO', nombre: 'Colombia' },
+  'America/Lima': { code: 'PE', nombre: 'Perú' },
+  'America/Santiago': { code: 'CL', nombre: 'Chile' },
+  'America/Argentina/Buenos_Aires': { code: 'AR', nombre: 'Argentina' },
+  'America/Sao_Paulo': { code: 'BR', nombre: 'Brasil' },
+  'America/Mexico_City': { code: 'MX', nombre: 'México' },
+  'America/Caracas': { code: 'VE', nombre: 'Venezuela' },
+  'America/Guayaquil': { code: 'EC', nombre: 'Ecuador' },
+  'America/La_Paz': { code: 'BO', nombre: 'Bolivia' },
+  'America/Asuncion': { code: 'PY', nombre: 'Paraguay' },
+  'America/Montevideo': { code: 'UY', nombre: 'Uruguay' },
+  'America/Panama': { code: 'PA', nombre: 'Panamá' },
+  'America/Costa_Rica': { code: 'CR', nombre: 'Costa Rica' },
+  'America/Santo_Domingo': { code: 'DO', nombre: 'Rep. Dominicana' },
+  'America/Havana': { code: 'CU', nombre: 'Cuba' },
+  'America/Jamaica': { code: 'JM', nombre: 'Jamaica' },
+  'America/Port_of_Spain': { code: 'TT', nombre: 'Trinidad y Tobago' },
+  'America/Guatemala': { code: 'GT', nombre: 'Guatemala' },
+  'America/Tegucigalpa': { code: 'HN', nombre: 'Honduras' },
+  'America/El_Salvador': { code: 'SV', nombre: 'El Salvador' },
+  'America/Managua': { code: 'NI', nombre: 'Nicaragua' },
+  'America/Puerto_Rico': { code: 'PR', nombre: 'Puerto Rico' },
+  'America/Anchorage': { code: 'US', nombre: 'Estados Unidos' },
+  'America/Chicago': { code: 'US', nombre: 'Estados Unidos' },
+  'America/Denver': { code: 'US', nombre: 'Estados Unidos' },
+  'America/Los_Angeles': { code: 'US', nombre: 'Estados Unidos' },
+  'America/New_York': { code: 'US', nombre: 'Estados Unidos' },
+  'America/Toronto': { code: 'CA', nombre: 'Canadá' },
+  'America/Vancouver': { code: 'CA', nombre: 'Canadá' },
+  'Europe/Madrid': { code: 'ES', nombre: 'España' },
+  'Europe/Lisbon': { code: 'PT', nombre: 'Portugal' },
+  'Europe/London': { code: 'GB', nombre: 'Reino Unido' },
+  'Europe/Paris': { code: 'FR', nombre: 'Francia' },
+  'Europe/Berlin': { code: 'DE', nombre: 'Alemania' },
+  'Europe/Rome': { code: 'IT', nombre: 'Italia' },
+  'Europe/Amsterdam': { code: 'NL', nombre: 'Países Bajos' },
+  'Europe/Brussels': { code: 'BE', nombre: 'Bélgica' },
+  'Europe/Zurich': { code: 'CH', nombre: 'Suiza' },
+  'Europe/Vienna': { code: 'AT', nombre: 'Austria' },
+  'Europe/Stockholm': { code: 'SE', nombre: 'Suecia' },
+  'Europe/Oslo': { code: 'NO', nombre: 'Noruega' },
+  'Europe/Copenhagen': { code: 'DK', nombre: 'Dinamarca' },
+  'Europe/Helsinki': { code: 'FI', nombre: 'Finlandia' },
+  'Europe/Warsaw': { code: 'PL', nombre: 'Polonia' },
+  'Europe/Prague': { code: 'CZ', nombre: 'Rep. Checa' },
+  'Europe/Budapest': { code: 'HU', nombre: 'Hungría' },
+  'Europe/Bucharest': { code: 'RO', nombre: 'Rumania' },
+  'Europe/Sofia': { code: 'BG', nombre: 'Bulgaria' },
+  'Europe/Athens': { code: 'GR', nombre: 'Grecia' },
+  'Europe/Istanbul': { code: 'TR', nombre: 'Turquía' },
+  'Europe/Moscow': { code: 'RU', nombre: 'Rusia' },
+  'Europe/Kiev': { code: 'UA', nombre: 'Ucrania' },
+  'Asia/Tokyo': { code: 'JP', nombre: 'Japón' },
+  'Asia/Seoul': { code: 'KR', nombre: 'Corea del Sur' },
+  'Asia/Shanghai': { code: 'CN', nombre: 'China' },
+  'Asia/Hong_Kong': { code: 'HK', nombre: 'Hong Kong' },
+  'Asia/Taipei': { code: 'TW', nombre: 'Taiwán' },
+  'Asia/Singapore': { code: 'SG', nombre: 'Singapur' },
+  'Asia/Bangkok': { code: 'TH', nombre: 'Tailandia' },
+  'Asia/Jakarta': { code: 'ID', nombre: 'Indonesia' },
+  'Asia/Manila': { code: 'PH', nombre: 'Filipinas' },
+  'Asia/Kolkata': { code: 'IN', nombre: 'India' },
+  'Asia/Dubai': { code: 'AE', nombre: 'Emiratos Árabes' },
+  'Asia/Tel_Aviv': { code: 'IL', nombre: 'Israel' },
+  'Australia/Sydney': { code: 'AU', nombre: 'Australia' },
+  'Australia/Melbourne': { code: 'AU', nombre: 'Australia' },
+  'Pacific/Auckland': { code: 'NZ', nombre: 'Nueva Zelanda' },
+  'Africa/Cairo': { code: 'EG', nombre: 'Egipto' },
+  'Africa/Johannesburg': { code: 'ZA', nombre: 'Sudáfrica' },
+  'Africa/Lagos': { code: 'NG', nombre: 'Nigeria' },
+  'Africa/Casablanca': { code: 'MA', nombre: 'Marruecos' }
+};
+
+function detectCountry() {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (tz && TZ_TO_COUNTRY[tz]) {
+      return { pais_code: TZ_TO_COUNTRY[tz].code, pais: TZ_TO_COUNTRY[tz].nombre, tz: tz };
+    }
+    // fallback: locale primario
+    const loc = (navigator.language || '').split('-');
+    if (loc.length === 2 && /^[A-Za-z]{2}$/.test(loc[1])) {
+      return { pais_code: loc[1].toUpperCase(), pais: '', tz: tz || '' };
+    }
+    return { pais_code: 'OTRO', pais: '', tz: tz || '' };
+  } catch (e) {
+    return { pais_code: 'OTRO', pais: '', tz: '' };
+  }
 }
 
 // ============================================
 // FUNCIÓN PRINCIPAL: Enviar evento a Google Sheet
 // ============================================
 async function trackEventToSheet(evento, metadata = {}) {
-  if (!GOOGLE_SHEET_WEBHOOK_URL.includes('script.googleapis.com')) {
+  // Aceptar script.google.com/macros/... (deploy clásico) y script.googleapis.com
+  const url = (typeof window !== 'undefined' && window.GOOGLE_SHEET_WEBHOOK_URL) || GOOGLE_SHEET_WEBHOOK_URL;
+  if (!url || !/script\.(googleapis\.com|google\.com)/.test(url)) {
     console.warn('⚠️ Google Apps Script URL no configurada. Events no se guardan.');
     return;
   }
 
   try {
+    const geo = detectCountry();
     const payload = {
       timestamp: new Date().toISOString(),
       evento: evento,
@@ -50,15 +147,17 @@ async function trackEventToSheet(evento, metadata = {}) {
       url: window.location.pathname,
       referrer: document.referrer || 'direct',
       user_agent: navigator.userAgent,
+      pais_code: geo.pais_code,
+      pais: geo.pais,
+      timezone: geo.tz,
       metadata: metadata
     };
 
     // Enviar sin bloquear (async)
-    fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+    fetch(url, {
       method: 'POST',
       body: JSON.stringify(payload)
     }).catch(err => {
-      // Silenciar error (no bloquea usuario)
       console.debug('Analytics sent:', evento);
     });
 
@@ -85,17 +184,14 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', (e) => {
       const negocioSlug = document.body.dataset.negocioSlug || 'general';
       const municipio = document.body.dataset.municipio || 'unknown';
-      const whatsappNumber = link.getAttribute('href').match(/\d+/)[0];
-      
+      const whatsappNumber = (link.getAttribute('href').match(/\d+/) || [''])[0];
+
       trackEventToSheet('whatsapp_click', {
         negocio_slug: negocioSlug,
         municipio: municipio,
         whatsapp_number: whatsappNumber,
         timestamp_click: new Date().toISOString()
       });
-      
-      // Log visual (solo desarrollo)
-      console.log('📱 WhatsApp click:', negocioSlug, municipio);
     });
   });
 });
@@ -128,6 +224,7 @@ window.Analytics = {
   track: trackEventToSheet,
   trackFilter: trackFilterChange,
   getUserId: getOrCreateUserId,
+  detectCountry: detectCountry,
   configure: function(webhookUrl) {
     if (webhookUrl) {
       window.GOOGLE_SHEET_WEBHOOK_URL = webhookUrl;
@@ -135,5 +232,3 @@ window.Analytics = {
     }
   }
 };
-
-console.log('📊 Analytics initialized. User ID:', getOrCreateUserId());
