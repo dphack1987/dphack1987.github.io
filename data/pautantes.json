@@ -42,8 +42,8 @@
       "cafe",
       "tarde"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp",
+    "foto": "/pautas_publicitarias/Tiendas_de_cafe/cafe_la_terraza.webp"
   },
   {
     "id": "cafe-sensorial",
@@ -89,8 +89,8 @@
       "cafe",
       "tarde"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp",
+    "foto": "/pautas_publicitarias/Tiendas_de_cafe/cafe_sensorial.webp"
   },
   {
     "id": "cafeina-coffee-shop",
@@ -137,8 +137,8 @@
       "cafe",
       "tarde"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp",
+    "foto": "/pautas_publicitarias/Tiendas_de_cafe/tienda_de_cafe_y_academia_cafeina.webp"
   },
   {
     "id": "finca-la-alejandra-territorio-paisaje",
@@ -156,7 +156,7 @@
     "telefono": "+57 314 657 3393",
     "whatsapp": "573146573393",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -169,8 +169,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp"
   },
   {
     "id": "finca_la_abundancia",
@@ -193,9 +193,9 @@
     "multimedia": {
       "fotos": [
         "/pautantes/finca_la_abundancia/3.webp",
-        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.jpeg",
-        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.jpeg",
-        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.jpeg"
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.21.webp",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.20.22.webp",
+        "/pautantes/finca_la_abundancia/WhatsApp Image 2026-07-20 at 16.37.07.webp"
       ],
       "videos": []
     },
@@ -206,8 +206,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/finca_la_abundancia/3.webp",
+    "foto": "/pautantes/finca_la_abundancia/3.webp"
   },
   {
     "id": "hotel-lumina",
@@ -241,8 +241,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
+    "foto": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp"
   },
   {
     "id": "hotel-palta",
@@ -260,7 +260,7 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/hotel-palta/logo_palta_hotel.webp",
     "logo": "/pautantes/hotel-palta/logo_palta_hotel.webp",
     "multimedia": {
       "fotos": [
@@ -275,8 +275,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/hotel-palta/logo_palta_hotel.webp",
+    "foto": "/pautantes/hotel-palta/logo_palta_hotel.webp"
   },
   {
     "id": "lumina_hotel",
@@ -294,7 +294,7 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/lumina_hotel/logo_lumina_hotel.webp",
     "logo": "/pautantes/lumina_hotel/logo_lumina_hotel.webp",
     "multimedia": {
       "fotos": [
@@ -309,8 +309,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/lumina_hotel/logo_lumina_hotel.webp",
+    "foto": "/pautantes/lumina_hotel/logo_lumina_hotel.webp"
   },
   {
     "id": "mirador-encanto",
@@ -328,7 +328,7 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp",
     "logo": "/pautantes/mirador-encanto/logo_mirador_encanto.webp",
     "multimedia": {
       "fotos": [
@@ -343,8 +343,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp"
   },
   {
     "id": "parque_los_arrieros",
@@ -362,11 +362,11 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
     "logo": "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp"
+        "/pautantes/parque_los_arrieros/logo_parque_los_arrieros.webp"
       ],
       "videos": []
     },
@@ -377,8 +377,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
   },
   {
     "id": "qinti-parque-en-la-montana",
@@ -396,7 +396,7 @@
     "telefono": "+57 312 6815139",
     "whatsapp": "573126815139",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -409,8 +409,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
   },
   {
     "id": "queso-y-cafe",
@@ -456,8 +456,8 @@
       "cafe",
       "tarde"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp",
+    "foto": "/pautas_publicitarias/Tiendas_de_cafe/queso_y_cafe.webp"
   },
   {
     "id": "restaurante_el_roble",
@@ -475,7 +475,7 @@
     "telefono": "+57 317 517 1403",
     "whatsapp": "573175171403",
     "maps": "",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -488,8 +488,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp",
+    "foto": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp"
   },
   {
     "id": "turismo_panaca",
@@ -526,8 +526,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/turismo_panaca/foto_turismo_1.webp",
+    "foto": "/pautantes/turismo_panaca/foto_turismo_1.webp"
   },
   {
     "id": "anatolia",
@@ -571,8 +571,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
+    "foto": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
   },
   {
     "id": "cascadas-rio-verde",
@@ -620,8 +620,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/cascadas_rio_verde.webp"
   },
   {
     "id": "arepa-town",
@@ -666,8 +666,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp",
+    "foto": "/pautas_publicitarias/Comidas_Rapidas/arepa_town.webp"
   },
   {
     "id": "complejo-soleden",
@@ -717,8 +717,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
   },
   {
     "id": "dos-cielos-boutique",
@@ -762,8 +762,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp",
+    "foto": "/pautas_publicitarias/Cocteles_licores/boutique_licores_doscielos.webp"
   },
   {
     "id": "ecoparque-penas-blancas",
@@ -786,7 +786,7 @@
     "telefono": "+57 310 396 7951",
     "whatsapp": "573103967951",
     "maps": "https://www.calarca.net/ecoparquepenasblancas",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/eco_parque_peñas_blancas.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -809,8 +809,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/eco_parque_peñas_blancas.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/eco_parque_peñas_blancas.webp"
   },
   {
     "id": "el-laberinto-mil-caminos",
@@ -832,7 +832,7 @@
     "telefono": "+57 317 112 9239",
     "whatsapp": "573171129239",
     "maps": "https://www.laberintomilcaminos.com",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/laberinto_mil_caminos.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -855,8 +855,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/laberinto_mil_caminos.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/laberinto_mil_caminos.webp"
   },
   {
     "id": "finca-las-flores",
@@ -878,7 +878,7 @@
     "telefono": "+57 320 955 5062",
     "whatsapp": "573209555062",
     "maps": "https://maps.google.com/?q=Finca+Las+Flores+Genova",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/finca_las_flores.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -901,8 +901,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/finca_las_flores.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/finca_las_flores.webp"
   },
   {
     "id": "jardin-botanico-del-quindio",
@@ -925,7 +925,7 @@
     "telefono": "+57 310 404 5223",
     "whatsapp": "573104045223",
     "maps": "https://maps.google.com/?q=Jardín+Botánico+del+Quindío+Calarca",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/jardin_botanico_del_quindio.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -948,8 +948,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/jardin_botanico_del_quindio.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/jardin_botanico_del_quindio.webp"
   },
   {
     "id": "john-chewing-food",
@@ -993,8 +993,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp",
+    "foto": "/pautas_publicitarias/Comidas_Rapidas/jhon_chewing_food.webp"
   },
   {
     "id": "la-feria-del-platano",
@@ -1039,8 +1039,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp",
+    "foto": "/pautas_publicitarias/Gastronomia_tipica/restaurante_la_feria_del_platano.webp"
   },
   {
     "id": "la-fogata-express",
@@ -1084,8 +1084,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp",
+    "foto": "/pautas_publicitarias/Cocteles_licores/lafogata_circasia.webp"
   },
   {
     "id": "la-fogata-steak-house",
@@ -1131,8 +1131,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp",
+    "foto": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp"
   },
   {
     "id": "la-pequena-granja-mama-lulu",
@@ -1155,7 +1155,7 @@
     "telefono": "+57 311 389 4646",
     "whatsapp": "573113894646",
     "maps": "https://www.granjamamalulu.com",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_cacaotero.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -1178,8 +1178,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp"
   },
   {
     "id": "mostricos",
@@ -1223,8 +1223,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp",
+    "foto": "/pautas_publicitarias/Comidas_Rapidas/mostricos.webp"
   },
   {
     "id": "recuca",
@@ -1247,7 +1247,7 @@
     "telefono": "+57 310 830 3779",
     "whatsapp": "573108303779",
     "maps": "https://maps.google.com/?q=Recuca+Calarca",
-    "imagen": "/assets/images/paisajes/48159.webp",
+    "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp",
     "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
     "multimedia": {
       "fotos": [],
@@ -1270,8 +1270,8 @@
       "cultura",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp",
+    "foto": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp"
   },
   {
     "id": "reina-querida",
@@ -1317,8 +1317,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/postres_y_dulces/reina__querida.webp",
+    "foto": "/pautas_publicitarias/postres_y_dulces/reina__querida.webp"
   },
   {
     "id": "restaurante-magangue-altavista",
@@ -1363,8 +1363,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp",
+    "foto": "/pautas_publicitarias/comida_de_mar/restaurante_magangue.webp"
   },
   {
     "id": "sandukes",
@@ -1409,8 +1409,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp",
+    "foto": "/pautas_publicitarias/Comidas_Rapidas/sanduches_sandukes.webp"
   },
   {
     "id": "artesanias-turron-y-cafe",
@@ -1450,8 +1450,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp",
+    "foto": "/pautas_publicitarias/artesanias/artesanias_turronycafe.webp"
   },
   {
     "id": "buen-vuelo-tours",
@@ -1492,8 +1492,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp",
+    "foto": "/pautas_publicitarias/agencias_de_turismo/buen_vuelo_tours.webp"
   },
   {
     "id": "camino-al-futbol",
@@ -1535,8 +1535,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp",
+    "foto": "/pautas_publicitarias/Deportes_y_entretenimiento/camino_al_futbol.webp"
   },
   {
     "id": "centro-comercial-sansur",
@@ -1584,8 +1584,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp",
+    "foto": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_sansur.webp"
   },
   {
     "id": "ceramicas-el-alfarero",
@@ -1625,8 +1625,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp",
+    "foto": "/pautas_publicitarias/artesanias/ceramicas_alfarero.webp"
   },
   {
     "id": "confia-seguros",
@@ -1669,8 +1669,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/seguros/seguros_confia.webp",
+    "foto": "/pautas_publicitarias/seguros/seguros_confia.webp"
   },
   {
     "id": "diana-seguros",
@@ -1713,8 +1713,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/assets/images/decoraciones/2151973988.webp",
+    "foto": "/assets/images/decoraciones/2151973988.webp"
   },
   {
     "id": "joselu-transporte",
@@ -1756,8 +1756,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Transportes/transportes_joselu.webp",
+    "foto": "/pautas_publicitarias/Transportes/transportes_joselu.webp"
   },
   {
     "id": "juan-arrubla",
@@ -1797,8 +1797,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp",
+    "foto": "/pautas_publicitarias/agencias_de_turismo/juan_arrubla.webp"
   },
   {
     "id": "mocca-aventura-y-cafe",
@@ -1840,8 +1840,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Transportes/transportes_mocca.webp",
+    "foto": "/pautas_publicitarias/Transportes/transportes_mocca.webp"
   },
   {
     "id": "orquesta-quinta-base",
@@ -1882,8 +1882,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp",
+    "foto": "/pautas_publicitarias/grupos_musicales/orquesta_quinta_base.webp"
   },
   {
     "id": "radio-taxi-quindio",
@@ -1925,8 +1925,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Transportes/radio_taxi.webp",
+    "foto": "/pautas_publicitarias/Transportes/radio_taxi.webp"
   },
   {
     "id": "transportes-union-cafetera",
@@ -1969,8 +1969,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp",
+    "foto": "/pautas_publicitarias/Transportes/transportes_union_cafetera.webp"
   },
   {
     "id": "unicentro-armenia",
@@ -2018,8 +2018,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp",
+    "foto": "/pautas_publicitarias/Centros_Comerciales/centro_comercial_unicentro.webp"
   },
   {
     "id": "alma-nativa-hotel-campestre",
@@ -2071,8 +2071,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp"
   },
   {
     "id": "casa-campestre-la-cosecha",
@@ -2117,8 +2117,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
   },
   {
     "id": "finca-cafetera-el-ocaso",
@@ -2164,7 +2164,7 @@
     "logo": "/pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
     "multimedia": {
       "fotos": [
-        "foto_casa_ocaso.webp"
+        "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp"
       ],
       "videos": [
         "https://www.youtube.com/watch?v=uE5cEDRVIhA"
@@ -2189,8 +2189,8 @@
       "cafe",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
+    "foto": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp"
   },
   {
     "id": "hacienda-moraleja",
@@ -2238,8 +2238,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp"
   },
   {
     "id": "hotel-cafe-cafe",
@@ -2285,8 +2285,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
   },
   {
     "id": "hotel-delirio-campestre",
@@ -2332,8 +2332,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp"
   },
   {
     "id": "hotel-el-bosque",
@@ -2379,8 +2379,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
+    "foto": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
   },
   {
     "id": "hotel-san-jeronimo",
@@ -2426,8 +2426,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp",
+    "foto": "/pautas_publicitarias/hoteles_armenia/hotel_san_jeronimo/hotel_san_jeronimo.webp"
   },
   {
     "id": "isa-victory-hotel",
@@ -2475,8 +2475,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp",
+    "foto": "/pautas_publicitarias/hoteles_armenia/hotel_isa_victory.webp"
   },
   {
     "id": "la-floresta-hotel-campestre",
@@ -2525,8 +2525,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
   },
   {
     "id": "linaje-salvaje",
@@ -2572,7 +2572,7 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
+    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
   }
 ]
