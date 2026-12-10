@@ -1,5 +1,5 @@
 /**
- * Header universal — UN SOLO HEADER: logo + barra roja/amarilla
+ * Header universal — logo + nav corto por intención + search
  * Se inyecta en todas las páginas
  */
 (function () {
@@ -14,7 +14,17 @@
   const cur = window.location.pathname;
   const active = (href) => cur.includes(href.replace('./', '')) ? ' class="active"' : '';
 
-  // Menu ordered exactly as requested by the user
+  // Barra principal: 6 items por intención del viajero
+  const PRIMARY_ITEMS = [
+    { label: 'Explorar', url: 'mapa-del-quindio.html' },
+    { label: 'Alojamientos', url: 'alojamientos.html' },
+    { label: 'Qué hacer', url: 'sitios-turisticos.html' },
+    { label: 'Transporte', url: 'empresas-de-transporte.html' },
+    { label: 'Municipios', url: 'municipios-del-quindio.html' },
+    { label: 'Anúnciate', url: 'anunciate.html', cta: true }
+  ];
+
+  // Drawer completo (todas las páginas)
   const MENU_ITEMS = [
     { label: 'Home', url: 'index.html' },
     { label: 'Mapa de Circasia 2025', url: 'mapa-de-circasia-2025.html' },
@@ -37,11 +47,13 @@
     { label: 'Anúnciate', url: 'anunciate.html' }
   ];
 
-  const renderPrimaryMenu = () => MENU_ITEMS.map(item => {
+  const renderPrimaryMenu = () => PRIMARY_ITEMS.map(item => {
     const href = item.external ? item.url : `${p}${item.url}`;
     const target = item.external ? ' target="_blank" rel="noopener noreferrer"' : '';
-    const activeClass = !item.external ? active(item.url) : '';
-    return `<a href="${href}"${activeClass}${target}>${item.label}</a>`;
+    const cls = [item.cta ? 'menu-cta' : '', !item.external && active(item.url).includes('active') ? 'active' : '']
+      .filter(Boolean).join(' ');
+    const classAttr = cls ? ` class="${cls}"` : '';
+    return `<a href="${href}"${classAttr}${target}>${item.label}</a>`;
   }).join('');
 
   const renderDrawerMenu = () => MENU_ITEMS.map(item => {
@@ -50,20 +62,27 @@
     return `<a href="${href}"${target}>${item.label}</a>`;
   }).join('');
 
+  // En home el search vive en el hero; en el resto va en el header
+  const searchHTML = (idSuffix) => `
+    <div class="site-search site-search--${idSuffix}" role="search">
+      <input type="search" id="mtq-search${idSuffix}" class="site-search-input"
+        placeholder="🔍 Buscar hoteles, atractivos, municipios..."
+        autocomplete="off" spellcheck="false"
+        aria-label="Buscar en el Mapa Turístico del Quindío"
+        aria-expanded="false" aria-controls="mtq-search-results${idSuffix}">
+      <div class="site-search-results" id="mtq-search-results${idSuffix}" role="listbox" hidden></div>
+    </div>`;
+
+  const headerSearch = isRoot ? '' : searchHTML('');
+  if (isRoot) document.documentElement.classList.add('is-home');
+
   const html = `
     <div class="site-header">
       <div class="header-top">
         <a href="${p}index.html" class="nav-logo">
           <img src="${p}assets/images/logo_mapa/logo.webp" srcset="${p}assets/images/logo_mapa/logo@2x.webp 2x" alt="Mapa Turístico del Quindío">
         </a>
-        <div class="site-search" role="search">
-          <input type="search" id="mtq-search" class="site-search-input"
-            placeholder="🔍 Buscar hoteles, atractivos, municipios..."
-            autocomplete="off" spellcheck="false"
-            aria-label="Buscar en el Mapa Turístico del Quindío"
-            aria-expanded="false" aria-controls="mtq-search-results">
-          <div class="site-search-results" id="mtq-search-results" role="listbox" hidden></div>
-        </div>
+        ${headerSearch}
         <button class="nav-toggle" id="navToggle" aria-label="Menú">
           <span></span><span></span><span></span>
         </button>
@@ -76,8 +95,6 @@
     </div>
     <div class="nav-drawer" id="navDrawer">
       ${renderDrawerMenu()}
-      
-      <a href="${p}anunciate.html" style="font-weight:800;">📣 Anúnciate</a>
     </div>
     <style>
       .site-search{position:relative;flex:1;max-width:420px;min-width:160px;margin:0 16px}
@@ -159,8 +176,8 @@ const script = document.createElement('script'); script.src = p + 'assets/js/don
   }
 
   function mountSearch() {
-    const input = document.getElementById('mtq-search');
-    const box = document.getElementById('mtq-search-results');
+    const input = document.getElementById('mtq-search') || document.getElementById('mtq-search-hero');
+    const box = document.getElementById('mtq-search-results') || document.getElementById('mtq-search-results-hero');
     const index = window.MTQ_SEARCH_INDEX;
     if (!input || !box || !Array.isArray(index) || !index.length) return;
 

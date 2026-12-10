@@ -37,28 +37,41 @@
     }
 
     if (countries && paises.length) {
-      const top = paises.slice(0, 6);
+      const isStrip = !!root.classList.contains('metrics-strip');
+      const top = paises.slice(0, isStrip ? 8 : 6);
       const rest = Math.max(0, totalPaises - top.length);
-      const cards = top.map(function(p) {
-        const code = String(p.code || '').toLowerCase();
-        const nombre = p.nombre || p.code || '';
-        const flag = code
-          ? '<img src="https://flagcdn.com/w40/' + code + '.png" alt="" width="24" height="18" loading="eager" decoding="async">'
-          : '<span class="wm-flag-emoji" aria-hidden="true">🌍</span>';
-        return (
-          '<div class="wm-country">' +
-            flag +
-            '<div class="wm-country-txt">' +
-              '<strong>' + nombre + '</strong>' +
-              (p.visitas ? '<span>' + num(p.visitas) + ' visitas</span>' : '') +
-            '</div>' +
-          '</div>'
-        );
-      }).join('');
-      const more = rest > 0
-        ? '<div class="wm-country wm-country--more"><span aria-hidden="true">+ ' + rest + '</span><div class="wm-country-txt"><strong>países más</strong></div></div>'
-        : '';
-      countries.innerHTML = cards + more;
+
+      if (isStrip) {
+        const flags = top.map(function(p) {
+          const code = String(p.code || '').toLowerCase();
+          const nombre = p.nombre || p.code || '';
+          if (!code) return '';
+          return '<img src="https://flagcdn.com/w40/' + code + '.png" alt="' + nombre + '" title="' + nombre + '" width="22" height="16" loading="eager" decoding="async">';
+        }).join('');
+        const more = rest > 0 ? '<span class="ms-more">+' + rest + '</span>' : '';
+        countries.innerHTML = flags + more;
+      } else {
+        const cards = top.map(function(p) {
+          const code = String(p.code || '').toLowerCase();
+          const nombre = p.nombre || p.code || '';
+          const flag = code
+            ? '<img src="https://flagcdn.com/w40/' + code + '.png" alt="" width="24" height="18" loading="eager" decoding="async">'
+            : '<span class="wm-flag-emoji" aria-hidden="true">🌍</span>';
+          return (
+            '<div class="wm-country">' +
+              flag +
+              '<div class="wm-country-txt">' +
+                '<strong>' + nombre + '</strong>' +
+                (p.visitas ? '<span>' + num(p.visitas) + ' visitas</span>' : '') +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+        const more = rest > 0
+          ? '<div class="wm-country wm-country--more"><span aria-hidden="true">+ ' + rest + '</span><div class="wm-country-txt"><strong>países más</strong></div></div>'
+          : '';
+        countries.innerHTML = cards + more;
+      }
     }
 
     const updated = root.querySelector('[data-metric="updated"]');

@@ -164,16 +164,25 @@
         <span class="ds-eyebrow ds-eyebrow--light">🌿 Guía oficial 2026 · Eje Cafetero</span>
         <h1 class="hero-title">Todo el Quindío<br><em>a tu alcance</em></h1>
         <p class="hero-desc">Mapas interactivos, 70+ negocios con reserva directa por WhatsApp y cero comisiones. Alojamientos, atractivos, gastronomía y transporte en un solo lugar.</p>
+        <div class="site-search site-search--hero" role="search">
+          <input type="search" id="mtq-search-hero" class="site-search-input"
+            placeholder="🔍 Buscar hoteles, atractivos, municipios..."
+            autocomplete="off" spellcheck="false"
+            aria-label="Buscar en el Mapa Turístico del Quindío"
+            aria-expanded="false" aria-controls="mtq-search-results-hero">
+          <div class="site-search-results" id="mtq-search-results-hero" role="listbox" hidden></div>
+        </div>
+        <div class="hero-chips" role="list" aria-label="Atajos por categoría">
+          <a href="/alojamientos.html" class="hero-chip" role="listitem">🏨 Hoteles</a>
+          <a href="/finca-para-alquilar-quindio.html" class="hero-chip" role="listitem">🏡 Fincas</a>
+          <a href="/sitios-turisticos.html" class="hero-chip" role="listitem">⛰️ Atractivos</a>
+          <a href="/empresas-de-transporte.html" class="hero-chip" role="listitem">🚕 Transporte</a>
+          <a href="/quindio-comercial.html" class="hero-chip" role="listitem">🍽️ Gastronomía</a>
+          <a href="/planes-turisticos.html" class="hero-chip" role="listitem">☕ Planes</a>
+        </div>
         <div class="hero-btns">
           <a href="#mapa" class="btn-hero">🗺️ Explorar el mapa</a>
           <a href="/alojamientos.html" class="btn-hero-outline">🏨 Reservar hospedaje</a>
-          <a href="/empresas-de-transporte.html" class="btn-hero-outline">🚍 Solicitar transporte</a>
-        </div>
-        <div class="hero-stats">
-          <div class="hero-stat"><div class="hero-stat-num">70+</div><div class="hero-stat-label">Anunciantes directos</div></div>
-          <div class="hero-stat"><div class="hero-stat-num">0%</div><div class="hero-stat-label">Comisiones</div></div>
-          <div class="hero-stat"><div class="hero-stat-num">24/7</div><div class="hero-stat-label">WhatsApp directo</div></div>
-          <div class="hero-stat"><div class="hero-stat-num">13</div><div class="hero-stat-label">Municipios</div></div>
         </div>
       </div>
       <div class="hero-img-wrap">
@@ -202,30 +211,16 @@
     </div>
   </section>
 
-  <!-- Métricas: visitas y países -->
-  <section class="world-metrics" id="world-metrics" aria-label="Visitantes internacionales">
-    <div class="wm-inner">
-      <div class="wm-head">
-        <span class="sec-chip">Alcance global</span>
-        <h2 class="sec-h2">Nos visitan desde el mundo</h2>
-        <p class="wm-lead" data-metric="lead">Turistas de muchos países exploran el Quindío con nosotros</p>
-      </div>
-      <div class="wm-stats">
-        <div class="wm-stat">
-          <strong data-metric="visitas_mes">—</strong>
-          <span>Visitas este mes</span>
-        </div>
-        <div class="wm-stat">
-          <strong data-metric="visitas_total">—</strong>
-          <span>Visitas totales</span>
-        </div>
-        <div class="wm-stat">
-          <strong data-metric="paises">—</strong>
-          <span>Países</span>
-        </div>
-      </div>
-      <div class="wm-countries" data-metric="countries" aria-label="Principales países visitantes"></div>
-      <p class="wm-updated" data-metric="updated"></p>
+  <!-- Tira compacta de confianza: visitas y países -->
+  <section class="metrics-strip" id="world-metrics" aria-label="Visitantes internacionales">
+    <div class="ms-inner">
+      <span class="ms-label">🌍 Visitantes de <strong data-metric="paises">—</strong> países</span>
+      <span class="ms-sep" aria-hidden="true"></span>
+      <span class="ms-item"><strong data-metric="visitas_mes">—</strong> visitas/mes</span>
+      <span class="ms-sep" aria-hidden="true"></span>
+      <span class="ms-item"><strong data-metric="visitas_total">—</strong> totales</span>
+      <div class="ms-flags" data-metric="countries" aria-label="Principales países"></div>
+      <span class="ms-updated" data-metric="updated"></span>
     </div>
   </section>
 
