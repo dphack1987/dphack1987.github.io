@@ -575,27 +575,41 @@
     <img src="/assets/images/decoraciones/8940221_4042181.webp" alt="Decoración" loading="lazy">
   </div>
 
-  <section class="pautas-section">
-    <div class="pautas-section-inner">
-      <div class="sec-head">
-        <div class="sec-chip">Reserva ahora</div>
-        <h2 class="sec-h2">Hospedajes y experiencias con contacto directo</h2>
-        <p class="sec-sub">Encuentra habitaciones, fincas y actividades con reserva directa por WhatsApp y atención personalizada.</p>
-      </div>
-
-      <div class="ds-center ds-mt-5" style="display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;margin:24px 0 8px;">
-        <div class="ds-card" style="max-width:280px;text-align:center;padding:24px;">
-          <p style="margin:0 0 10px;color:var(--ds-brand-900);font-weight:800;font-family:var(--ds-font-display)">Accede rápido desde tu celular</p>
-          <img src="/assets/images/qr-mapa-turistico-elegante.png" alt="QR elegante para acceder al Mapa Turístico del Quindío" style="width:180px;height:180px;border-radius:20px;display:block;margin:0 auto;border:2px solid rgba(5,150,105,0.16);box-shadow:0 10px 24px rgba(5,150,105,0.12);">
-          <p style="margin:10px 0 0;color:var(--ds-muted);font-size:0.95rem;">Escanea y entra al portal en segundos</p>
-          <button id="share-qr-btn" type="button" class="ds-btn ds-btn--wa ds-mt-4" style="margin-top:12px">
-            📱 Generar QR para compartir
-          </button>
+  <!-- Reserva directa: QR + destacados -->
+  <section class="direct-section" id="reserva-directa" aria-label="Reserva directa y anunciantes">
+    <div class="direct-inner">
+      <aside class="direct-qr">
+        <span class="sec-chip">Móvil</span>
+        <h2 class="direct-qr-title">Lleva el mapa<br>en tu bolsillo</h2>
+        <div class="direct-qr-frame">
+          <img src="/assets/images/qr-mapa-turistico-elegante.png"
+            alt="QR para entrar al Mapa Turístico del Quindío"
+            width="180" height="180" loading="lazy">
         </div>
-      </div>
-      <div class="pautas-grid" id="pautas-container"></div>
-      <div class="pautas-cta">
-        <a href="/anunciate.html" class="btn-pautas">📢 ¿Quieres aparecer aquí? Anúnciate</a>
+        <p class="direct-qr-hint">Escanea y abre la guía en segundos</p>
+        <button id="share-qr-btn" type="button" class="direct-qr-btn">
+          📱 Generar QR para compartir
+        </button>
+        <ul class="direct-perks">
+          <li>✅ Sin comisiones</li>
+          <li>💬 WhatsApp directo</li>
+          <li>🗺️ 13 municipios</li>
+        </ul>
+      </aside>
+
+      <div class="direct-main">
+        <div class="direct-head">
+          <div>
+            <span class="sec-chip">Reserva ahora</span>
+            <h2 class="sec-h2" style="margin:8px 0 6px">Principales del Quindío</h2>
+            <p class="sec-sub" style="margin:0">Top promocionados · Contacto directo sin intermediarios · WhatsApp al negocio</p>
+          </div>
+          <a href="/alojamientos.html" class="direct-all">Ver todos →</a>
+        </div>
+        <div class="pautas-grid direct-grid" id="pautas-container"></div>
+        <div class="direct-foot">
+          <a href="/anunciate.html" class="btn-pautas">📢 ¿Quieres aparecer aquí? Anúnciate</a>
+        </div>
       </div>
     </div>
   </section>
@@ -697,6 +711,7 @@
   <script src="/assets/js/analytics-sheets.js"></script>
   <script src="/assets/js/hero-slides.js"></script>
   <script src="/assets/js/top-pautas.js"></script>
+  <script src="/assets/js/pautas.js"></script>
   <script src="/assets/js/noticias.js"></script>
   <script src="/assets/js/metrics.js"></script>
   <script src="/assets/js/app.js"></script>
@@ -808,17 +823,6 @@
           btn.style.color = '#059669';
         });
         renderizarNegociosFiltrados();
-      });
-    }
-
-    const pautasContainer = document.getElementById('pautas-container');
-    if (pautasContainer && typeof NEGOCIOS !== 'undefined') {
-      NEGOCIOS.forEach(biz => {
-        if (!biz.imagen) return;
-        const div = document.createElement('div');
-        div.className = 'pauta-item';
-        div.innerHTML = `<img src="${biz.imagen}" alt="${biz.nombre}" loading="lazy">`;
-        pautasContainer.appendChild(div);
       });
     }
 

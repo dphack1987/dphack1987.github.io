@@ -1,0 +1,30 @@
+{
+  "id": "super-forcha-tebaida",
+  "nombre": "Súper Forcha de La Tebaida",
+  "slug": "super-forcha-tebaida",
+  "categoria": "gastronomia",
+  "tipo": "Restaurante",
+  "municipio": "La Tebaida",
+  "desc": "El mejor chorizo de Colombia con forcha, en ambiente con antigüedades. Km 1 vía Panamericana.",
+  "direccion": "Km 1 desde La Tebaida hacia el Valle, frente a la vía Panamericana, Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 323 226 3486",
+  "whatsapp": "573232263486",
+  "maps": "https://maps.google.com/?q=Súper+Forcha+La+Tebaida",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/super-forcha-tebaida/foto_principal.webp",
+  "logo": "/pautas_publicitarias/Gastronomia_tipica/forcha_tebaida.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/super-forcha-tebaida/foto_principal.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 323 226 3486",
+    "whatsapp": "573232263486",
+    "email": "",
+    "web": ""
+  }
+}

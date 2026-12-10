@@ -1,18 +1,31 @@
 {
-    "slug": "joselu-transporte",
-    "nombre": "Joselu Transporte y Turismo",
-    "municipio": "Armenia",
-    "ubicacion": "Armenia, Quindío",
-    "contacto": {
-        "telefono": "+57 302 215 3132",
-        "whatsapp": "573022153132",
-        "email": "gerenciajoselu@gmail.com",
-        "web_oficial": ""
-    },
-    "descripcion": "¿A dónde quieres ir hoy? Transporte turístico y privado.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "joselu-transporte",
+  "nombre": "Joselu Transporte y Turismo",
+  "slug": "joselu-transporte",
+  "categoria": "transporte",
+  "tipo": "Transporte turístico",
+  "municipio": "Armenia",
+  "desc": "¿A dónde quieres ir hoy?",
+  "direccion": "Armenia, Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 302 215 3132",
+  "whatsapp": "573022153132",
+  "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
+  "web_oficial": "",
+  "nivel": "estandar",
+  "imagen": "/pautantes/joselu-transporte/foto_principal.webp",
+  "logo": "/pautantes/joselu-transporte/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/joselu-transporte/foto_principal.webp",
+      "/pautantes/joselu-transporte/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 302 215 3132",
+    "whatsapp": "573022153132",
+    "email": "gerenciajoselu@gmail.com",
+    "web": ""
+  }
 }

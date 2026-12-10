@@ -1,18 +1,31 @@
 {
-    "slug": "hotel-el-bosque",
-    "nombre": "Hotel El Bosque",
-    "municipio": "Armenia",
-    "ubicacion": "Armenia Quindío",
-    "contacto": {
-        "telefono": "+57 317 647 1482",
-        "whatsapp": "573176471482",
-        "email": "",
-        "web_oficial": ""
-    },
-    "descripcion": "Lo mejor en calidad y precio en el centro de la ciudad de Armenia, Quindío. Hotel con habitaciones, WiFi, desayuno y parqueadero.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "hotel-el-bosque",
+  "nombre": "Hotel El Bosque",
+  "slug": "hotel-el-bosque",
+  "categoria": "alojamiento",
+  "tipo": "Hotel",
+  "municipio": "Armenia",
+  "desc": "Lo mejor en calidad y precio en el centro de la ciudad de Armenia, Quindío.",
+  "direccion": "Armenia Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 317 647 1482",
+  "whatsapp": "573176471482",
+  "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/hotel-el-bosque/foto_principal.webp",
+  "logo": "/pautantes/hotel-el-bosque/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/hotel-el-bosque/foto_principal.webp",
+      "/pautantes/hotel-el-bosque/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 317 647 1482",
+    "whatsapp": "573176471482",
+    "email": "",
+    "web": ""
+  }
 }

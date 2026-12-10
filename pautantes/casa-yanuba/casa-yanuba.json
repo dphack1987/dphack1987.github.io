@@ -1,0 +1,114 @@
+{
+  "id": "casa-yanuba",
+  "nombre": "Casa Yanuba",
+  "categoria": "alojamiento",
+  "tipo": "Hotel boutique",
+  "municipio": "Quimbaya",
+  "desc": "Hotel boutique de seis suites en el corazón del paisaje cultural cafetero. Por suite o casa completa, con piscina, tres jacuzzis, desayuno incluido y servicio de aseo. Privacidad, tranquilidad y el encanto del campo quindiano.",
+  "direccion": "Vereda Kerman, km 5 vía Panaca, Quimbaya, Quindío",
+  "email": "",
+  "web_oficial": "",
+  "instagram": "@hotelyanuba",
+  "servicios": [
+    "Piscina",
+    "Tres jacuzzis",
+    "Desayuno incluido",
+    "Zona BBQ",
+    "Cocina",
+    "TV e internet",
+    "Juegos de mesa",
+    "Parqueadero",
+    "Seguridad privada",
+    "Servicio de aseo",
+    "Chef privado bajo reserva"
+  ],
+  "experiencias": [],
+  "precio": "Desde .000/noche",
+  "telefono": "+57 313 696 3845",
+  "whatsapp": "573136963845",
+  "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya",
+  "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+  "logo": "/pautantes/casa-yanuba/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/casa-yanuba/foto_principal.webp",
+      "/pautantes/casa-yanuba/foto_piscina_dia.webp",
+      "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
+      "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+      "/pautantes/casa-yanuba/foto_jacuzzi_jardin.webp",
+      "/pautantes/casa-yanuba/foto_suite_verde.webp",
+      "/pautantes/casa-yanuba/foto_suite_familiar.webp",
+      "/pautantes/casa-yanuba/foto_jacuzzi_noche.webp",
+      "/pautantes/casa-yanuba/foto_exterior_noche.webp"
+    ],
+    "videos": []
+  },
+  "nivel": "premium",
+  "lat": 4.52,
+  "lng": -75.66,
+  "duracion_estimada": "1 noche / Check-in flexible",
+  "horario": "Reservas por WhatsApp",
+  "ideal_para": [
+    "Parejas",
+    "Familias",
+    "Grupos",
+    "Descanso"
+  ],
+  "recomendaciones": "Consultar fechas y condiciones de reserva por WhatsApp. Tarifas sujetas a cambios y disponibilidad; el precio final es el vigente el día de la cotización. Descuentos huéspedes: Mirador Encanto 15%, Parque Panaca 10%, Mirador Quimbaya 15%.",
+  "orden_sugerido": 5,
+  "tags_itinerario": [
+    "noche",
+    "hospedaje",
+    "descanso",
+    "quimbaya"
+  ],
+  "image": "/pautantes/casa-yanuba/foto_principal.webp",
+  "foto": "/pautantes/casa-yanuba/foto_principal.webp",
+  "tarifas": {
+    "suite_boutique": {
+      "min": 550000,
+      "max": 880000,
+      "personas": "2-4",
+      "piso": "2°"
+    },
+    "suite_familiar": {
+      "min": 750000,
+      "max": 1120000,
+      "personas": "4-6",
+      "piso": "1°"
+    },
+    "casa_completa": {
+      "min": 3400000,
+      "max": 4100000,
+      "personas": "hasta 18",
+      "suites": 6
+    },
+    "nota": "2026 COP, desayuno incluido. Temporada baja/alta. Niños hasta 2 años no pagan; 3-4 años 50%; desde 5 años tarifa plena."
+  },
+  "beneficios_huespedes": [
+    {
+      "nombre": "Mirador Encanto",
+      "descuento": "15%",
+      "zona": "Filandia - a 45 minutos"
+    },
+    {
+      "nombre": "Parque Panaca",
+      "descuento": "10%",
+      "zona": "A 10 minutos"
+    },
+    {
+      "nombre": "Mirador Quimbaya",
+      "descuento": "15%",
+      "zona": "Parque principal de Quimbaya - a 7 minutos"
+    }
+  ],
+  "fuente": "Casa-Yanuba-Portafolio.pdf (verificado)",
+  "slug": "casa-yanuba",
+  "contacto": {
+    "telefono": "+57 313 696 3845",
+    "whatsapp": "573136963845",
+    "email": "",
+    "web": "",
+    "instagram": "@hotelyanuba"
+  }
+}

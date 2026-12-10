@@ -1,18 +1,31 @@
 {
-    "slug": "qinti-parque-en-la-montana",
-    "nombre": "Q'inti (Parque en la Montaña)",
-    "municipio": "Córdoba",
-    "ubicacion": "Córdoba, Quindío",
-    "contacto": {
-        "telefono": "+57 312 6815139",
-        "whatsapp": "573126815139",
-        "email": "qintiparque@gmail.com",
-        "web_oficial": ""
-    },
-    "descripcion": "Parque en la montaña con La Casa Cafetera al Revés y 17 estaciones para tomar fotografías.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "qinti-parque-en-la-montana",
+  "nombre": "Q'inti (Parque en la Montaña)",
+  "slug": "qinti-parque-en-la-montana",
+  "categoria": "alojamiento",
+  "tipo": "Negocio",
+  "municipio": "Córdoba",
+  "desc": "Parque en la montaña con La Casa Cafetera al Revés y 17 estaciones para tomar fotografías.",
+  "direccion": "Córdoba, Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 312 6815139",
+  "whatsapp": "573126815139",
+  "maps": "",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+  "logo": "/pautantes/qinti-parque-en-la-montana/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+      "/pautantes/qinti-parque-en-la-montana/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 312 6815139",
+    "whatsapp": "573126815139",
+    "email": "qintiparque@gmail.com",
+    "web": ""
+  }
 }

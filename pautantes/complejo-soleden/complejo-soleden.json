@@ -1,18 +1,31 @@
 {
-    "slug": "complejo-soleden",
-    "nombre": "Complejo Turístico y Deportivo Soledén",
-    "municipio": "Armenia",
-    "ubicacion": "Armenia, Quindío",
-    "contacto": {
-        "telefono": "+57 300 000 0099",
-        "whatsapp": "5730000000099",
-        "email": "",
-        "web_oficial": "soleden.co"
-    },
-    "descripcion": "Complejo recreativo y deportivo de Comfenalco Quindío. Pasaporte multiatracciones que incluye piscinas, lago, tirolina, almuerzo y refrigerio. Vigilado Supersubsidio.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "complejo-soleden",
+  "nombre": "Complejo Turístico y Deportivo Soledén",
+  "slug": "complejo-soleden",
+  "categoria": "sitio-turistico",
+  "tipo": "Complejo recreativo y deportivo",
+  "municipio": "Armenia",
+  "desc": "Pasa por todos los gustos y todas las edades. Pasaporte multiatracciones: piscinas, lago, tirolesa, almuerzo y refrigerio. Vigilado Supersubsidio.",
+  "direccion": "Armenia, Quindío",
+  "precio": "Pasaporte desde $13.600",
+  "telefono": "+57 300 000 0099",
+  "whatsapp": "5730000000099",
+  "maps": "https://soleden.co",
+  "web_oficial": "soleden.co",
+  "nivel": "premium",
+  "imagen": "/pautantes/complejo-soleden/foto_principal.webp",
+  "logo": "/pautantes/complejo-soleden/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/complejo-soleden/foto_principal.webp",
+      "/pautantes/complejo-soleden/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 300 000 0099",
+    "whatsapp": "5730000000099",
+    "email": "",
+    "web": "soleden.co"
+  }
 }

@@ -1,18 +1,31 @@
 {
-    "slug": "la-fogata-steak-house",
-    "nombre": "La Fogata Steak House",
-    "municipio": "Armenia",
-    "ubicacion": "AV BOLÍVAR 14N – 39, ARMENIA – QUINDÍO",
-    "contacto": {
-        "telefono": "+57 312 248 02 91",
-        "whatsapp": "573122480291",
-        "email": "",
-        "web_oficial": ""
-    },
-    "descripcion": "Restaurante de carne en Armenia, Quindío. ESTD 1963.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "la-fogata-steak-house",
+  "nombre": "La Fogata Steak House",
+  "slug": "la-fogata-steak-house",
+  "categoria": "gastronomia",
+  "tipo": "Restaurante",
+  "municipio": "Armenia",
+  "desc": "ESTD 1963. Av Bolívar 14N - 39, Armenia, Quindío.",
+  "direccion": "AV BOLÍVAR 14N – 39, ARMENIA – QUINDÍO",
+  "precio": "Menú desde $30.000",
+  "telefono": "+57 312 248 0291",
+  "whatsapp": "573122480291",
+  "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/la-fogata-steak-house/foto_principal.webp",
+  "logo": "/pautantes/la-fogata-steak-house/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/la-fogata-steak-house/foto_principal.webp",
+      "/pautantes/la-fogata-steak-house/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 312 248 0291",
+    "whatsapp": "573122480291",
+    "email": "",
+    "web": ""
+  }
 }

@@ -2,6 +2,31 @@
   const containers = Array.from(document.querySelectorAll('.pautas-grid, [data-list-pauta]'));
   if(!containers.length) return;
 
+  // Top negocios promocionados (orden del usuario) — acceso directo sin intermediarios
+  const PRIORITY_IDS = [
+    'complejo-soleden',                 // Comfenalco / Soledén
+    'anatolia',                         // Café Avenida 19 (sucursal avenida)
+    'hotel-cafe-cafe',                  // Café Café Campestre
+    'recuca',
+    'la-pequena-granja-mama-lulu',
+    'restaurante_el_roble',
+    'hotel-el-bosque',
+    'joselu-transporte',
+    'alma-nativa-hotel-campestre',
+    'turismo_panaca',
+    'casa-campestre-la-cosecha',
+    'parque_los_arrieros',
+    'finca-cafetera-el-ocaso',
+    'mirador-encanto',
+    'qinti-parque-en-la-montana',
+    'hotel-lumina',
+    'casa-yanuba',
+    'super-forcha-tebaida',
+    'la-floresta-hotel-campestre',
+    'la-fogata-steak-house'
+  ];
+  const PRIORITY_SET = new Set(PRIORITY_IDS);
+
   async function loadPautantes(){
     try{
       const res = await fetch('/data/pautantes.json');
@@ -15,24 +40,65 @@
     }
   }
 
+  function byPriority(list){
+    const rank = (id) => {
+      const i = PRIORITY_IDS.indexOf(id);
+      return i === -1 ? 999 : i;
+    };
+    return list.slice().sort((a, b) => rank(a.id) - rank(b.id));
+  }
+
   function renderPautasForContainer(container, data){
     const cat = container.getAttribute('data-list-pauta');
-    let list = data;
-    if(cat) list = data.filter(p => p.categoria === cat);
+    let list = data.slice();
+    if(cat) list = list.filter(p => p.categoria === cat);
+    // Home: solo top promocionados, en el orden del usuario
+    if (container.id === 'pautas-container') {
+      const byId = new Map(list.map(p => [p.id, p]));
+      const featured = PRIORITY_IDS.map(id => byId.get(id)).filter(Boolean);
+      // fallback si faltan ids
+      if (featured.length < 12) {
+        const rest = list.filter(p => !PRIORITY_SET.has(p.id));
+        list = [...featured, ...rest].slice(0, Math.max(18, featured.length));
+      } else {
+        list = featured;
+      }
+    } else {
+      list = byPriority(list);
+    }
     container.innerHTML = '';
     list.forEach(p => {
+      const isPriority = PRIORITY_SET.has(p.id);
       const div = document.createElement('div');
-      div.className = 'pauta-grid-item';
+      div.className = isPriority ? 'pauta-grid-item pauta-grid-item--priority' : 'pauta-grid-item';
       const waLink = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(p) : (`https://wa.me/${(p.whatsapp||'')}`);
       const webp = (p.imagen || '').replace(/\.(png|jpe?g)$/i, '.webp');
       const detailUrl = `./pauta.html?id=${encodeURIComponent(p.id)}`;
+      const badge = isPriority
+        ? '<span class="pauta-badge pauta-badge--priority">⭐ Principal</span>'
+        : (p.nivel === 'premium'
+          ? '<span class="pauta-badge pauta-badge--premium">★ Premium</span>'
+          : '<span class="pauta-badge">✓ Verificado</span>');
+      const precio = p.precio && p.precio !== 'Consultar'
+        ? `<span class="pauta-price">${String(p.precio)}</span>`
+        : '';
+      const meta = [p.tipo || p.categoria || '', p.municipio || ''].filter(Boolean).join(' · ');
+      const waOk = waLink && waLink !== '#' && waLink !== 'https://wa.me/';
       div.innerHTML = `
         <picture>
           <source type="image/webp" srcset="${webp}">
           <img src="${p.imagen || '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp'}" alt="${p.nombre}" loading="lazy" data-pauta-id="${p.id}" style="cursor:zoom-in">
         </picture>
-        <div class="pauta-desc"><strong>${p.nombre}</strong><p>${p.desc||''}</p>
-        <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp</a><a href="${detailUrl}" class="btn-maps">📄 Ver ficha</a><a href="#" class="btn-maps" data-pauta-map="${p.maps||'#'}">📍 Llegar</a></div>
+        <div class="pauta-desc">
+          <div class="pauta-top">${badge}${precio}</div>
+          <strong>${p.nombre}</strong>
+          ${meta ? `<span class="pauta-meta-line">${meta}</span>` : ''}
+          <p>${p.desc||''}</p>
+          <div class="pauta-actions">
+            ${waOk ? `<a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp directo</a>` : ''}
+            <a href="${detailUrl}" class="btn-maps">📄 Ficha</a>
+            <a href="#" class="btn-maps" data-pauta-map="${p.maps||'#'}">📍 Llegar</a>
+          </div>
         </div>`;
       container.appendChild(div);
     });

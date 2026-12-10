@@ -1,0 +1,34 @@
+{
+  "id": "turismo_panaca",
+  "nombre": "Turismo_panaca",
+  "slug": "turismo_panaca",
+  "categoria": "alojamiento",
+  "tipo": "Negocio",
+  "municipio": "armenia",
+  "desc": "",
+  "direccion": "",
+  "precio": "Consultar",
+  "telefono": "",
+  "whatsapp": "",
+  "maps": "",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/turismo_panaca/foto_principal.webp",
+  "logo": "/pautantes/turismo_panaca/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/turismo_panaca/foto_principal.webp",
+      "/pautantes/turismo_panaca/logo.webp",
+      "/pautantes/turismo_panaca/galeria_5.webp",
+      "/pautantes/turismo_panaca/galeria_6.webp",
+      "/pautantes/turismo_panaca/galeria_7.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "",
+    "whatsapp": "",
+    "email": "",
+    "web": ""
+  }
+}

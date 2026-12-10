@@ -1,18 +1,31 @@
 {
-    "slug": "la-pequena-granja-mama-lulu",
-    "nombre": "La Pequeña Granja de Mamá Lulú",
-    "municipio": "Quimbaya",
-    "ubicacion": "Vereda Palermo, Quimbaya, Quindío, Colombia",
-    "contacto": {
-        "telefono": "+57 311 389 4646",
-        "whatsapp": "573113894646",
-        "email": "granjaluluquimbaya@yahoo.es",
-        "web_oficial": "www.granjamamalulu.com"
-    },
-    "descripcion": "Turismo académico y científico, recorridos agroecológicos, posada nativa, restaurante típico y tienda artesanal.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "la-pequena-granja-mama-lulu",
+  "nombre": "La Pequeña Granja de Mamá Lulú",
+  "slug": "la-pequena-granja-mama-lulu",
+  "categoria": "sitio-turistico",
+  "tipo": "Turismo académico y científico",
+  "municipio": "Quimbaya",
+  "desc": "Turismo académico y científico, recorridos agroecológicos, posada nativa, restaurante típico y tienda artesanal. Vereda Palermo, Quimbaya, Quindío.",
+  "direccion": "Vereda Palermo, Quimbaya, Quindío, Colombia",
+  "precio": "Consultar",
+  "telefono": "+57 311 389 4646",
+  "whatsapp": "573113894646",
+  "maps": "https://www.granjamamalulu.com",
+  "web_oficial": "www.granjamamalulu.com",
+  "nivel": "premium",
+  "imagen": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+  "logo": "/pautantes/la-pequena-granja-mama-lulu/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+      "/pautantes/la-pequena-granja-mama-lulu/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 311 389 4646",
+    "whatsapp": "573113894646",
+    "email": "granjaluluquimbaya@yahoo.es",
+    "web": "www.granjamamalulu.com"
+  }
 }

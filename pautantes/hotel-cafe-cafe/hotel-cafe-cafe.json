@@ -1,18 +1,31 @@
 {
-    "slug": "hotel-cafe-cafe",
-    "nombre": "Hotel Café Café Campestre",
-    "municipio": "Armenia",
-    "ubicacion": "Armenia, Quindío",
-    "contacto": {
-        "telefono": "+57 311 418 7558",
-        "whatsapp": "573114187558",
-        "email": "",
-        "web_oficial": "www.hotelcampestrecafecafe.com"
-    },
-    "descripcion": "Tradición, naturaleza y confort en el Quindío. Hotel campestre con habitaciones, WiFi, desayuno y parqueadero.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "hotel-cafe-cafe",
+  "nombre": "Hotel Café Café Campestre",
+  "slug": "hotel-cafe-cafe",
+  "categoria": "alojamiento",
+  "tipo": "Hotel campestre",
+  "municipio": "Armenia",
+  "desc": "Tradición, naturaleza y confort en el Quindío.",
+  "direccion": "Armenia, Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 311 418 7558",
+  "whatsapp": "573114187558",
+  "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
+  "web_oficial": "www.hotelcampestrecafecafe.com",
+  "nivel": "premium",
+  "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+  "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+      "/pautantes/hotel-cafe-cafe/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 311 418 7558",
+    "whatsapp": "573114187558",
+    "email": "",
+    "web": "www.hotelcampestrecafecafe.com"
+  }
 }

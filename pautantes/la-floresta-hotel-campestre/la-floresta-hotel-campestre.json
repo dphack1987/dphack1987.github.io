@@ -1,18 +1,31 @@
 {
-    "slug": "la-floresta-hotel-campestre",
-    "nombre": "La Floresta Hotel Campestre",
-    "municipio": "Armenia",
-    "ubicacion": "Kilómetro 3 Vía a Armenia al aeropuerto",
-    "contacto": {
-        "telefono": "+57 312 328 1021",
-        "whatsapp": "573123281021",
-        "email": "reservaslaflorestahotel@gmail.com",
-        "web_oficial": "www.hotelcampestrelafloresta.co"
-    },
-    "descripcion": "Naturaleza que inspira, experiencia que transforma. Tradición en turismo ecológico con circuito ecológico, piscina, terrazas, auditorio, sala de internet, WiFi y parqueadero.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "la-floresta-hotel-campestre",
+  "nombre": "La Floresta Hotel Campestre",
+  "slug": "la-floresta-hotel-campestre",
+  "categoria": "alojamiento",
+  "tipo": "Hotel campestre",
+  "municipio": "Armenia",
+  "desc": "Naturaleza que inspira, experiencia que transforma. Tradición en turismo ecológico. Km 3 vía Armenia al aeropuerto.",
+  "direccion": "Kilómetro 3 Vía a Armenia al aeropuerto",
+  "precio": "Consultar",
+  "telefono": "+57 312 328 1021",
+  "whatsapp": "573123281021",
+  "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
+  "web_oficial": "www.hotelcampestrelafloresta.co",
+  "nivel": "premium",
+  "imagen": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+  "logo": "/pautantes/la-floresta-hotel-campestre/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+      "/pautantes/la-floresta-hotel-campestre/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 312 328 1021",
+    "whatsapp": "573123281021",
+    "email": "reservaslaflorestahotel@gmail.com",
+    "web": "www.hotelcampestrelafloresta.co"
+  }
 }

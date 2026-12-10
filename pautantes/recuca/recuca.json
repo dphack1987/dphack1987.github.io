@@ -1,18 +1,31 @@
 {
-    "slug": "recuca",
-    "nombre": "Recuca",
-    "municipio": "Calarcá",
-    "ubicacion": "Calarcá - Quindío",
-    "contacto": {
-        "telefono": "+57 310 830 3779",
-        "whatsapp": "573108303779",
-        "email": "luchorecuca@hotmail.com",
-        "web_oficial": "www.recuca.com"
-    },
-    "descripcion": "Recorrido de la cultura cafetera en Calarcá, Quindío.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "recuca",
+  "nombre": "Recuca",
+  "slug": "recuca",
+  "categoria": "sitio-turistico",
+  "tipo": "Recorrido de cultura cafetera",
+  "municipio": "Calarcá",
+  "desc": "Experiencia del café con visitas guiadas en Calarcá. Tours culturales sobre el proceso del café, historia de la región y tradiciones cafeteras.",
+  "direccion": "Calarcá - Quindío",
+  "precio": "Desde $70.000",
+  "telefono": "+57 310 830 3779",
+  "whatsapp": "573108303779",
+  "maps": "https://maps.google.com/?q=Recuca+Calarca",
+  "web_oficial": "www.recuca.com",
+  "nivel": "premium",
+  "imagen": "/pautantes/recuca/foto_principal.webp",
+  "logo": "/pautantes/recuca/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/recuca/foto_principal.webp",
+      "/pautantes/recuca/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 310 830 3779",
+    "whatsapp": "573108303779",
+    "email": "luchorecuca@hotmail.com",
+    "web": "www.recuca.com"
+  }
 }

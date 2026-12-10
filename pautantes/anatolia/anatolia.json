@@ -1,18 +1,31 @@
 {
-    "slug": "anatolia",
-    "nombre": "Anatolia",
-    "municipio": "Armenia",
-    "ubicacion": "Avenida 19 # 35 norte 41, Armenia, Quindio",
-    "contacto": {
-        "telefono": "+57 311 701 1653",
-        "whatsapp": "573117011653",
-        "email": "",
-        "web_oficial": ""
-    },
-    "descripcion": "Un encuentro de sabores en Quindio. Restaurante en Armenia, Quindío.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "anatolia",
+  "nombre": "Anatolia",
+  "slug": "anatolia",
+  "categoria": "gastronomia",
+  "tipo": "Restaurante",
+  "municipio": "Armenia",
+  "desc": "Un encuentro de sabores en Quindío. Avenida 19 # 35 norte 41, Armenia, Quindío.",
+  "direccion": "Avenida 19 # 35 norte 41, Armenia, Quindio",
+  "precio": "Menú desde $30.000",
+  "telefono": "+57 311 701 1653",
+  "whatsapp": "573117011653",
+  "maps": "https://maps.google.com/?q=Anatolia+Armenia",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/anatolia/foto_principal.webp",
+  "logo": "/pautantes/anatolia/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/anatolia/foto_principal.webp",
+      "/pautantes/anatolia/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 311 701 1653",
+    "whatsapp": "573117011653",
+    "email": "",
+    "web": ""
+  }
 }

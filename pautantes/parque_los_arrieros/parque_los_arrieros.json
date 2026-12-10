@@ -1,0 +1,31 @@
+{
+  "id": "parque_los_arrieros",
+  "nombre": "Parque_los_arrieros",
+  "slug": "parque_los_arrieros",
+  "categoria": "alojamiento",
+  "tipo": "Negocio",
+  "municipio": "armenia",
+  "desc": "",
+  "direccion": "",
+  "precio": "Consultar",
+  "telefono": "",
+  "whatsapp": "",
+  "maps": "",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/parque_los_arrieros/foto_principal.webp",
+  "logo": "/pautantes/parque_los_arrieros/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/parque_los_arrieros/foto_principal.webp",
+      "/pautantes/parque_los_arrieros/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "",
+    "whatsapp": "",
+    "email": "",
+    "web": ""
+  }
+}

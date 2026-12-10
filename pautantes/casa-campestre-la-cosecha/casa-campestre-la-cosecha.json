@@ -1,18 +1,31 @@
 {
-    "slug": "casa-campestre-la-cosecha",
-    "nombre": "Casa Campestre La Cosecha",
-    "municipio": "Pueblo Tapao",
-    "ubicacion": "Km 2.4 vía Armenia - Pueblo Tapao, Quindío",
-    "contacto": {
-        "telefono": "+57 315 699 9060",
-        "whatsapp": "573156999060",
-        "email": "casacampestrelacosecha@gmail.com",
-        "web_oficial": ""
-    },
-    "descripcion": "Casa campestre para alojamiento en el Quindío, con jardín y desayuno incluido.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "casa-campestre-la-cosecha",
+  "nombre": "Casa Campestre La Cosecha",
+  "slug": "casa-campestre-la-cosecha",
+  "categoria": "alojamiento",
+  "tipo": "Casa campestre",
+  "municipio": "Pueblo Tapao",
+  "desc": "Km 2.4 vía Armenia - Pueblo Tapao, Quindío.",
+  "direccion": "Km 2.4 vía Armenia - Pueblo Tapao, Quindío",
+  "precio": "Consultar",
+  "telefono": "+57 315 699 9060",
+  "whatsapp": "573156999060",
+  "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
+  "web_oficial": "",
+  "nivel": "premium",
+  "imagen": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+  "logo": "/pautantes/casa-campestre-la-cosecha/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+      "/pautantes/casa-campestre-la-cosecha/logo.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 315 699 9060",
+    "whatsapp": "573156999060",
+    "email": "casacampestrelacosecha@gmail.com",
+    "web": ""
+  }
 }

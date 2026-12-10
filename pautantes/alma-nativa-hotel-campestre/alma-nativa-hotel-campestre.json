@@ -1,18 +1,36 @@
 {
-    "slug": "alma-nativa-hotel-campestre",
-    "nombre": "Alma Nativa Hotel Campestre",
-    "municipio": "Calarcá",
-    "ubicacion": "Calarcá Vía Barcelona, Vereda La Albania",
-    "contacto": {
-        "telefono": "+57 310 575 2469",
-        "whatsapp": "573105752469",
-        "email": "",
-        "web_oficial": "www.hotelcampestrealmanativa.com"
-    },
-    "descripcion": "Reconecta contigo. Hotel campestre con habitaciones familiares, dobles y luxury.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "alma-nativa-hotel-campestre",
+  "nombre": "Alma Nativa Hotel Campestre",
+  "slug": "alma-nativa-hotel-campestre",
+  "categoria": "alojamiento",
+  "tipo": "Hotel campestre",
+  "municipio": "Calarcá",
+  "desc": "Reconecta contigo. Calarcá vía Barcelona, Vereda La Albania.",
+  "direccion": "Calarcá Vía Barcelona, Vereda La Albania",
+  "precio": "Desde $580.000/noche",
+  "telefono": "+57 310 575 2469",
+  "whatsapp": "573105752469",
+  "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca",
+  "web_oficial": "www.hotelcampestrealmanativa.com",
+  "nivel": "premium",
+  "imagen": "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+  "logo": "/pautantes/alma-nativa-hotel-campestre/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+      "/pautantes/alma-nativa-hotel-campestre/logo.webp",
+      "/pautantes/alma-nativa-hotel-campestre/galeria_4.webp",
+      "/pautantes/alma-nativa-hotel-campestre/galeria_5.webp",
+      "/pautantes/alma-nativa-hotel-campestre/galeria_6.webp",
+      "/pautantes/alma-nativa-hotel-campestre/galeria_7.webp",
+      "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp"
+    ],
+    "videos": []
+  },
+  "contacto": {
+    "telefono": "+57 310 575 2469",
+    "whatsapp": "573105752469",
+    "email": "",
+    "web": "www.hotelcampestrealmanativa.com"
+  }
 }

@@ -225,12 +225,12 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-    "logo": "/pautantes/hotel-lumina/logo_hotel_lumina.webp",
+    "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
+    "logo": "/pautantes/hotel-lumina/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-        "/pautantes/hotel-lumina/logo_hotel_lumina.webp"
+        "/pautantes/hotel-lumina/foto_principal.webp",
+        "/pautantes/hotel-lumina/logo.webp"
       ],
       "videos": []
     },
@@ -241,8 +241,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
-    "foto": "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp"
+    "image": "/pautantes/hotel-lumina/foto_principal.webp",
+    "foto": "/pautantes/hotel-lumina/foto_principal.webp"
   },
   {
     "id": "hotel-palta",
@@ -328,11 +328,12 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp",
-    "logo": "/pautantes/mirador-encanto/logo_mirador_encanto.webp",
+    "imagen": "/pautantes/mirador-encanto/foto_principal.webp",
+    "logo": "/pautantes/mirador-encanto/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/mirador-encanto/logo_mirador_encanto.webp"
+        "/pautantes/mirador-encanto/foto_principal.webp",
+        "/pautantes/mirador-encanto/logo.webp"
       ],
       "videos": []
     },
@@ -343,8 +344,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/mirador_encanto_filandia.webp"
+    "image": "/pautantes/mirador-encanto/foto_principal.webp",
+    "foto": "/pautantes/mirador-encanto/foto_principal.webp"
   },
   {
     "id": "parque_los_arrieros",
@@ -362,11 +363,12 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
-    "logo": "/pautantes/parque_los_arrieros/logo_parque_los_arr‪ieros.webp",
+    "imagen": "/pautantes/parque_los_arrieros/foto_principal.webp",
+    "logo": "/pautantes/parque_los_arrieros/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/parque_los_arrieros/logo_parque_los_arrieros.webp"
+        "/pautantes/parque_los_arrieros/foto_principal.webp",
+        "/pautantes/parque_los_arrieros/logo.webp"
       ],
       "videos": []
     },
@@ -377,8 +379,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/parque_los_arrieros.webp"
+    "image": "/pautantes/parque_los_arrieros/foto_principal.webp",
+    "foto": "/pautantes/parque_los_arrieros/foto_principal.webp"
   },
   {
     "id": "qinti-parque-en-la-montana",
@@ -396,10 +398,13 @@
     "telefono": "+57 312 6815139",
     "whatsapp": "573126815139",
     "maps": "",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+    "logo": "/pautantes/qinti-parque-en-la-montana/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+        "/pautantes/qinti-parque-en-la-montana/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -409,8 +414,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/quinti_casa_patasarriba.webp"
+    "image": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+    "foto": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp"
   },
   {
     "id": "queso-y-cafe",
@@ -475,10 +480,13 @@
     "telefono": "+57 317 517 1403",
     "whatsapp": "573175171403",
     "maps": "",
-    "imagen": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/restaurante_el_roble/foto_principal.webp",
+    "logo": "/pautantes/restaurante_el_roble/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/restaurante_el_roble/foto_principal.webp",
+        "/pautantes/restaurante_el_roble/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -488,8 +496,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp",
-    "foto": "/pautas_publicitarias/Gastronomia_tipica/restaurante_el_roble.webp"
+    "image": "/pautantes/restaurante_el_roble/foto_principal.webp",
+    "foto": "/pautantes/restaurante_el_roble/foto_principal.webp"
   },
   {
     "id": "turismo_panaca",
@@ -507,15 +515,15 @@
     "telefono": "",
     "whatsapp": "",
     "maps": "",
-    "imagen": "/pautantes/turismo_panaca/foto_turismo_1.webp",
-    "logo": "/pautantes/turismo_panaca/logo_turismo_panaca.webp",
+    "imagen": "/pautantes/turismo_panaca/foto_principal.webp",
+    "logo": "/pautantes/turismo_panaca/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/turismo_panaca/foto_turismo_1.webp",
-        "/pautantes/turismo_panaca/foto_turismo_2.webp",
-        "/pautantes/turismo_panaca/foto_turismo_3.webp",
-        "/pautantes/turismo_panaca/foto_turismo_4.webp",
-        "/pautantes/turismo_panaca/logo_turismo_panaca.webp"
+        "/pautantes/turismo_panaca/foto_principal.webp",
+        "/pautantes/turismo_panaca/logo.webp",
+        "/pautantes/turismo_panaca/galeria_5.webp",
+        "/pautantes/turismo_panaca/galeria_6.webp",
+        "/pautantes/turismo_panaca/galeria_7.webp"
       ],
       "videos": []
     },
@@ -526,8 +534,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautantes/turismo_panaca/foto_turismo_1.webp",
-    "foto": "/pautantes/turismo_panaca/foto_turismo_1.webp"
+    "image": "/pautantes/turismo_panaca/foto_principal.webp",
+    "foto": "/pautantes/turismo_panaca/foto_principal.webp"
   },
   {
     "id": "anatolia",
@@ -548,10 +556,13 @@
     "telefono": "+57 311 701 1653",
     "whatsapp": "573117011653",
     "maps": "https://maps.google.com/?q=Anatolia+Armenia",
-    "imagen": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/anatolia/foto_principal.webp",
+    "logo": "/pautantes/anatolia/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/anatolia/foto_principal.webp",
+        "/pautantes/anatolia/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -571,8 +582,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp",
-    "foto": "/pautas_publicitarias/Tiendas_de_cafe/anatolia.webp"
+    "image": "/pautantes/anatolia/foto_principal.webp",
+    "foto": "/pautantes/anatolia/foto_principal.webp"
   },
   {
     "id": "cascadas-rio-verde",
@@ -691,12 +702,12 @@
     "telefono": "+57 300 000 0099",
     "whatsapp": "5730000000099",
     "maps": "https://soleden.co",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
-    "logo": "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
+    "imagen": "/pautantes/complejo-soleden/foto_principal.webp",
+    "logo": "/pautantes/complejo-soleden/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/complejo-soleden/logo_comfenalco_quindio.webp",
-        "/pautantes/complejo-soleden/logo_hotel_barranqueros.webp"
+        "/pautantes/complejo-soleden/foto_principal.webp",
+        "/pautantes/complejo-soleden/logo.webp"
       ],
       "videos": []
     },
@@ -717,8 +728,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/Complejo_Turístico_y_Deportivo_Soledén.webp"
+    "image": "/pautantes/complejo-soleden/foto_principal.webp",
+    "foto": "/pautantes/complejo-soleden/foto_principal.webp"
   },
   {
     "id": "dos-cielos-boutique",
@@ -1108,10 +1119,13 @@
     "telefono": "+57 312 248 0291",
     "whatsapp": "573122480291",
     "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
-    "imagen": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/la-fogata-steak-house/foto_principal.webp",
+    "logo": "/pautantes/la-fogata-steak-house/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/la-fogata-steak-house/foto_principal.webp",
+        "/pautantes/la-fogata-steak-house/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1131,8 +1145,8 @@
       "cena",
       "gastronomia"
     ],
-    "image": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp",
-    "foto": "/pautas_publicitarias/Cocteles_licores/la_fogata.webp"
+    "image": "/pautantes/la-fogata-steak-house/foto_principal.webp",
+    "foto": "/pautantes/la-fogata-steak-house/foto_principal.webp"
   },
   {
     "id": "la-pequena-granja-mama-lulu",
@@ -1155,10 +1169,13 @@
     "telefono": "+57 311 389 4646",
     "whatsapp": "573113894646",
     "maps": "https://www.granjamamalulu.com",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+    "logo": "/pautantes/la-pequena-granja-mama-lulu/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+        "/pautantes/la-pequena-granja-mama-lulu/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1178,8 +1195,8 @@
       "aventura",
       "experiencia"
     ],
-    "image": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/Granja_agricola_mama_lulu.webp"
+    "image": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+    "foto": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp"
   },
   {
     "id": "mostricos",
@@ -1247,10 +1264,13 @@
     "telefono": "+57 310 830 3779",
     "whatsapp": "573108303779",
     "maps": "https://maps.google.com/?q=Recuca+Calarca",
-    "imagen": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/recuca/foto_principal.webp",
+    "logo": "/pautantes/recuca/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/recuca/foto_principal.webp",
+        "/pautantes/recuca/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1270,8 +1290,8 @@
       "cultura",
       "experiencia"
     ],
-    "image": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp",
-    "foto": "/pautas_publicitarias/atractivos_turisticos/recorrido_de_la_cultura_cafetera.webp"
+    "image": "/pautantes/recuca/foto_principal.webp",
+    "foto": "/pautantes/recuca/foto_principal.webp"
   },
   {
     "id": "reina-querida",
@@ -1736,10 +1756,13 @@
     "telefono": "+57 302 215 3132",
     "whatsapp": "573022153132",
     "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
-    "imagen": "/pautas_publicitarias/Transportes/transportes_joselu.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/joselu-transporte/foto_principal.webp",
+    "logo": "/pautantes/joselu-transporte/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/joselu-transporte/foto_principal.webp",
+        "/pautantes/joselu-transporte/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "estandar",
@@ -1756,8 +1779,8 @@
       "general",
       "turismo"
     ],
-    "image": "/pautas_publicitarias/Transportes/transportes_joselu.webp",
-    "foto": "/pautas_publicitarias/Transportes/transportes_joselu.webp"
+    "image": "/pautantes/joselu-transporte/foto_principal.webp",
+    "foto": "/pautantes/joselu-transporte/foto_principal.webp"
   },
   {
     "id": "juan-arrubla",
@@ -2041,16 +2064,17 @@
     "telefono": "+57 310 575 2469",
     "whatsapp": "573105752469",
     "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca",
-    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
-    "logo": "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp",
+    "imagen": "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+    "logo": "/pautantes/alma-nativa-hotel-campestre/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
-        "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
-        "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
-        "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
-        "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
-        "/pautantes/alma-nativa-hotel-campestre/logo_alma_nativa.webp"
+        "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+        "/pautantes/alma-nativa-hotel-campestre/logo.webp",
+        "/pautantes/alma-nativa-hotel-campestre/galeria_4.webp",
+        "/pautantes/alma-nativa-hotel-campestre/galeria_5.webp",
+        "/pautantes/alma-nativa-hotel-campestre/galeria_6.webp",
+        "/pautantes/alma-nativa-hotel-campestre/galeria_7.webp",
+        "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp"
       ],
       "videos": []
     },
@@ -2071,8 +2095,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp",
-    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp"
+    "image": "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+    "foto": "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp"
   },
   {
     "id": "casa-campestre-la-cosecha",
@@ -2094,10 +2118,13 @@
     "telefono": "+57 315 699 9060",
     "whatsapp": "573156999060",
     "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
-    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+    "logo": "/pautantes/casa-campestre-la-cosecha/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+        "/pautantes/casa-campestre-la-cosecha/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -2117,8 +2144,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp",
-    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp"
+    "image": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+    "foto": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp"
   },
   {
     "id": "finca-cafetera-el-ocaso",
@@ -2160,11 +2187,12 @@
     "telefono": "+57 312 298 668",
     "whatsapp": "57312298668",
     "maps": "https://maps.google.com/?q=Finca+El+Ocaso+Salento",
-    "imagen": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
-    "logo": "/pautantes/finca-cafetera-el-ocaso/logo_ocaso.webp",
+    "imagen": "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+    "logo": "/pautantes/finca-cafetera-el-ocaso/logo.webp",
     "multimedia": {
       "fotos": [
-        "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp"
+        "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+        "/pautantes/finca-cafetera-el-ocaso/logo.webp"
       ],
       "videos": [
         "https://www.youtube.com/watch?v=uE5cEDRVIhA"
@@ -2189,8 +2217,8 @@
       "cafe",
       "descanso"
     ],
-    "image": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
-    "foto": "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp"
+    "image": "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+    "foto": "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp"
   },
   {
     "id": "hacienda-moraleja",
@@ -2262,10 +2290,13 @@
     "telefono": "+57 311 418 7558",
     "whatsapp": "573114187558",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
-    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+    "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+        "/pautantes/hotel-cafe-cafe/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -2285,8 +2316,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp",
-    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp"
+    "image": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+    "foto": "/pautantes/hotel-cafe-cafe/foto_principal.webp"
   },
   {
     "id": "hotel-delirio-campestre",
@@ -2356,10 +2387,13 @@
     "telefono": "+57 317 647 1482",
     "whatsapp": "573176471482",
     "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
-    "imagen": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/hotel-el-bosque/foto_principal.webp",
+    "logo": "/pautantes/hotel-el-bosque/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/hotel-el-bosque/foto_principal.webp",
+        "/pautantes/hotel-el-bosque/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -2379,8 +2413,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp",
-    "foto": "/pautas_publicitarias/hoteles_armenia/hotel_el_bosque_armenia.webp"
+    "image": "/pautantes/hotel-el-bosque/foto_principal.webp",
+    "foto": "/pautantes/hotel-el-bosque/foto_principal.webp"
   },
   {
     "id": "hotel-san-jeronimo",
@@ -2502,10 +2536,13 @@
     "telefono": "+57 312 328 1021",
     "whatsapp": "573123281021",
     "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
-    "imagen": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+    "logo": "/pautantes/la-floresta-hotel-campestre/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+        "/pautantes/la-floresta-hotel-campestre/logo.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -2525,8 +2562,8 @@
       "hospedaje",
       "descanso"
     ],
-    "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp",
-    "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp"
+    "image": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+    "foto": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp"
   },
   {
     "id": "linaje-salvaje",
@@ -2574,5 +2611,157 @@
     ],
     "image": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp",
     "foto": "/pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp"
+  },
+  {
+    "id": "super-forcha-tebaida",
+    "nombre": "Súper Forcha de La Tebaida",
+    "categoria": "gastronomia",
+    "tipo": "Restaurante",
+    "municipio": "La Tebaida",
+    "desc": "El mejor chorizo de Colombia con forcha, en ambiente con antigüedades. Km 1 vía Panamericana.",
+    "direccion": "Km 1 desde La Tebaida hacia el Valle, frente a la vía Panamericana, Quindío",
+    "email": "",
+    "web_oficial": "",
+    "servicios": [
+      "Chorizo",
+      "Forcha",
+      "Comida típica"
+    ],
+    "experiencias": [],
+    "precio": "Consultar",
+    "telefono": "+57 323 226 3486",
+    "whatsapp": "573232263486",
+    "maps": "https://maps.google.com/?q=Súper+Forcha+La+Tebaida",
+    "imagen": "/pautantes/super-forcha-tebaida/foto_principal.webp",
+    "logo": "/pautas_publicitarias/Gastronomia_tipica/forcha_tebaida.webp",
+    "multimedia": {
+      "fotos": [
+        "/pautantes/super-forcha-tebaida/foto_principal.webp"
+      ],
+      "videos": []
+    },
+    "nivel": "premium",
+    "lat": 4.45,
+    "lng": -75.9,
+    "duracion_estimada": "1 a 2 horas",
+    "horario": "Consultar",
+    "ideal_para": [
+      "Amantes de la comida típica",
+      "Familias"
+    ],
+    "recomendaciones": "Probar el chorizo con forcha.",
+    "orden_sugerido": 1,
+    "tags_itinerario": [
+      "almuerzo",
+      "gastronomia"
+    ],
+    "image": "/pautantes/super-forcha-tebaida/foto_principal.webp",
+    "foto": "/pautantes/super-forcha-tebaida/foto_principal.webp"
+  },
+  {
+    "id": "casa-yanuba",
+    "nombre": "Casa Yanuba",
+    "categoria": "alojamiento",
+    "tipo": "Hotel boutique",
+    "municipio": "Quimbaya",
+    "desc": "Hotel boutique de seis suites en el corazón del paisaje cultural cafetero. Por suite o casa completa, con piscina, tres jacuzzis, desayuno incluido y servicio de aseo. Privacidad, tranquilidad y el encanto del campo quindiano.",
+    "direccion": "Vereda Kerman, km 5 vía Panaca, Quimbaya, Quindío",
+    "email": "",
+    "web_oficial": "",
+    "instagram": "@hotelyanuba",
+    "servicios": [
+      "Piscina",
+      "Tres jacuzzis",
+      "Desayuno incluido",
+      "Zona BBQ",
+      "Cocina",
+      "TV e internet",
+      "Juegos de mesa",
+      "Parqueadero",
+      "Seguridad privada",
+      "Servicio de aseo",
+      "Chef privado bajo reserva"
+    ],
+    "experiencias": [],
+    "precio": "Desde .000/noche",
+    "telefono": "+57 313 696 3845",
+    "whatsapp": "573136963845",
+    "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya",
+    "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+    "logo": "/pautantes/casa-yanuba/logo.webp",
+    "multimedia": {
+      "fotos": [
+        "/pautantes/casa-yanuba/foto_principal.webp",
+        "/pautantes/casa-yanuba/foto_piscina_dia.webp",
+        "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
+        "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+        "/pautantes/casa-yanuba/foto_jacuzzi_jardin.webp",
+        "/pautantes/casa-yanuba/foto_suite_verde.webp",
+        "/pautantes/casa-yanuba/foto_suite_familiar.webp",
+        "/pautantes/casa-yanuba/foto_jacuzzi_noche.webp",
+        "/pautantes/casa-yanuba/foto_exterior_noche.webp"
+      ],
+      "videos": []
+    },
+    "nivel": "premium",
+    "lat": 4.52,
+    "lng": -75.66,
+    "duracion_estimada": "1 noche / Check-in flexible",
+    "horario": "Reservas por WhatsApp",
+    "ideal_para": [
+      "Parejas",
+      "Familias",
+      "Grupos",
+      "Descanso"
+    ],
+    "recomendaciones": "Consultar fechas y condiciones de reserva por WhatsApp. Tarifas sujetas a cambios y disponibilidad; el precio final es el vigente el día de la cotización. Descuentos huéspedes: Mirador Encanto 15%, Parque Panaca 10%, Mirador Quimbaya 15%.",
+    "orden_sugerido": 5,
+    "tags_itinerario": [
+      "noche",
+      "hospedaje",
+      "descanso",
+      "quimbaya"
+    ],
+    "image": "/pautantes/casa-yanuba/foto_principal.webp",
+    "foto": "/pautantes/casa-yanuba/foto_principal.webp",
+    "tarifas": {
+      "suite_boutique": {
+        "min": 550000,
+        "max": 880000,
+        "personas": "2-4",
+        "piso": "2°"
+      },
+      "suite_familiar": {
+        "min": 750000,
+        "max": 1120000,
+        "personas": "4-6",
+        "piso": "1°"
+      },
+      "casa_completa": {
+        "min": 3400000,
+        "max": 4100000,
+        "personas": "hasta 18",
+        "suites": 6
+      },
+      "nota": "2026 COP, desayuno incluido. Temporada baja/alta. Niños hasta 2 años no pagan; 3-4 años 50%; desde 5 años tarifa plena."
+    },
+    "beneficios_huespedes": [
+      {
+        "nombre": "Mirador Encanto",
+        "descuento": "15%",
+        "zona": "Filandia - a 45 minutos"
+      },
+      {
+        "nombre": "Parque Panaca",
+        "descuento": "10%",
+        "zona": "A 10 minutos"
+      },
+      {
+        "nombre": "Mirador Quimbaya",
+        "descuento": "15%",
+        "zona": "Parque principal de Quimbaya - a 7 minutos"
+      }
+    ],
+    "fuente": "Casa-Yanuba-Portafolio.pdf (verificado)"
   }
 ]

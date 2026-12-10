@@ -175,6 +175,108 @@
     document.body.appendChild(vac);
   }
 
+  // ── Botones subir / bajar (exploración por secciones) ──
+  const scrollNav = document.createElement('div');
+  scrollNav.className = 'scroll-nav';
+  scrollNav.setAttribute('aria-label', 'Navegar por la página');
+  scrollNav.innerHTML =
+    '<button type="button" id="mtq-scroll-up" aria-label="Subir a la sección anterior" title="Subir">↑</button>' +
+    '<button type="button" id="mtq-scroll-down" aria-label="Bajar a la siguiente sección" title="Bajar">↓</button>';
+  document.body.appendChild(scrollNav);
+
+  const btnUp = document.getElementById('mtq-scroll-up');
+  const btnDown = document.getElementById('mtq-scroll-down');
+
+  function getSections() {
+    const sel = [
+      '#inicio', '.hero', '.top-pautas', '.trust-bar', '.mun-section',
+      '#mapa', '#world-metrics', '#noticias', '#faq', '.anun-compact',
+      '.ds-section', '.cat-section', '.dest-section', '#reserva-directa',
+      '.direct-section', '.faq-section', '.news-section', '.footer',
+      'main > section', 'body > section'
+    ];
+    const seen = new Set();
+    const out = [];
+    sel.forEach(s => {
+      document.querySelectorAll(s).forEach(el => {
+        if (seen.has(el) || !el.offsetHeight) return;
+        seen.add(el);
+        out.push(el);
+      });
+    });
+    out.sort((a, b) => (a.getBoundingClientRect().top + window.scrollY) - (b.getBoundingClientRect().top + window.scrollY));
+    return out;
+  }
+
+  function currentSectionIndex(sections) {
+    const y = window.scrollY + 120;
+    let idx = 0;
+    for (let i = 0; i < sections.length; i++) {
+      const top = sections[i].getBoundingClientRect().top + window.scrollY;
+      if (top <= y) idx = i;
+    }
+    return idx;
+  }
+
+  function updateScrollNav() {
+    if (!btnUp || !btnDown) return;
+    const sections = getSections();
+    if (sections.length < 2) {
+      btnUp.hidden = false;
+      btnDown.hidden = false;
+      return;
+    }
+    const i = currentSectionIndex(sections);
+    const atTop = window.scrollY < 40;
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 80;
+    btnUp.disabled = atTop && i <= 0;
+    btnDown.disabled = atBottom;
+    btnUp.style.opacity = btnUp.disabled ? '0.35' : '1';
+    btnDown.style.opacity = btnDown.disabled ? '0.35' : '1';
+  }
+
+  function scrollToSection(dir) {
+    const sections = getSections();
+    if (!sections.length) {
+      window.scrollTo({ top: dir < 0 ? 0 : document.body.scrollHeight, behavior: 'smooth' });
+      return;
+    }
+    const i = currentSectionIndex(sections);
+    let target;
+    if (dir < 0) {
+      if (window.scrollY < 40) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+      // previous section whose top is clearly above current scroll
+      const y = window.scrollY;
+      target = null;
+      for (let j = i - 1; j >= 0; j--) {
+        const top = sections[j].getBoundingClientRect().top + window.scrollY;
+        if (top < y - 80) { target = sections[j]; break; }
+      }
+      if (!target) window.scrollTo({ top: 0, behavior: 'smooth' });
+      else target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      const y = window.scrollY;
+      target = null;
+      for (let j = i + 1; j < sections.length; j++) {
+        const top = sections[j].getBoundingClientRect().top + window.scrollY;
+        if (top > y + 80) { target = sections[j]; break; }
+      }
+      if (!target) window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+      else target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  btnUp?.addEventListener('click', () => scrollToSection(-1));
+  btnDown?.addEventListener('click', () => scrollToSection(1));
+  window.addEventListener('scroll', updateScrollNav, { passive: true });
+  window.addEventListener('resize', updateScrollNav);
+  document.addEventListener('DOMContentLoaded', updateScrollNav);
+  setTimeout(updateScrollNav, 400);
+  updateScrollNav();
+
   // Floating transporte button (visible en todas las páginas)
   const transporteHref = p + 'empresas-de-transporte.html';
   const transporteHTML = `<div class="floating-transporte"><a class="open-transporte-btn transporte" href="${transporteHref}" aria-label="Solicitar transporte">🚍</a></div>`;
