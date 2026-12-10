@@ -181,16 +181,12 @@ class i18n {
       scrollText.innerHTML = '<div class="hero-scroll-arrow"></div>' + this.t('scroll_text');
     }
 
-    // Section headers
-    const secHeads = document.querySelectorAll('.sec-h2');
-    if (secHeads.length > 0) {
-      secHeads[0].textContent = this.t('explore_title');
-    }
+    // Section headers (solo los marcados con data-i18n; no pisar otras secciones)
+    const exploreTitle = document.querySelector('[data-i18n="explore_title"]');
+    if (exploreTitle) exploreTitle.textContent = this.t('explore_title');
 
-    const secSubs = document.querySelectorAll('.sec-sub');
-    if (secSubs.length > 0) {
-      secSubs[0].textContent = this.t('explore_desc');
-    }
+    const exploreDesc = document.querySelector('[data-i18n="explore_desc"]');
+    if (exploreDesc) exploreDesc.textContent = this.t('explore_desc');
   }
 }
 

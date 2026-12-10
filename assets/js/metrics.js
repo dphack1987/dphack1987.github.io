@@ -27,8 +27,7 @@
     const visitasTotal = root.querySelector('[data-metric="visitas_total"]');
     const paisesN = root.querySelector('[data-metric="paises"]');
     const lead = root.querySelector('[data-metric="lead"]');
-    const track = root.querySelector('.wm-track');
-    const more = root.querySelector('[data-metric="more"]');
+    const countries = root.querySelector('[data-metric="countries"]');
 
     if (visitasMes) visitasMes.textContent = num(data.visitas_mes);
     if (visitasTotal) visitasTotal.textContent = num(data.visitas_total);
@@ -37,27 +36,29 @@
       lead.textContent = 'Turistas de ' + num(totalPaises) + ' países exploran el Quindío con nosotros';
     }
 
-    if (track && paises.length) {
-      const pills = paises.slice(0, 18).map(function(p) {
+    if (countries && paises.length) {
+      const top = paises.slice(0, 6);
+      const rest = Math.max(0, totalPaises - top.length);
+      const cards = top.map(function(p) {
         const code = String(p.code || '').toLowerCase();
         const nombre = p.nombre || p.code || '';
         const flag = code
-          ? '<img src="https://flagcdn.com/w40/' + code + '.png" alt="" width="22" height="16" loading="eager" decoding="async">'
+          ? '<img src="https://flagcdn.com/w40/' + code + '.png" alt="" width="24" height="18" loading="eager" decoding="async">'
           : '<span class="wm-flag-emoji" aria-hidden="true">🌍</span>';
         return (
-          '<span class="wm-pill" title="' + nombre + '">' +
+          '<div class="wm-country">' +
             flag +
-            '<span class="wm-pill-name">' + nombre + '</span>' +
-            (p.visitas ? '<span class="wm-pill-n">' + num(p.visitas) + '</span>' : '') +
-          '</span>'
+            '<div class="wm-country-txt">' +
+              '<strong>' + nombre + '</strong>' +
+              (p.visitas ? '<span>' + num(p.visitas) + ' visitas</span>' : '') +
+            '</div>' +
+          '</div>'
         );
       }).join('');
-      track.innerHTML = '<div class="wm-track-group">' + pills + '</div><div class="wm-track-group" aria-hidden="true">' + pills + '</div>';
-    }
-
-    if (more && totalPaises > 18) {
-      more.textContent = '+' + (totalPaises - 18);
-      more.hidden = false;
+      const more = rest > 0
+        ? '<div class="wm-country wm-country--more"><span aria-hidden="true">+ ' + rest + '</span><div class="wm-country-txt"><strong>países más</strong></div></div>'
+        : '';
+      countries.innerHTML = cards + more;
     }
 
     const updated = root.querySelector('[data-metric="updated"]');
