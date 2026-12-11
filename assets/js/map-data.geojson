@@ -1,1 +1,864 @@
-{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7153,4.4923]},"properties":{"id":"casa-campestre-la-cosecha","nombre":"Casa Campestre La Cosecha","categoria":"alojamiento","tipo":"Casa campestre","municipioId":"pueblo-tapao","descripcion":"Km 2.4 vía Armenia - Pueblo Tapao, Quindío.","imagen":"/pautantes/casa-campestre-la-cosecha/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573156999060","maps":"https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.5699,4.6374]},"properties":{"id":"finca-cafetera-el-ocaso","nombre":"Finca Cafetera El Ocaso","categoria":"alojamiento","tipo":"Finca cafetera","municipioId":"salento","descripcion":"Emblemática finca cafetera en funcionamiento rodeada por los imponentes paisajes del Quindío y arquitectura tradicional de la colonización antioqueña. Ofrece experiencias inmersivas de turismo vivencial, caficultura sostenible y alojamiento rural en un entorno natural único.","imagen":"/pautantes/finca-cafetera-el-ocaso/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"57312298668","maps":"https://maps.google.com/?q=Finca+El+Ocaso+Salento"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.712,4.5291]},"properties":{"id":"la-floresta-hotel-campestre","nombre":"La Floresta Hotel Campestre","categoria":"alojamiento","tipo":"Hotel campestre","municipioId":"armenia","descripcion":"Naturaleza que inspira, experiencia que transforma. Tradición en turismo ecológico. Km 3 vía Armenia al aeropuerto.","imagen":"/pautantes/la-floresta-hotel-campestre/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573123281021","maps":"https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.61,4.52]},"properties":{"id":"alma-nativa-hotel-campestre","nombre":"Alma Nativa Hotel Campestre","categoria":"alojamiento","tipo":"Hotel campestre","municipioId":"calarca","descripcion":"Reconecta contigo. Calarcá vía Barcelona, Vereda La Albania.","imagen":"/pautantes/alma-nativa-hotel-campestre/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573105752469","maps":"https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6912,4.5401]},"properties":{"id":"hotel-cafe-cafe","nombre":"Hotel Café Café Campestre","categoria":"alojamiento","tipo":"Hotel campestre","municipioId":"armenia","descripcion":"Tradición, naturaleza y confort en el Quindío.","imagen":"/pautantes/hotel-cafe-cafe/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573114187558","maps":"https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.68,4.533]},"properties":{"id":"hotel-el-bosque","nombre":"Hotel El Bosque","categoria":"alojamiento","tipo":"Hotel","municipioId":"armenia","descripcion":"Lo mejor en calidad y precio en el centro de la ciudad de Armenia, Quindío.","imagen":"/pautantes/hotel-el-bosque/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573176471482","maps":"https://maps.google.com/?q=Hotel+El+Bosque+Armenia"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6863,4.5448]},"properties":{"id":"complejo-soleden","nombre":"Complejo Turístico y Deportivo Soledén","categoria":"sitio-turistico","tipo":"Complejo recreativo y deportivo","municipioId":"armenia","descripcion":"Pasa por todos los gustos y todas las edades. Pasaporte multiatracciones: piscinas, lago, tirolesa, almuerzo y refrigerio. Vigilado Supersubsidio.","imagen":"/pautantes/complejo-soleden/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"5730000000099","maps":"https://soleden.co"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7667,4.6167]},"properties":{"id":"la-pequena-granja-mama-lulu","nombre":"La Pequeña Granja de Mamá Lulú","categoria":"sitio-turistico","tipo":"Turismo académico y científico","municipioId":"quimbaya","descripcion":"Turismo académico y científico, recorridos agroecológicos, posada nativa, restaurante típico y tienda artesanal. Vereda Palermo, Quimbaya, Quindío.","imagen":"/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573113894646","maps":"https://www.granjamamalulu.com"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6586,4.6774]},"properties":{"id":"mirador-encanto","nombre":"Mirador Encanto","categoria":"alojamiento","tipo":"Negocio","municipioId":"filandia","descripcion":"Mirador y cafetería en Filandia. Vistas completas del Quindío, puntos fotográficos y atardeceres. Calle 7 #7-29.","imagen":"/pautantes/mirador-encanto/foto_principal.webp","nivel":"estandar","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573209369950","maps":"https://maps.google.com/?q=Mirador+Encanto+Filandia"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7667,4.6167]},"properties":{"id":"turismo_panaca","nombre":"Turismo PANACA","categoria":"alojamiento","tipo":"Negocio","municipioId":"quimbaya","descripcion":"Agencia oficial de experiencias PANACA. Diseñamos experiencias que se sienten, se viven y se recuerdan. Km 7 Vereda Kerman, Quimbaya.","imagen":"/pautantes/turismo_panaca/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573148746075","maps":"https://maps.google.com/?q=Turismo+Panaca+Quimbaya"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7667,4.6167]},"properties":{"id":"parque_los_arrieros","nombre":"Parque Los Arrieros","categoria":"alojamiento","tipo":"Negocio","municipioId":"quimbaya","descripcion":"Parque temático y cultural. Tradición, cultura y diversión en familia. Vereda Santana, Km 3 vía Montenegro - Quimbaya.","imagen":"/pautantes/parque_los_arrieros/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573136107681","maps":"https://maps.google.com/?q=Parque+Los+Arrieros+Quimbaya"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.65,4.7667]},"properties":{"id":"qinti-parque-en-la-montana","nombre":"Q'inti (Parque en la Montaña)","categoria":"alojamiento","tipo":"Negocio","municipioId":"cordoba","descripcion":"Parque en la montaña con La Casa Cafetera al Revés y 17 estaciones para tomar fotografías.","imagen":"/pautantes/qinti-parque-en-la-montana/foto_principal.webp","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573126815139","maps":"https://maps.google.com/?q=Qinti+Parque+en+la+Montana+Cordoba+Quindio"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.68,4.53]},"properties":{"id":"la-fogata-steak-house","nombre":"La Fogata","categoria":"gastronomia","tipo":"Restaurante","municipioId":"armenia","descripcion":"ESTD 1963. Av Bolívar 14N - 39, Armenia, Quindío.","imagen":"/pautantes/la-fogata-steak-house/foto_principal.jpg","nivel":"premium","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573122480291","maps":"https://maps.google.com/?q=La+Fogata+Steak+House+Armenia"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.72,4.55]},"properties":{"id":"restaurante_el_roble","nombre":"El Roble","categoria":"alojamiento","tipo":"Negocio","municipioId":"armenia","descripcion":"Ven a vivir El Roble. Comida típica con la mejor sazón en Armenia, Quindío.","imagen":"/pautantes/restaurante_el_roble/foto_principal.webp","nivel":"estandar","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573175171403","maps":"https://maps.google.com/?q=Restaurante+El+Roble+Armenia+Quindio"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.68,4.53]},"properties":{"id":"joselu-transporte","nombre":"Joselu / Jose Luis","categoria":"transporte","tipo":"Transporte turístico","municipioId":"armenia","descripcion":"¿A dónde quieres ir hoy?","imagen":"/pautantes/joselu-transporte/foto_principal.webp","nivel":"estandar","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573022153132","maps":"https://maps.google.com/?q=Joselu+Transporte+y+Turismo"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6811,4.5339]},"properties":{"id":"artesanias-turron-y-cafe","nombre":"Artesanías Turrón y Café","categoria":"artesanias","tipo":"Artesanías","municipioId":"armenia","descripcion":"Tienda de artesanía, bisutería y dulcería en Armenia.","imagen":"/pautantes/artesanias-turron-y-cafe/foto_principal.webp","nivel":"estandar","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573103983619","maps":"https://maps.google.com/?q=Artesanías+Turrón+y+Café+Armenia"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.9,4.45]},"properties":{"id":"super-forcha-tebaida","nombre":"Súper Forcha de La Tebaida","categoria":"gastronomia","tipo":"Restaurante","municipioId":"la-tebaida","descripcion":"El mejor chorizo de Colombia con forcha, en ambiente con antigüedades. Km 1 vía Panamericana.","imagen":"/pautantes/super-forcha-tebaida/foto_principal.webp","nivel":"estandar","rating":{"valor":4.8,"cantidad":24},"whatsapp":"573232263486","maps":"https://maps.google.com/?q=Súper+Forcha+La+Tebaida"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6811,4.5339]},"properties":{"id":"armenia","nombre":"Armenia","tipo":"municipio","emoji":"🏙️","banner":"/assets/images/paisajes/48159.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6333,4.6167]},"properties":{"id":"circasia","nombre":"Circasia","tipo":"municipio","emoji":"🌸","banner":"/assets/images/paisajes/56855.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.5722,4.6447]},"properties":{"id":"salento","nombre":"Salento","tipo":"municipio","emoji":"🌄","banner":"/assets/images/paisajes/10834.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.75,4.5667]},"properties":{"id":"montenegro","nombre":"Montenegro","tipo":"municipio","emoji":"🎡","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.65,4.6833]},"properties":{"id":"filandia","nombre":"Filandia","tipo":"municipio","emoji":"🌿","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.6472,4.5083]},"properties":{"id":"calarca","nombre":"Calarcá","tipo":"municipio","emoji":"☕","banner":"/assets/images/paisajes/48159.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7333,4.4833]},"properties":{"id":"la-tebaida","nombre":"La Tebaida","tipo":"municipio","emoji":"🏡","banner":"/assets/images/paisajes/56855.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7833,4.3833]},"properties":{"id":"ginebra","nombre":"Ginebra","tipo":"municipio","emoji":"🌴","banner":"/assets/images/paisajes/10834.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7333,4.6167]},"properties":{"id":"quimbaya","nombre":"Quimbaya","tipo":"municipio","emoji":"🏡","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7167,4.4833]},"properties":{"id":"buenavista","nombre":"Buenavista","tipo":"municipio","emoji":"🌄","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.7167,4.3333]},"properties":{"id":"pijao","nombre":"Pijao","tipo":"municipio","emoji":"☕","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.65,4.4]},"properties":{"id":"cordoba","nombre":"Córdoba","tipo":"municipio","emoji":"🌾","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-75.5333,4.5667]},"properties":{"id":"genova","nombre":"Génova","tipo":"municipio","emoji":"🏔️","banner":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"}},{"type":"Feature","properties":{"id":"recuca","nombre":"Recuca","categoria":"sitio-turistico","tipo":"Recorrido de cultura cafetera","municipioId":"calarcá","descripcion":"Experiencia del café con visitas guiadas en Calarcá. Tours culturales sobre el proceso del café, historia de la región y tradiciones cafeteras.","imagen":"/pautantes/recuca/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573108303779","maps":"https://maps.google.com/?q=Recuca+Calarca"},"geometry":{"type":"Point","coordinates":[-75.6333,4.5167]}},{"type":"Feature","properties":{"id":"casa-yanuba","nombre":"Hotel Boutique Casa Yanuba","categoria":"alojamiento","tipo":"Hotel boutique","municipioId":"quimbaya","descripcion":"Hotel boutique de seis suites en el corazón del paisaje cultural cafetero. Por suite o casa completa, con piscina, tres jacuzzis, desayuno incluido y servicio de aseo. Privacidad, tranquilidad y el encanto del campo quindiano.","imagen":"/pautantes/casa-yanuba/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573136963845","maps":"https://maps.google.com/?q=Casa+Yanuba+Quimbaya"},"geometry":{"type":"Point","coordinates":[-75.66,4.52]}},{"type":"Feature","properties":{"id":"hotel-cafe-cafe-avenida","nombre":"Hotel Café Café Avenida","categoria":"alojamiento","tipo":"Hotel","municipioId":"armenia","descripcion":"Hotel en el norte de Armenia. Sede Avenida del Hotel Café Café. Avenida Bolívar 10N-84, Armenia, Quindío.","imagen":"/pautantes/hotel-cafe-cafe/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573207972256","maps":"https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia"},"geometry":{"type":"Point","coordinates":[-75.6589,4.5512]}},{"type":"Feature","properties":{"id":"finca-hotel-el-descanso","nombre":"Finca Hotel El Descanso","categoria":"alojamiento","tipo":"Finca Hotel","municipioId":"calarcá","descripcion":"Finca hotel campestre en Calarcá, Quindío. Naturaleza, piscina y vistas al Paisaje Cultural Cafetero. Vereda Puerto Rico Km 3.","imagen":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp","nivel":"premium","rating":5,"whatsapp":"573153433602","maps":"https://maps.google.com/?q=Finca+Hotel+El+Descanso+Calarcá"},"geometry":{"type":"Point","coordinates":[-75.6547,4.4984]}},{"type":"Feature","properties":{"id":"mirador-valdora","nombre":"Mirador Valdora","categoria":"sitio-turistico","tipo":"Mirador","municipioId":"buenavista","descripcion":"Mirador con vista 360° del Quindío. 13 escenarios fotográficos, lisadora de 90m, glamping y cafetería. Buenavista, vía Pijao.","imagen":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp","nivel":"premium","rating":5,"whatsapp":"573239446351","maps":"https://maps.google.com/?q=Mirador+Valdora+Buenavista+Quindío"},"geometry":{"type":"Point","coordinates":[-75.7309,4.3733]}},{"type":"Feature","properties":{"id":"enlaces-viajes-y-turismo","nombre":"Enlaces Viajes y Turismo","categoria":"agencia","tipo":"Agencia de viajes y turismo","municipioId":"armenia","descripcion":"Agencia de viajes y turismo. Experiencias que cambian vidas. Tiquetes nacionales e internacionales, planes y grupos. Cra 13A #1N-05 Local 3, Armenia.","imagen":"/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp","nivel":"premium","rating":5,"whatsapp":"573226542124","maps":"https://maps.google.com/?q=Enlaces+Viajes+y+Turismo+Armenia"},"geometry":{"type":"Point","coordinates":[-75.6616,4.5479]}},{"type":"Feature","properties":{"id":"hotel-lumina","nombre":"Hotel Lumina","categoria":"alojamiento","tipo":"Negocio","municipioId":"armenia","descripcion":"Hotel en el norte de Armenia. Confort, diseño y ubicación premium. Calle 14 Norte #10-78, Armenia, Quindío.","imagen":"/pautantes/hotel-lumina/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573104602644","maps":"https://maps.google.com/?q=Hotel+Lumina+Armenia"},"geometry":{"type":"Point","coordinates":[-75.6655,4.5515]}},{"type":"Feature","properties":{"id":"confia-seguros","nombre":"Confia Seguros","categoria":"servicio","tipo":"Seguros","municipioId":"armenia","descripcion":"Respaldó y tranquilidad. Asesoría en gestión, tendencias y riesgos. Diana María Prieto Correa.","imagen":"/pautantes/confia-seguros/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573154861761","maps":"https://maps.google.com/?q=Confia+Seguros+Armenia+Quindio"},"geometry":{"type":"Point","coordinates":[-75.6811,4.5339]}},{"type":"Feature","properties":{"id":"ceramicas-el-alfarero","nombre":"Cerámicas El Alfarero","categoria":"artesanias","tipo":"Artesanías","municipioId":"circasia","descripcion":"Alfarería con vasijas de arcilla en Circasia. Taller vivo y experiencia artesanal. Aprenda a hacer su vasija.","imagen":"/pautantes/ceramicas-el-alfarero/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573206178498","maps":"https://maps.google.com/?q=Ceramicas+El+Alfarero+Circasia+Quindio"},"geometry":{"type":"Point","coordinates":[-75.6333,4.6167]}},{"type":"Feature","properties":{"id":"ecoparque-penas-blancas","nombre":"Ecoparque Peñas Blancas","categoria":"sitio-turistico","tipo":"Ecoparque","municipioId":"calarca","descripcion":"Alojamiento ancestral en superadobe. Temperatura constante, sueño profundo y relajamiento total. Ecobachaco en Calarcá.","imagen":"/pautantes/ecoparque-penas-blancas/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573103967951","maps":"https://maps.google.com/?q=Ecoparque+Penas+Blancas+Calarca+Quindio"},"geometry":{"type":"Point","coordinates":[-75.6547,4.4984]}},{"type":"Feature","properties":{"id":"quindio-travel","nombre":"Quindío Travel","categoria":"agencia","tipo":"Operador turístico","municipioId":"armenia","descripcion":"Planes turísticos para el Quindío y el Eje Cafetero. R.N.T 18152. Alvaro Alzate Ortiz.","imagen":"/pautantes/quindio-travel/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573174426044","maps":"https://maps.google.com/?q=Quindio+Travel+Armenia+Quindio"},"geometry":{"type":"Point","coordinates":[-75.6811,4.5339]}},{"type":"Feature","properties":{"id":"clases-baile-extranjeros","nombre":"Clases de Baile para Extranjeros","categoria":"servicio","tipo":"Experiencia cultural","municipioId":"armenia","descripcion":"Clases de baile especiales para extranjeros: Salsa, Bachata, Merengue y Rumbaterapia. Grupales y personalizadas, todos los niveles y edades. Nicolás Garzón Mesa.","imagen":"/pautantes/clases-baile-extranjeros/foto_principal.webp","nivel":"premium","rating":5,"whatsapp":"573003256451","maps":"https://maps.google.com/?q=Clases+de+baile+Armenia+Quindio"},"geometry":{"type":"Point","coordinates":[-75.6811,4.5339]}}]}
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7153,
+          4.4923
+        ]
+      },
+      "properties": {
+        "id": "casa-campestre-la-cosecha",
+        "nombre": "Casa Campestre La Cosecha",
+        "categoria": "alojamiento",
+        "tipo": "Casa campestre",
+        "municipioId": "pueblo-tapao",
+        "descripcion": "Km 2.4 vía Armenia - Pueblo Tapao, Quindío.",
+        "imagen": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573156999060",
+        "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5699,
+          4.6374
+        ]
+      },
+      "properties": {
+        "id": "finca-cafetera-el-ocaso",
+        "nombre": "Finca Cafetera El Ocaso",
+        "categoria": "alojamiento",
+        "tipo": "Finca cafetera",
+        "municipioId": "salento",
+        "descripcion": "Emblemática finca cafetera en funcionamiento rodeada por los imponentes paisajes del Quindío y arquitectura tradicional de la colonización antioqueña. Ofrece experiencias inmersivas de turismo vivencial, caficultura sostenible y alojamiento rural en un entorno natural único.",
+        "imagen": "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "57312298668",
+        "maps": "https://maps.google.com/?q=Finca+El+Ocaso+Salento"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.712,
+          4.5291
+        ]
+      },
+      "properties": {
+        "id": "la-floresta-hotel-campestre",
+        "nombre": "La Floresta Hotel Campestre",
+        "categoria": "alojamiento",
+        "tipo": "Hotel campestre",
+        "municipioId": "armenia",
+        "descripcion": "Naturaleza que inspira, experiencia que transforma. Tradición en turismo ecológico. Km 3 vía Armenia al aeropuerto.",
+        "imagen": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573123281021",
+        "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.61,
+          4.52
+        ]
+      },
+      "properties": {
+        "id": "alma-nativa-hotel-campestre",
+        "nombre": "Alma Nativa Hotel Campestre",
+        "categoria": "alojamiento",
+        "tipo": "Hotel campestre",
+        "municipioId": "calarca",
+        "descripcion": "Reconecta contigo. Calarcá vía Barcelona, Vereda La Albania.",
+        "imagen": "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573105752469",
+        "maps": "https://maps.google.com/?q=Alma+Nativa+Hotel+Campestre+Calarca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6912,
+          4.5401
+        ]
+      },
+      "properties": {
+        "id": "hotel-cafe-cafe",
+        "nombre": "Hotel Café Café Campestre",
+        "categoria": "alojamiento",
+        "tipo": "Hotel campestre",
+        "municipioId": "armenia",
+        "descripcion": "Tradición, naturaleza y confort en el Quindío.",
+        "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573114187558",
+        "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68,
+          4.533
+        ]
+      },
+      "properties": {
+        "id": "hotel-el-bosque",
+        "nombre": "Hotel El Bosque",
+        "categoria": "alojamiento",
+        "tipo": "Hotel",
+        "municipioId": "armenia",
+        "descripcion": "Lo mejor en calidad y precio en el centro de la ciudad de Armenia, Quindío.",
+        "imagen": "/pautantes/hotel-el-bosque/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573176471482",
+        "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6863,
+          4.5448
+        ]
+      },
+      "properties": {
+        "id": "complejo-soleden",
+        "nombre": "Complejo Turístico y Deportivo Soledén",
+        "categoria": "sitio-turistico",
+        "tipo": "Complejo recreativo y deportivo",
+        "municipioId": "armenia",
+        "descripcion": "Pasa por todos los gustos y todas las edades. Pasaporte multiatracciones: piscinas, lago, tirolesa, almuerzo y refrigerio. Vigilado Supersubsidio.",
+        "imagen": "/pautantes/complejo-soleden/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "5730000000099",
+        "maps": "https://soleden.co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7667,
+          4.6167
+        ]
+      },
+      "properties": {
+        "id": "la-pequena-granja-mama-lulu",
+        "nombre": "La Pequeña Granja de Mamá Lulú",
+        "categoria": "sitio-turistico",
+        "tipo": "Turismo académico y científico",
+        "municipioId": "quimbaya",
+        "descripcion": "Turismo académico y científico, recorridos agroecológicos, posada nativa, restaurante típico y tienda artesanal. Vereda Palermo, Quimbaya, Quindío.",
+        "imagen": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573113894646",
+        "maps": "https://www.granjamamalulu.com"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6586,
+          4.6774
+        ]
+      },
+      "properties": {
+        "id": "mirador-encanto",
+        "nombre": "Mirador Encanto",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "filandia",
+        "descripcion": "Mirador y cafetería en Filandia. Vistas completas del Quindío, puntos fotográficos y atardeceres. Calle 7 #7-29.",
+        "imagen": "/pautantes/mirador-encanto/foto_principal.webp",
+        "nivel": "estandar",
+        "whatsapp": "573209369950",
+        "maps": "https://maps.google.com/?q=Mirador+Encanto+Filandia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7667,
+          4.6167
+        ]
+      },
+      "properties": {
+        "id": "turismo_panaca",
+        "nombre": "Turismo PANACA",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "quimbaya",
+        "descripcion": "Agencia oficial de experiencias PANACA. Diseñamos experiencias que se sienten, se viven y se recuerdan. Km 7 Vereda Kerman, Quimbaya.",
+        "imagen": "/pautantes/turismo_panaca/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573148746075",
+        "maps": "https://maps.google.com/?q=Turismo+Panaca+Quimbaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7667,
+          4.6167
+        ]
+      },
+      "properties": {
+        "id": "parque_los_arrieros",
+        "nombre": "Parque Los Arrieros",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "quimbaya",
+        "descripcion": "Parque temático y cultural. Tradición, cultura y diversión en familia. Vereda Santana, Km 3 vía Montenegro - Quimbaya.",
+        "imagen": "/pautantes/parque_los_arrieros/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573136107681",
+        "maps": "https://maps.google.com/?q=Parque+Los+Arrieros+Quimbaya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65,
+          4.7667
+        ]
+      },
+      "properties": {
+        "id": "qinti-parque-en-la-montana",
+        "nombre": "Q'inti (Parque en la Montaña)",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "cordoba",
+        "descripcion": "Parque en la montaña con La Casa Cafetera al Revés y 17 estaciones para tomar fotografías.",
+        "imagen": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573126815139",
+        "maps": "https://maps.google.com/?q=Qinti+Parque+en+la+Montana+Cordoba+Quindio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68,
+          4.53
+        ]
+      },
+      "properties": {
+        "id": "la-fogata-steak-house",
+        "nombre": "La Fogata",
+        "categoria": "gastronomia",
+        "tipo": "Restaurante",
+        "municipioId": "armenia",
+        "descripcion": "ESTD 1963. Av Bolívar 14N - 39, Armenia, Quindío.",
+        "imagen": "/pautantes/la-fogata-steak-house/foto_principal.jpg",
+        "nivel": "premium",
+        "whatsapp": "573122480291",
+        "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.72,
+          4.55
+        ]
+      },
+      "properties": {
+        "id": "restaurante_el_roble",
+        "nombre": "El Roble",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "armenia",
+        "descripcion": "Ven a vivir El Roble. Comida típica con la mejor sazón en Armenia, Quindío.",
+        "imagen": "/pautantes/restaurante_el_roble/foto_principal.webp",
+        "nivel": "estandar",
+        "whatsapp": "573175171403",
+        "maps": "https://maps.google.com/?q=Restaurante+El+Roble+Armenia+Quindio"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68,
+          4.53
+        ]
+      },
+      "properties": {
+        "id": "joselu-transporte",
+        "nombre": "Joselu / Jose Luis",
+        "categoria": "transporte",
+        "tipo": "Transporte turístico",
+        "municipioId": "armenia",
+        "descripcion": "¿A dónde quieres ir hoy?",
+        "imagen": "/pautantes/joselu-transporte/foto_principal.webp",
+        "nivel": "estandar",
+        "whatsapp": "573022153132",
+        "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6811,
+          4.5339
+        ]
+      },
+      "properties": {
+        "id": "artesanias-turron-y-cafe",
+        "nombre": "Artesanías Turrón y Café",
+        "categoria": "artesanias",
+        "tipo": "Artesanías",
+        "municipioId": "armenia",
+        "descripcion": "Tienda de artesanía, bisutería y dulcería en Armenia.",
+        "imagen": "/pautantes/artesanias-turron-y-cafe/foto_principal.webp",
+        "nivel": "estandar",
+        "whatsapp": "573103983619",
+        "maps": "https://maps.google.com/?q=Artesanías+Turrón+y+Café+Armenia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9,
+          4.45
+        ]
+      },
+      "properties": {
+        "id": "super-forcha-tebaida",
+        "nombre": "Súper Forcha de La Tebaida",
+        "categoria": "gastronomia",
+        "tipo": "Restaurante",
+        "municipioId": "la-tebaida",
+        "descripcion": "El mejor chorizo de Colombia con forcha, en ambiente con antigüedades. Km 1 vía Panamericana.",
+        "imagen": "/pautantes/super-forcha-tebaida/foto_principal.webp",
+        "nivel": "estandar",
+        "whatsapp": "573232263486",
+        "maps": "https://maps.google.com/?q=Súper+Forcha+La+Tebaida"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6811,
+          4.5339
+        ]
+      },
+      "properties": {
+        "id": "armenia",
+        "nombre": "Armenia",
+        "tipo": "municipio",
+        "emoji": "🏙️",
+        "banner": "/assets/images/paisajes/48159.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6333,
+          4.6167
+        ]
+      },
+      "properties": {
+        "id": "circasia",
+        "nombre": "Circasia",
+        "tipo": "municipio",
+        "emoji": "🌸",
+        "banner": "/assets/images/paisajes/56855.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5722,
+          4.6447
+        ]
+      },
+      "properties": {
+        "id": "salento",
+        "nombre": "Salento",
+        "tipo": "municipio",
+        "emoji": "🌄",
+        "banner": "/assets/images/paisajes/10834.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.75,
+          4.5667
+        ]
+      },
+      "properties": {
+        "id": "montenegro",
+        "nombre": "Montenegro",
+        "tipo": "municipio",
+        "emoji": "🎡",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65,
+          4.6833
+        ]
+      },
+      "properties": {
+        "id": "filandia",
+        "nombre": "Filandia",
+        "tipo": "municipio",
+        "emoji": "🌿",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6472,
+          4.5083
+        ]
+      },
+      "properties": {
+        "id": "calarca",
+        "nombre": "Calarcá",
+        "tipo": "municipio",
+        "emoji": "☕",
+        "banner": "/assets/images/paisajes/48159.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7333,
+          4.4833
+        ]
+      },
+      "properties": {
+        "id": "la-tebaida",
+        "nombre": "La Tebaida",
+        "tipo": "municipio",
+        "emoji": "🏡",
+        "banner": "/assets/images/paisajes/56855.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7833,
+          4.3833
+        ]
+      },
+      "properties": {
+        "id": "ginebra",
+        "nombre": "Ginebra",
+        "tipo": "municipio",
+        "emoji": "🌴",
+        "banner": "/assets/images/paisajes/10834.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7333,
+          4.6167
+        ]
+      },
+      "properties": {
+        "id": "quimbaya",
+        "nombre": "Quimbaya",
+        "tipo": "municipio",
+        "emoji": "🏡",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7167,
+          4.4833
+        ]
+      },
+      "properties": {
+        "id": "buenavista",
+        "nombre": "Buenavista",
+        "tipo": "municipio",
+        "emoji": "🌄",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7167,
+          4.3333
+        ]
+      },
+      "properties": {
+        "id": "pijao",
+        "nombre": "Pijao",
+        "tipo": "municipio",
+        "emoji": "☕",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65,
+          4.4
+        ]
+      },
+      "properties": {
+        "id": "cordoba",
+        "nombre": "Córdoba",
+        "tipo": "municipio",
+        "emoji": "🌾",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.5333,
+          4.5667
+        ]
+      },
+      "properties": {
+        "id": "genova",
+        "nombre": "Génova",
+        "tipo": "municipio",
+        "emoji": "🏔️",
+        "banner": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "recuca",
+        "nombre": "Recuca",
+        "categoria": "sitio-turistico",
+        "tipo": "Recorrido de cultura cafetera",
+        "municipioId": "calarcá",
+        "descripcion": "Experiencia del café con visitas guiadas en Calarcá. Tours culturales sobre el proceso del café, historia de la región y tradiciones cafeteras.",
+        "imagen": "/pautantes/recuca/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573108303779",
+        "maps": "https://maps.google.com/?q=Recuca+Calarca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6333,
+          4.5167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "casa-yanuba",
+        "nombre": "Hotel Boutique Casa Yanuba",
+        "categoria": "alojamiento",
+        "tipo": "Hotel boutique",
+        "municipioId": "quimbaya",
+        "descripcion": "Hotel boutique de seis suites en el corazón del paisaje cultural cafetero. Por suite o casa completa, con piscina, tres jacuzzis, desayuno incluido y servicio de aseo. Privacidad, tranquilidad y el encanto del campo quindiano.",
+        "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573136963845",
+        "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.66,
+          4.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel-cafe-cafe-avenida",
+        "nombre": "Hotel Café Café Avenida",
+        "categoria": "alojamiento",
+        "tipo": "Hotel",
+        "municipioId": "armenia",
+        "descripcion": "Hotel en el norte de Armenia. Sede Avenida del Hotel Café Café. Avenida Bolívar 10N-84, Armenia, Quindío.",
+        "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573207972256",
+        "maps": "https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6589,
+          4.5512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "finca-hotel-el-descanso",
+        "nombre": "Finca Hotel El Descanso",
+        "categoria": "alojamiento",
+        "tipo": "Finca Hotel",
+        "municipioId": "calarcá",
+        "descripcion": "Finca hotel campestre en Calarcá, Quindío. Naturaleza, piscina y vistas al Paisaje Cultural Cafetero. Vereda Puerto Rico Km 3.",
+        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "nivel": "premium",
+        "whatsapp": "573153433602",
+        "maps": "https://maps.google.com/?q=Finca+Hotel+El+Descanso+Calarcá"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6547,
+          4.4984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "mirador-valdora",
+        "nombre": "Mirador Valdora",
+        "categoria": "sitio-turistico",
+        "tipo": "Mirador",
+        "municipioId": "buenavista",
+        "descripcion": "Mirador con vista 360° del Quindío. 13 escenarios fotográficos, lisadora de 90m, glamping y cafetería. Buenavista, vía Pijao.",
+        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "nivel": "premium",
+        "whatsapp": "573239446351",
+        "maps": "https://maps.google.com/?q=Mirador+Valdora+Buenavista+Quindío"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7309,
+          4.3733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "enlaces-viajes-y-turismo",
+        "nombre": "Enlaces Viajes y Turismo",
+        "categoria": "agencia",
+        "tipo": "Agencia de viajes y turismo",
+        "municipioId": "armenia",
+        "descripcion": "Agencia de viajes y turismo. Experiencias que cambian vidas. Tiquetes nacionales e internacionales, planes y grupos. Cra 13A #1N-05 Local 3, Armenia.",
+        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "nivel": "premium",
+        "whatsapp": "573226542124",
+        "maps": "https://maps.google.com/?q=Enlaces+Viajes+y+Turismo+Armenia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6616,
+          4.5479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hotel-lumina",
+        "nombre": "Hotel Lumina",
+        "categoria": "alojamiento",
+        "tipo": "Negocio",
+        "municipioId": "armenia",
+        "descripcion": "Hotel en el norte de Armenia. Confort, diseño y ubicación premium. Calle 14 Norte #10-78, Armenia, Quindío.",
+        "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573104602644",
+        "maps": "https://maps.google.com/?q=Hotel+Lumina+Armenia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6655,
+          4.5515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "confia-seguros",
+        "nombre": "Confia Seguros",
+        "categoria": "servicio",
+        "tipo": "Seguros",
+        "municipioId": "armenia",
+        "descripcion": "Respaldó y tranquilidad. Asesoría en gestión, tendencias y riesgos. Diana María Prieto Correa.",
+        "imagen": "/pautantes/confia-seguros/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573154861761",
+        "maps": "https://maps.google.com/?q=Confia+Seguros+Armenia+Quindio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6811,
+          4.5339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ceramicas-el-alfarero",
+        "nombre": "Cerámicas El Alfarero",
+        "categoria": "artesanias",
+        "tipo": "Artesanías",
+        "municipioId": "circasia",
+        "descripcion": "Alfarería con vasijas de arcilla en Circasia. Taller vivo y experiencia artesanal. Aprenda a hacer su vasija.",
+        "imagen": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573206178498",
+        "maps": "https://maps.google.com/?q=Ceramicas+El+Alfarero+Circasia+Quindio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6333,
+          4.6167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ecoparque-penas-blancas",
+        "nombre": "Ecoparque Peñas Blancas",
+        "categoria": "sitio-turistico",
+        "tipo": "Ecoparque",
+        "municipioId": "calarca",
+        "descripcion": "Alojamiento ancestral en superadobe. Temperatura constante, sueño profundo y relajamiento total. Ecobachaco en Calarcá.",
+        "imagen": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573103967951",
+        "maps": "https://maps.google.com/?q=Ecoparque+Penas+Blancas+Calarca+Quindio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6547,
+          4.4984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "quindio-travel",
+        "nombre": "Quindío Travel",
+        "categoria": "agencia",
+        "tipo": "Operador turístico",
+        "municipioId": "armenia",
+        "descripcion": "Planes turísticos para el Quindío y el Eje Cafetero. R.N.T 18152. Alvaro Alzate Ortiz.",
+        "imagen": "/pautantes/quindio-travel/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573174426044",
+        "maps": "https://maps.google.com/?q=Quindio+Travel+Armenia+Quindio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6811,
+          4.5339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "clases-baile-extranjeros",
+        "nombre": "Clases de Baile para Extranjeros",
+        "categoria": "servicio",
+        "tipo": "Experiencia cultural",
+        "municipioId": "armenia",
+        "descripcion": "Clases de baile especiales para extranjeros: Salsa, Bachata, Merengue y Rumbaterapia. Grupales y personalizadas, todos los niveles y edades. Nicolás Garzón Mesa.",
+        "imagen": "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+        "nivel": "premium",
+        "whatsapp": "573003256451",
+        "maps": "https://maps.google.com/?q=Clases+de+baile+Armenia+Quindio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6811,
+          4.5339
+        ]
+      }
+    }
+  ]
+}

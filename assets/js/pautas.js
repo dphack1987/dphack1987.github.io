@@ -58,9 +58,13 @@
   }
 
   function renderPautasForContainer(container, data){
-    const cat = container.getAttribute('data-list-pauta');
+    const CAT_ALIAS = { cafeteria: 'gastronomia', aventura: 'sitio-turistico', cafe: 'gastronomia' };
+    const rawCat = container.getAttribute('data-list-pauta');
+    const cat = CAT_ALIAS[rawCat] || rawCat;
     let list = data.slice();
     if(cat) list = list.filter(p => p.categoria === cat);
+    const mun = container.getAttribute('data-list-municipio');
+    if(mun) list = list.filter(p => String(p.municipio||'').toLowerCase() === String(mun).toLowerCase());
     // Home: solo top promocionados, en el orden del usuario
     if (container.id === 'pautas-container') {
       const byId = new Map(list.map(p => [p.id, p]));

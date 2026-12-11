@@ -5,13 +5,13 @@
   "categoria": "alojamiento",
   "tipo": "Negocio",
   "municipio": "armenia",
-  "desc": "",
-  "direccion": "",
+  "desc": "Agencia oficial de experiencias PANACA. Diseñamos experiencias que se sienten, se viven y se recuerdan. Km 7 Vereda Kerman, Quimbaya.",
+  "direccion": "Km 7 Vereda Kerman, Quimbaya, Quindío",
   "precio": "Consultar",
-  "telefono": "",
-  "whatsapp": "",
-  "maps": "",
-  "web_oficial": "",
+  "telefono": "+57 314 874 6075",
+  "whatsapp": "573148746075",
+  "maps": "https://maps.google.com/?q=Turismo+Panaca+Quimbaya",
+  "web_oficial": "https://turismopanaca.co/",
   "nivel": "premium",
   "imagen": "/pautantes/turismo_panaca/foto_principal.webp",
   "logo": "/pautantes/turismo_panaca/logo.webp",
@@ -26,9 +26,12 @@
     "videos": []
   },
   "contacto": {
-    "telefono": "",
-    "whatsapp": "",
-    "email": "",
-    "web": ""
-  }
+    "telefono": "+57 314 874 6075",
+    "whatsapp": "573148746075",
+    "email": "turismopanaca@panaca.co",
+    "web": "https://turismopanaca.co/"
+  },
+  "email": "turismopanaca@panaca.co",
+  "lat": 4.6167,
+  "lng": -75.7667
 }

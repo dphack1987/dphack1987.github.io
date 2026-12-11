@@ -5,12 +5,12 @@
   "categoria": "alojamiento",
   "tipo": "Negocio",
   "municipio": "armenia",
-  "desc": "",
-  "direccion": "",
+  "desc": "Hotel en el norte de Armenia. Confort, diseño y ubicación premium. Calle 14 Norte #10-78, Armenia, Quindío.",
+  "direccion": "Calle 14 Norte #10-78, Armenia, Quindío",
   "precio": "Consultar",
-  "telefono": "",
-  "whatsapp": "",
-  "maps": "",
+  "telefono": "+57 310 460 2644",
+  "whatsapp": "573104602644",
+  "maps": "https://maps.google.com/?q=Hotel+Lumina+Armenia",
   "web_oficial": "",
   "nivel": "premium",
   "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
@@ -23,9 +23,12 @@
     "videos": []
   },
   "contacto": {
-    "telefono": "",
-    "whatsapp": "",
+    "telefono": "+57 310 460 2644",
+    "whatsapp": "573104602644",
     "email": "",
     "web": ""
-  }
+  },
+  "email": "",
+  "lat": 4.5515,
+  "lng": -75.6655
 }

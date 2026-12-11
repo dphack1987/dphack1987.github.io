@@ -13,12 +13,16 @@
     document.getElementById('pauta-video-frame').src = pauta.video || '';
     if(pauta.video){document.getElementById('pauta-video').style.display='block'}
     const gallery = document.getElementById('pauta-gallery');
-    (pauta.galeria || []).forEach(src => {
+    const fotos = (pauta.galeria && pauta.galeria.length)
+      ? pauta.galeria
+      : ((pauta.multimedia && pauta.multimedia.fotos) || []);
+    fotos.forEach(src => {
       const img = document.createElement('img'); img.src = src; img.alt = pauta.nombre; img.loading = 'lazy';
       img.addEventListener('click', ()=>{document.getElementById('pauta-main-img').src = src});
       gallery.appendChild(img);
     });
-    if(pauta.mainImagen){document.getElementById('pauta-main-img').src = pauta.mainImagen}
+    const mainImg = pauta.mainImagen || pauta.imagen || pauta.image || pauta.foto || (fotos[0] || '');
+    if(mainImg){document.getElementById('pauta-main-img').src = mainImg}
     if(pauta.tour360){
       const btn = document.getElementById('pauta-360-button');
       btn.style.display='inline-flex';

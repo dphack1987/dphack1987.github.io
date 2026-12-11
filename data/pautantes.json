@@ -918,7 +918,7 @@
       "Chef privado bajo reserva"
     ],
     "experiencias": [],
-    "precio": "Desde .000/noche",
+    "precio": "Consultar",
     "telefono": "+57 313 696 3845",
     "whatsapp": "573136963845",
     "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya",
@@ -1210,7 +1210,6 @@
       "videos": []
     },
     "nivel": "premium",
-    "rating": 5,
     "fechaActualizacion": "2026-12-11T15:56:20.208Z"
   },
   {
@@ -1243,7 +1242,6 @@
       "videos": []
     },
     "nivel": "premium",
-    "rating": 5,
     "fechaActualizacion": "2026-12-11T15:56:20.234Z"
   },
   {
@@ -1276,7 +1274,6 @@
       "videos": []
     },
     "nivel": "premium",
-    "rating": 5,
     "fechaActualizacion": "2026-12-11T15:56:20.300Z"
   },
   {
@@ -1309,7 +1306,6 @@
       "videos": []
     },
     "nivel": "premium",
-    "rating": 5,
     "fechaActualizacion": "2026-12-11T15:56:20.310Z"
   },
   {
@@ -1342,7 +1338,6 @@
       "videos": []
     },
     "nivel": "premium",
-    "rating": 5,
     "fechaActualizacion": "2026-12-11T15:56:20.322Z"
   }
 ]

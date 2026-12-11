@@ -14,6 +14,11 @@
 
   function render(data) {
     if (!data || typeof data !== 'object') return;
+    // No mostrar métricas de demostración como si fueran reales
+    if (data.fuente === 'seed') {
+      if (root) root.style.display = 'none';
+      return;
+    }
     const paises = Array.isArray(data.paises) ? data.paises : [];
     const totalPaises = data.total_paises || paises.length;
 

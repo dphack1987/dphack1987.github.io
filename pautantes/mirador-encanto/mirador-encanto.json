@@ -5,13 +5,13 @@
   "categoria": "alojamiento",
   "tipo": "Negocio",
   "municipio": "armenia",
-  "desc": "",
-  "direccion": "",
+  "desc": "Mirador y cafetería en Filandia. Vistas completas del Quindío, puntos fotográficos y atardeceres. Calle 7 #7-29.",
+  "direccion": "Calle 7 #7-29, Filandia, Quindío",
   "precio": "Consultar",
-  "telefono": "",
-  "whatsapp": "",
-  "maps": "",
-  "web_oficial": "",
+  "telefono": "+57 320 936 9950",
+  "whatsapp": "573209369950",
+  "maps": "https://maps.google.com/?q=Mirador+Encanto+Filandia",
+  "web_oficial": "https://miradorencanto.com/",
   "nivel": "premium",
   "imagen": "/pautantes/mirador-encanto/foto_principal.webp",
   "logo": "/pautantes/mirador-encanto/logo.webp",
@@ -23,9 +23,12 @@
     "videos": []
   },
   "contacto": {
-    "telefono": "",
-    "whatsapp": "",
+    "telefono": "+57 320 936 9950",
+    "whatsapp": "573209369950",
     "email": "",
-    "web": ""
-  }
+    "web": "https://miradorencanto.com/"
+  },
+  "email": "",
+  "lat": 4.6774,
+  "lng": -75.6586
 }

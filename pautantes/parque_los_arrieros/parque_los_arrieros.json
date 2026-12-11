@@ -5,13 +5,13 @@
   "categoria": "alojamiento",
   "tipo": "Negocio",
   "municipio": "armenia",
-  "desc": "",
-  "direccion": "",
+  "desc": "Parque temático y cultural. Tradición, cultura y diversión en familia. Vereda Santana, Km 3 vía Montenegro - Quimbaya.",
+  "direccion": "Km 3 vía Montenegro – Quimbaya, Vereda Santana, Quindío",
   "precio": "Consultar",
-  "telefono": "",
-  "whatsapp": "",
-  "maps": "",
-  "web_oficial": "",
+  "telefono": "+57 313 610 7681",
+  "whatsapp": "573136107681",
+  "maps": "https://maps.google.com/?q=Parque+Los+Arrieros+Quimbaya",
+  "web_oficial": "https://parquelosarrieros.com/",
   "nivel": "premium",
   "imagen": "/pautantes/parque_los_arrieros/foto_principal.webp",
   "logo": "/pautantes/parque_los_arrieros/logo.webp",
@@ -23,9 +23,12 @@
     "videos": []
   },
   "contacto": {
-    "telefono": "",
-    "whatsapp": "",
-    "email": "",
-    "web": ""
-  }
+    "telefono": "+57 313 610 7681",
+    "whatsapp": "573136107681",
+    "email": "comercial@parquelosarrieros.com",
+    "web": "https://parquelosarrieros.com/"
+  },
+  "email": "comercial@parquelosarrieros.com",
+  "lat": 4.6167,
+  "lng": -75.7667
 }
