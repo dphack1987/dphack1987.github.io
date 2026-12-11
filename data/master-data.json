@@ -525,10 +525,12 @@
       "lng": -75.6655,
       "telefono": "+57 310 460 2644",
       "whatsapp": "573104602644",
-      "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
+      "imagen": "/pautantes/hotel-lumina/foto_principal.jpg",
       "logo": "/pautantes/hotel-lumina/logo.webp",
       "imagenes": [
+        "/pautantes/hotel-lumina/foto_principal.jpg",
         "/pautantes/hotel-lumina/foto_principal.webp",
+        "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
         "/pautantes/hotel-lumina/logo.webp"
       ],
       "direccion": "Calle 14 Norte #10-78, Armenia, Quindío",
@@ -654,10 +656,14 @@
       "logo": "/pautantes/turismo_panaca/logo.webp",
       "imagenes": [
         "/pautantes/turismo_panaca/foto_principal.webp",
-        "/pautantes/turismo_panaca/logo.webp",
+        "/pautantes/turismo_panaca/foto_turismo_1.webp",
+        "/pautantes/turismo_panaca/foto_turismo_2.webp",
+        "/pautantes/turismo_panaca/foto_turismo_3.webp",
+        "/pautantes/turismo_panaca/foto_turismo_4.webp",
         "/pautantes/turismo_panaca/galeria_5.webp",
         "/pautantes/turismo_panaca/galeria_6.webp",
-        "/pautantes/turismo_panaca/galeria_7.webp"
+        "/pautantes/turismo_panaca/galeria_7.webp",
+        "/pautantes/turismo_panaca/logo.webp"
       ],
       "direccion": "Km 7 Vereda Kerman, Quimbaya, Quindío",
       "email": "turismopanaca@panaca.co",
@@ -707,6 +713,7 @@
       "logo": "/pautantes/la-fogata-steak-house/logo.webp",
       "imagenes": [
         "/pautantes/la-fogata-steak-house/foto_principal.jpg",
+        "/pautantes/la-fogata-steak-house/foto_principal.webp",
         "/pautantes/la-fogata-steak-house/logo.webp"
       ],
       "direccion": "AV BOLÍVAR 14N – 39, ARMENIA – QUINDÍO",
@@ -832,12 +839,17 @@
       "logo": "/pautantes/alma-nativa-hotel-campestre/logo.webp",
       "imagenes": [
         "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
-        "/pautantes/alma-nativa-hotel-campestre/logo.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_4.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_5.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_6.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_7.webp",
-        "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp"
+        "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp",
+        "/pautantes/alma-nativa-hotel-campestre/logo.webp"
       ],
       "direccion": "Calarcá Vía Barcelona, Vereda La Albania",
       "email": "",
@@ -887,6 +899,7 @@
       "logo": "/pautantes/finca-cafetera-el-ocaso/logo.webp",
       "imagenes": [
         "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+        "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
         "/pautantes/finca-cafetera-el-ocaso/logo.webp"
       ],
       "direccion": "Vereda Palestina, Kilómetro 3.8 vía Salento (costado derecho después de la cancha de baloncesto), Salento, Quindío",
@@ -1008,18 +1021,19 @@
       "lng": -75.66,
       "telefono": "+57 313 696 3845",
       "whatsapp": "573136963845",
-      "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+      "imagen": "/pautantes/casa-yanuba/foto_principal.jpg",
       "logo": "/pautantes/casa-yanuba/logo.webp",
       "imagenes": [
+        "/pautantes/casa-yanuba/foto_principal.jpg",
         "/pautantes/casa-yanuba/foto_principal.webp",
-        "/pautantes/casa-yanuba/foto_piscina_dia.webp",
-        "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
-        "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+        "/pautantes/casa-yanuba/foto_exterior_noche.webp",
         "/pautantes/casa-yanuba/foto_jacuzzi_jardin.webp",
-        "/pautantes/casa-yanuba/foto_suite_verde.webp",
-        "/pautantes/casa-yanuba/foto_suite_familiar.webp",
         "/pautantes/casa-yanuba/foto_jacuzzi_noche.webp",
-        "/pautantes/casa-yanuba/foto_exterior_noche.webp"
+        "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
+        "/pautantes/casa-yanuba/foto_piscina_dia.webp",
+        "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+        "/pautantes/casa-yanuba/foto_suite_familiar.webp",
+        "/pautantes/casa-yanuba/foto_suite_verde.webp"
       ],
       "direccion": "Vereda Kerman, km 5 vía Panaca, Quimbaya, Quindío",
       "email": "",
@@ -1040,9 +1054,11 @@
       "lng": -75.6589,
       "telefono": "+57 320 797 2256",
       "whatsapp": "573207972256",
-      "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
-      "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
-      "imagenes": [],
+      "imagen": "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp",
+      "logo": "/pautantes/hotel-cafe-cafe-avenida/logo.webp",
+      "imagenes": [
+        "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp"
+      ],
       "direccion": "Avenida Bolívar 10N-84, Armenia, Quindío",
       "email": "hotelcafecafeavenida@hotmail.com",
       "web": "https://hotelcafecafeavenida.com/",
@@ -1062,9 +1078,11 @@
       "lng": -75.6547,
       "telefono": "+57 315 343 3602",
       "whatsapp": "573153433602",
-      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "imagenes": [],
+      "imagen": "/pautantes/finca-hotel-el-descanso/foto_principal.webp",
+      "logo": "/pautantes/finca-hotel-el-descanso/logo.webp",
+      "imagenes": [
+        "/pautantes/finca-hotel-el-descanso/foto_principal.webp"
+      ],
       "direccion": "Vereda Puerto Rico Km 3, Calarcá, Quindío",
       "email": "fincahoteleldescanso@hotmail.com",
       "web": "https://fincahoteleldescanso.com/",
@@ -1084,9 +1102,11 @@
       "lng": -75.7309,
       "telefono": "+57 323 944 6351",
       "whatsapp": "573239446351",
-      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "imagenes": [],
+      "imagen": "/pautantes/mirador-valdora/foto_principal.webp",
+      "logo": "/pautantes/mirador-valdora/logo.webp",
+      "imagenes": [
+        "/pautantes/mirador-valdora/foto_principal.webp"
+      ],
       "direccion": "Vía Buenavista – Pijao, Quindío",
       "email": "",
       "web": "https://www.instagram.com/miradorvaldora",
@@ -1106,9 +1126,11 @@
       "lng": -75.6616,
       "telefono": "+57 318 251 5110",
       "whatsapp": "573226542124",
-      "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-      "imagenes": [],
+      "imagen": "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp",
+      "logo": "/pautantes/enlaces-viajes-y-turismo/logo.webp",
+      "imagenes": [
+        "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp"
+      ],
       "direccion": "Cra 13A #1N-05 Local 3, Edificio Fundadores, Armenia, Quindío",
       "email": "enlacesviajesyturismo2@gmail.com",
       "web": "https://enlaces.viajes/",
@@ -1132,6 +1154,7 @@
       "logo": "/pautantes/confia-seguros/logo.webp",
       "imagenes": [
         "/pautantes/confia-seguros/foto_principal.webp",
+        "/pautantes/confia-seguros/galeria_1.webp",
         "/pautantes/confia-seguros/logo.webp"
       ],
       "direccion": "Armenia, Quindío",
@@ -1157,6 +1180,7 @@
       "logo": "/pautantes/ceramicas-el-alfarero/logo.webp",
       "imagenes": [
         "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+        "/pautantes/ceramicas-el-alfarero/galeria_1.webp",
         "/pautantes/ceramicas-el-alfarero/logo.webp"
       ],
       "direccion": "Centro Artesanal Plaza de Bolívar, Circasia, Quindío",
@@ -1182,6 +1206,7 @@
       "logo": "/pautantes/ecoparque-penas-blancas/logo.webp",
       "imagenes": [
         "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+        "/pautantes/ecoparque-penas-blancas/galeria_1.webp",
         "/pautantes/ecoparque-penas-blancas/logo.webp"
       ],
       "direccion": "Calarcá, Quindío",
@@ -1207,6 +1232,7 @@
       "logo": "/pautantes/quindio-travel/logo.webp",
       "imagenes": [
         "/pautantes/quindio-travel/foto_principal.webp",
+        "/pautantes/quindio-travel/galeria_1.webp",
         "/pautantes/quindio-travel/logo.webp"
       ],
       "direccion": "Armenia, Quindío",
@@ -1232,6 +1258,7 @@
       "logo": "/pautantes/clases-baile-extranjeros/logo.webp",
       "imagenes": [
         "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+        "/pautantes/clases-baile-extranjeros/galeria_1.webp",
         "/pautantes/clases-baile-extranjeros/logo.webp"
       ],
       "direccion": "Armenia, Quindío",

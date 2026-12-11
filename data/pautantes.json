@@ -15,11 +15,13 @@
     "telefono": "+57 310 460 2644",
     "whatsapp": "573104602644",
     "maps": "https://maps.google.com/?q=Hotel+Lumina+Armenia",
-    "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
+    "imagen": "/pautantes/hotel-lumina/foto_principal.jpg",
     "logo": "/pautantes/hotel-lumina/logo.webp",
     "multimedia": {
       "fotos": [
+        "/pautantes/hotel-lumina/foto_principal.jpg",
         "/pautantes/hotel-lumina/foto_principal.webp",
+        "/pautantes/hotel-lumina/foto_habitacion_hotel_lumina.webp",
         "/pautantes/hotel-lumina/logo.webp"
       ],
       "videos": []
@@ -31,8 +33,8 @@
     "recomendaciones": "",
     "orden_sugerido": 1,
     "tags_itinerario": [],
-    "image": "/pautantes/hotel-lumina/foto_principal.webp",
-    "foto": "/pautantes/hotel-lumina/foto_principal.webp",
+    "image": "/pautantes/hotel-lumina/foto_principal.jpg",
+    "foto": "/pautantes/hotel-lumina/foto_principal.jpg",
     "lat": 4.5515,
     "lng": -75.6655
   },
@@ -205,10 +207,14 @@
     "multimedia": {
       "fotos": [
         "/pautantes/turismo_panaca/foto_principal.webp",
-        "/pautantes/turismo_panaca/logo.webp",
+        "/pautantes/turismo_panaca/foto_turismo_1.webp",
+        "/pautantes/turismo_panaca/foto_turismo_2.webp",
+        "/pautantes/turismo_panaca/foto_turismo_3.webp",
+        "/pautantes/turismo_panaca/foto_turismo_4.webp",
         "/pautantes/turismo_panaca/galeria_5.webp",
         "/pautantes/turismo_panaca/galeria_6.webp",
-        "/pautantes/turismo_panaca/galeria_7.webp"
+        "/pautantes/turismo_panaca/galeria_7.webp",
+        "/pautantes/turismo_panaca/logo.webp"
       ],
       "videos": []
     },
@@ -301,6 +307,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/la-fogata-steak-house/foto_principal.jpg",
+        "/pautantes/la-fogata-steak-house/foto_principal.webp",
         "/pautantes/la-fogata-steak-house/logo.webp"
       ],
       "videos": []
@@ -542,12 +549,17 @@
     "multimedia": {
       "fotos": [
         "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp",
-        "/pautantes/alma-nativa-hotel-campestre/logo.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_casa.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_comedor.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_habitacion.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_piscina.webp",
+        "/pautantes/alma-nativa-hotel-campestre/foto_recepcion.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_4.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_5.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_6.webp",
         "/pautantes/alma-nativa-hotel-campestre/galeria_7.webp",
-        "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp"
+        "/pautantes/alma-nativa-hotel-campestre/galeria_8.webp",
+        "/pautantes/alma-nativa-hotel-campestre/logo.webp"
       ],
       "videos": []
     },
@@ -665,6 +677,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp",
+        "/pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp",
         "/pautantes/finca-cafetera-el-ocaso/logo.webp"
       ],
       "videos": [
@@ -922,19 +935,20 @@
     "telefono": "+57 313 696 3845",
     "whatsapp": "573136963845",
     "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya",
-    "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+    "imagen": "/pautantes/casa-yanuba/foto_principal.jpg",
     "logo": "/pautantes/casa-yanuba/logo.webp",
     "multimedia": {
       "fotos": [
+        "/pautantes/casa-yanuba/foto_principal.jpg",
         "/pautantes/casa-yanuba/foto_principal.webp",
-        "/pautantes/casa-yanuba/foto_piscina_dia.webp",
-        "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
-        "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+        "/pautantes/casa-yanuba/foto_exterior_noche.webp",
         "/pautantes/casa-yanuba/foto_jacuzzi_jardin.webp",
-        "/pautantes/casa-yanuba/foto_suite_verde.webp",
-        "/pautantes/casa-yanuba/foto_suite_familiar.webp",
         "/pautantes/casa-yanuba/foto_jacuzzi_noche.webp",
-        "/pautantes/casa-yanuba/foto_exterior_noche.webp"
+        "/pautantes/casa-yanuba/foto_piscina_atardecer.webp",
+        "/pautantes/casa-yanuba/foto_piscina_dia.webp",
+        "/pautantes/casa-yanuba/foto_suite_boutique.webp",
+        "/pautantes/casa-yanuba/foto_suite_familiar.webp",
+        "/pautantes/casa-yanuba/foto_suite_verde.webp"
       ],
       "videos": []
     },
@@ -957,8 +971,8 @@
       "descanso",
       "quimbaya"
     ],
-    "image": "/pautantes/casa-yanuba/foto_principal.webp",
-    "foto": "/pautantes/casa-yanuba/foto_principal.webp",
+    "image": "/pautantes/casa-yanuba/foto_principal.jpg",
+    "foto": "/pautantes/casa-yanuba/foto_principal.jpg",
     "tarifas": {
       "suite_boutique": {
         "min": 550000,
@@ -1019,10 +1033,12 @@
     "telefono": "+57 320 797 2256",
     "whatsapp": "573207972256",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia",
-    "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
-    "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
+    "imagen": "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp",
+    "logo": "/pautantes/hotel-cafe-cafe-avenida/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1039,8 +1055,8 @@
     "tags_itinerario": [
       "alojamiento"
     ],
-    "image": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
-    "foto": "/pautantes/hotel-cafe-cafe/foto_principal.webp"
+    "image": "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp",
+    "foto": "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp"
   },
   {
     "id": "finca-hotel-el-descanso",
@@ -1063,10 +1079,12 @@
     "telefono": "+57 315 343 3602",
     "whatsapp": "573153433602",
     "maps": "https://maps.google.com/?q=Finca+Hotel+El+Descanso+Calarcá",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/finca-hotel-el-descanso/foto_principal.webp",
+    "logo": "/pautantes/finca-hotel-el-descanso/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/finca-hotel-el-descanso/foto_principal.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1084,8 +1102,8 @@
     "tags_itinerario": [
       "alojamiento"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/finca-hotel-el-descanso/foto_principal.webp",
+    "foto": "/pautantes/finca-hotel-el-descanso/foto_principal.webp"
   },
   {
     "id": "mirador-valdora",
@@ -1109,10 +1127,12 @@
     "telefono": "+57 323 944 6351",
     "whatsapp": "573239446351",
     "maps": "https://maps.google.com/?q=Mirador+Valdora+Buenavista+Quindío",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/mirador-valdora/foto_principal.webp",
+    "logo": "/pautantes/mirador-valdora/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/mirador-valdora/foto_principal.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1131,8 +1151,8 @@
       "dia",
       "experiencia"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/mirador-valdora/foto_principal.webp",
+    "foto": "/pautantes/mirador-valdora/foto_principal.webp"
   },
   {
     "id": "enlaces-viajes-y-turismo",
@@ -1155,10 +1175,12 @@
     "telefono": "+57 318 251 5110",
     "whatsapp": "573226542124",
     "maps": "https://maps.google.com/?q=Enlaces+Viajes+y+Turismo+Armenia",
-    "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+    "imagen": "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp",
+    "logo": "/pautantes/enlaces-viajes-y-turismo/logo.webp",
     "multimedia": {
-      "fotos": [],
+      "fotos": [
+        "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp"
+      ],
       "videos": []
     },
     "nivel": "premium",
@@ -1177,8 +1199,8 @@
       "general",
       "turismo"
     ],
-    "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
-    "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+    "image": "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp",
+    "foto": "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp"
   },
   {
     "id": "confia-seguros",
@@ -1205,6 +1227,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/confia-seguros/foto_principal.webp",
+        "/pautantes/confia-seguros/galeria_1.webp",
         "/pautantes/confia-seguros/logo.webp"
       ],
       "videos": []
@@ -1237,6 +1260,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+        "/pautantes/ceramicas-el-alfarero/galeria_1.webp",
         "/pautantes/ceramicas-el-alfarero/logo.webp"
       ],
       "videos": []
@@ -1269,6 +1293,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+        "/pautantes/ecoparque-penas-blancas/galeria_1.webp",
         "/pautantes/ecoparque-penas-blancas/logo.webp"
       ],
       "videos": []
@@ -1301,6 +1326,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/quindio-travel/foto_principal.webp",
+        "/pautantes/quindio-travel/galeria_1.webp",
         "/pautantes/quindio-travel/logo.webp"
       ],
       "videos": []
@@ -1333,6 +1359,7 @@
     "multimedia": {
       "fotos": [
         "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+        "/pautantes/clases-baile-extranjeros/galeria_1.webp",
         "/pautantes/clases-baile-extranjeros/logo.webp"
       ],
       "videos": []

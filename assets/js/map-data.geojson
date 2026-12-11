@@ -627,7 +627,7 @@
         "tipo": "Hotel boutique",
         "municipioId": "quimbaya",
         "descripcion": "Hotel boutique de seis suites en el corazón del paisaje cultural cafetero. Por suite o casa completa, con piscina, tres jacuzzis, desayuno incluido y servicio de aseo. Privacidad, tranquilidad y el encanto del campo quindiano.",
-        "imagen": "/pautantes/casa-yanuba/foto_principal.webp",
+        "imagen": "/pautantes/casa-yanuba/foto_principal.jpg",
         "nivel": "premium",
         "whatsapp": "573136963845",
         "maps": "https://maps.google.com/?q=Casa+Yanuba+Quimbaya"
@@ -649,7 +649,7 @@
         "tipo": "Hotel",
         "municipioId": "armenia",
         "descripcion": "Hotel en el norte de Armenia. Sede Avenida del Hotel Café Café. Avenida Bolívar 10N-84, Armenia, Quindío.",
-        "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+        "imagen": "/pautantes/hotel-cafe-cafe-avenida/foto_principal.webp",
         "nivel": "premium",
         "whatsapp": "573207972256",
         "maps": "https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia"
@@ -671,7 +671,7 @@
         "tipo": "Finca Hotel",
         "municipioId": "calarcá",
         "descripcion": "Finca hotel campestre en Calarcá, Quindío. Naturaleza, piscina y vistas al Paisaje Cultural Cafetero. Vereda Puerto Rico Km 3.",
-        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "imagen": "/pautantes/finca-hotel-el-descanso/foto_principal.webp",
         "nivel": "premium",
         "whatsapp": "573153433602",
         "maps": "https://maps.google.com/?q=Finca+Hotel+El+Descanso+Calarcá"
@@ -693,7 +693,7 @@
         "tipo": "Mirador",
         "municipioId": "buenavista",
         "descripcion": "Mirador con vista 360° del Quindío. 13 escenarios fotográficos, lisadora de 90m, glamping y cafetería. Buenavista, vía Pijao.",
-        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "imagen": "/pautantes/mirador-valdora/foto_principal.webp",
         "nivel": "premium",
         "whatsapp": "573239446351",
         "maps": "https://maps.google.com/?q=Mirador+Valdora+Buenavista+Quindío"
@@ -715,7 +715,7 @@
         "tipo": "Agencia de viajes y turismo",
         "municipioId": "armenia",
         "descripcion": "Agencia de viajes y turismo. Experiencias que cambian vidas. Tiquetes nacionales e internacionales, planes y grupos. Cra 13A #1N-05 Local 3, Armenia.",
-        "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+        "imagen": "/pautantes/enlaces-viajes-y-turismo/foto_principal.webp",
         "nivel": "premium",
         "whatsapp": "573226542124",
         "maps": "https://maps.google.com/?q=Enlaces+Viajes+y+Turismo+Armenia"
@@ -737,7 +737,7 @@
         "tipo": "Negocio",
         "municipioId": "armenia",
         "descripcion": "Hotel en el norte de Armenia. Confort, diseño y ubicación premium. Calle 14 Norte #10-78, Armenia, Quindío.",
-        "imagen": "/pautantes/hotel-lumina/foto_principal.webp",
+        "imagen": "/pautantes/hotel-lumina/foto_principal.jpg",
         "nivel": "premium",
         "whatsapp": "573104602644",
         "maps": "https://maps.google.com/?q=Hotel+Lumina+Armenia"
