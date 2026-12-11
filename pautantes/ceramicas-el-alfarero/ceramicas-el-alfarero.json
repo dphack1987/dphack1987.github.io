@@ -1,25 +1,33 @@
 {
+  "id": "ceramicas-el-alfarero",
   "slug": "ceramicas-el-alfarero",
   "nombre": "Cerámicas El Alfarero",
+  "categoria": "artesanias",
+  "tipo": "Artesanías",
+  "desc": "Alfarería con vasijas de arcilla en Circasia. Taller vivo y experiencia artesanal. Aprenda a hacer su vasija.",
+  "textoSeo": "Alfarería con vasijas de arcilla en Circasia. Taller vivo y experiencia artesanal. Aprenda a hacer su vasija.",
   "municipio": "Circasia",
-  "ubicacion": "Centro Artesanal Plaza de Bolívar, Circasia - Quindío",
-  "contacto": {
-    "telefono": "+57 320 617 8498",
-    "whatsapp": "573206178498",
-    "email": "",
-    "web_oficial": ""
-  },
-  "descripcion": "Taller donde enseñan a hacer vasijas: el turista modela su propia pieza en arcilla y se lleva un recuerdo. También venden ceniceros, móviles, pebeteros, candeleros, materas, lapiceras y joyeros de arcilla.",
-  "experiencias": [
-    {
-      "nombre": "Modela tu propia vasija en arcilla",
-      "desc": "Experiencia artesanal para turistas: recibes la arcilla, aprendes técnicas tradicionales y creas tu pieza para llevártela como recuerdo de Circasia y el Quindío.",
-      "duracion": "1 a 2 horas",
-      "ideal_para": "Turistas, familias y todo público sin experiencia previa"
-    }
-  ],
+  "municipioId": "circasia",
+  "direccion": "Centro Artesanal Plaza de Bolívar, Circasia, Quindío",
+  "telefono": "+57 320 617 8498",
+  "whatsapp": "573206178498",
+  "email": "",
+  "web_oficial": "",
+  "lat": 4.6167,
+  "lng": -75.6333,
+  "maps": "https://maps.google.com/?q=Ceramicas+El+Alfarero+Circasia+Quindio",
+  "imagen": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+  "image": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+  "foto": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+  "logo": "/pautantes/ceramicas-el-alfarero/logo.webp",
   "multimedia": {
-    "fotos": [],
+    "fotos": [
+      "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
+      "/pautantes/ceramicas-el-alfarero/logo.webp"
+    ],
     "videos": []
-  }
+  },
+  "nivel": "premium",
+  "rating": 5,
+  "fechaActualizacion": "2026-12-11T15:56:20.234Z"
 }

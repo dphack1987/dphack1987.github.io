@@ -1,0 +1,46 @@
+{
+  "id": "enlaces-viajes-y-turismo",
+  "nombre": "Enlaces Viajes y Turismo",
+  "categoria": "agencia",
+  "tipo": "Agencia de viajes y turismo",
+  "municipio": "Armenia",
+  "desc": "Agencia de viajes y turismo. Experiencias que cambian vidas. Tiquetes nacionales e internacionales, planes y grupos. Cra 13A #1N-05 Local 3, Armenia.",
+  "direccion": "Cra 13A #1N-05 Local 3, Edificio Fundadores, Armenia, Quindío",
+  "email": "enlacesviajesyturismo2@gmail.com",
+  "web_oficial": "https://enlaces.viajes/",
+  "servicios": [
+    "Venta de tiquetes",
+    "Planes turísticos",
+    "Grupos",
+    "Asesoría documentación"
+  ],
+  "experiencias": [],
+  "precio": "Consultar",
+  "telefono": "+57 318 251 5110",
+  "whatsapp": "573226542124",
+  "maps": "https://maps.google.com/?q=Enlaces+Viajes+y+Turismo+Armenia",
+  "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "multimedia": {
+    "fotos": [],
+    "videos": []
+  },
+  "nivel": "premium",
+  "lat": 4.5479,
+  "lng": -75.6616,
+  "duracion_estimada": "",
+  "horario": "Lunes a Sábado: 8:00 a.m. - 6:00 p.m.",
+  "ideal_para": [
+    "Turistas",
+    "Negocios",
+    "Grupos"
+  ],
+  "recomendaciones": "Solicitar cotización de planes con anticipación.",
+  "orden_sugerido": 3,
+  "tags_itinerario": [
+    "general",
+    "turismo"
+  ],
+  "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+}

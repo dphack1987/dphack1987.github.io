@@ -1,0 +1,47 @@
+{
+  "id": "mirador-valdora",
+  "nombre": "Mirador Valdora",
+  "categoria": "sitio-turistico",
+  "tipo": "Mirador",
+  "municipio": "Buenavista",
+  "desc": "Mirador con vista 360° del Quindío. 13 escenarios fotográficos, lisadora de 90m, glamping y cafetería. Buenavista, vía Pijao.",
+  "direccion": "Vía Buenavista – Pijao, Quindío",
+  "email": "",
+  "web_oficial": "https://www.instagram.com/miradorvaldora",
+  "servicios": [
+    "Mirador",
+    "Fotografía",
+    "Glamping",
+    "Cafetería",
+    "Restaurante"
+  ],
+  "experiencias": [],
+  "precio": "Consultar",
+  "telefono": "+57 323 944 6351",
+  "whatsapp": "573239446351",
+  "maps": "https://maps.google.com/?q=Mirador+Valdora+Buenavista+Quindío",
+  "imagen": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "logo": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "multimedia": {
+    "fotos": [],
+    "videos": []
+  },
+  "nivel": "premium",
+  "lat": 4.3733,
+  "lng": -75.7309,
+  "duracion_estimada": "2 a 3 horas",
+  "horario": "Lun a Vie: 11:00 a.m. – 7:30 p.m. | Sáb, Dom y festivos: 10:00 a.m. – 7:30 p.m.",
+  "ideal_para": [
+    "Fotógrafos",
+    "Familias",
+    "Parejas"
+  ],
+  "recomendaciones": "Llevar protector solar y calzado cómodo.",
+  "orden_sugerido": 2,
+  "tags_itinerario": [
+    "dia",
+    "experiencia"
+  ],
+  "image": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp",
+  "foto": "/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp"
+}

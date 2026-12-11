@@ -1,0 +1,43 @@
+{
+  "id": "hotel-cafe-cafe-avenida",
+  "nombre": "Hotel Café Café Avenida",
+  "categoria": "alojamiento",
+  "tipo": "Hotel",
+  "municipio": "Armenia",
+  "desc": "Hotel en el norte de Armenia. Sede Avenida del Hotel Café Café. Avenida Bolívar 10N-84, Armenia, Quindío.",
+  "direccion": "Avenida Bolívar 10N-84, Armenia, Quindío",
+  "email": "hotelcafecafeavenida@hotmail.com",
+  "web_oficial": "https://hotelcafecafeavenida.com/",
+  "servicios": [
+    "Habitaciones",
+    "Desayuno",
+    "WiFi"
+  ],
+  "experiencias": [],
+  "precio": "Consultar",
+  "telefono": "+57 320 797 2256",
+  "whatsapp": "573207972256",
+  "maps": "https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia",
+  "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+  "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
+  "multimedia": {
+    "fotos": [],
+    "videos": []
+  },
+  "nivel": "premium",
+  "lat": 4.5512,
+  "lng": -75.6589,
+  "duracion_estimada": "",
+  "horario": "Lunes a Domingo: 24 horas",
+  "ideal_para": [
+    "Turistas",
+    "Negocios"
+  ],
+  "recomendaciones": "Reservar con anticipación.",
+  "orden_sugerido": 1,
+  "tags_itinerario": [
+    "alojamiento"
+  ],
+  "image": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
+  "foto": "/pautantes/hotel-cafe-cafe/foto_principal.webp"
+}

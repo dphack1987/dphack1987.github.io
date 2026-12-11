@@ -1,18 +1,33 @@
 {
-    "slug": "confia-seguros",
-    "nombre": "Confia Seguros",
-    "municipio": "Armenia",
-    "ubicacion": "Armenia, Quindío",
-    "contacto": {
-        "telefono": "+57 315 486 1761",
-        "whatsapp": "573154861761",
-        "email": "diana.prieto@asesorsura.com",
-        "web_oficial": ""
-    },
-    "descripcion": "Respaldo y Tranquilidad. Asesora: DIANA MARÍA PRIETO CORREA. Asesora en Gestión, Tendencias y Riesgos.",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "confia-seguros",
+  "slug": "confia-seguros",
+  "nombre": "Confia Seguros",
+  "categoria": "servicio",
+  "tipo": "Seguros",
+  "desc": "Respaldó y tranquilidad. Asesoría en gestión, tendencias y riesgos. Diana María Prieto Correa.",
+  "textoSeo": "Respaldó y tranquilidad. Asesoría en gestión, tendencias y riesgos. Diana María Prieto Correa.",
+  "municipio": "Armenia",
+  "municipioId": "armenia",
+  "direccion": "Armenia, Quindío",
+  "telefono": "+57 315 486 1761",
+  "whatsapp": "573154861761",
+  "email": "diana.prieto@asesorsura.com",
+  "web_oficial": "",
+  "lat": 4.5339,
+  "lng": -75.6811,
+  "maps": "https://maps.google.com/?q=Confia+Seguros+Armenia+Quindio",
+  "imagen": "/pautantes/confia-seguros/foto_principal.webp",
+  "image": "/pautantes/confia-seguros/foto_principal.webp",
+  "foto": "/pautantes/confia-seguros/foto_principal.webp",
+  "logo": "/pautantes/confia-seguros/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/confia-seguros/foto_principal.webp",
+      "/pautantes/confia-seguros/logo.webp"
+    ],
+    "videos": []
+  },
+  "nivel": "premium",
+  "rating": 5,
+  "fechaActualizacion": "2026-12-11T15:56:20.208Z"
 }

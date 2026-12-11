@@ -1,0 +1,33 @@
+{
+  "id": "clases-baile-extranjeros",
+  "slug": "clases-baile-extranjeros",
+  "nombre": "Clases de Baile para Extranjeros",
+  "categoria": "servicio",
+  "tipo": "Experiencia cultural",
+  "desc": "Clases de baile especiales para extranjeros: Salsa, Bachata, Merengue y Rumbaterapia. Grupales y personalizadas, todos los niveles y edades. Nicolás Garzón Mesa.",
+  "textoSeo": "Clases de baile especiales para extranjeros: Salsa, Bachata, Merengue y Rumbaterapia. Grupales y personalizadas, todos los niveles y edades. Nicolás Garzón Mesa.",
+  "municipio": "Armenia",
+  "municipioId": "armenia",
+  "direccion": "Armenia, Quindío",
+  "telefono": "+57 300 325 6451",
+  "whatsapp": "573003256451",
+  "email": "nicolas.garzonmesa54@gmail.com",
+  "web_oficial": "",
+  "lat": 4.5339,
+  "lng": -75.6811,
+  "maps": "https://maps.google.com/?q=Clases+de+baile+Armenia+Quindio",
+  "imagen": "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+  "image": "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+  "foto": "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+  "logo": "/pautantes/clases-baile-extranjeros/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/clases-baile-extranjeros/foto_principal.webp",
+      "/pautantes/clases-baile-extranjeros/logo.webp"
+    ],
+    "videos": []
+  },
+  "nivel": "premium",
+  "rating": 5,
+  "fechaActualizacion": "2026-12-11T15:56:20.322Z"
+}

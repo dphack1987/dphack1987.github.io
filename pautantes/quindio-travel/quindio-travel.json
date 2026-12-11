@@ -1,0 +1,33 @@
+{
+  "id": "quindio-travel",
+  "slug": "quindio-travel",
+  "nombre": "Quindío Travel",
+  "categoria": "agencia",
+  "tipo": "Operador turístico",
+  "desc": "Planes turísticos para el Quindío y el Eje Cafetero. R.N.T 18152. Alvaro Alzate Ortiz.",
+  "textoSeo": "Planes turísticos para el Quindío y el Eje Cafetero. R.N.T 18152. Alvaro Alzate Ortiz.",
+  "municipio": "Armenia",
+  "municipioId": "armenia",
+  "direccion": "Armenia, Quindío",
+  "telefono": "+57 317 442 6044",
+  "whatsapp": "573174426044",
+  "email": "quindiotravel@yahoo.com",
+  "web_oficial": "http://www.quindiotravel.net",
+  "lat": 4.5339,
+  "lng": -75.6811,
+  "maps": "https://maps.google.com/?q=Quindio+Travel+Armenia+Quindio",
+  "imagen": "/pautantes/quindio-travel/foto_principal.webp",
+  "image": "/pautantes/quindio-travel/foto_principal.webp",
+  "foto": "/pautantes/quindio-travel/foto_principal.webp",
+  "logo": "/pautantes/quindio-travel/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/quindio-travel/foto_principal.webp",
+      "/pautantes/quindio-travel/logo.webp"
+    ],
+    "videos": []
+  },
+  "nivel": "premium",
+  "rating": 5,
+  "fechaActualizacion": "2026-12-11T15:56:20.310Z"
+}

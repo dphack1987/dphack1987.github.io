@@ -1,18 +1,33 @@
 {
-    "slug": "ecoparque-penas-blancas",
-    "nombre": "Ecoparque Peñas Blancas",
-    "municipio": "Calarcá",
-    "ubicacion": "Calarcá, Quindío",
-    "contacto": {
-        "telefono": "+57 310 396 7951",
-        "whatsapp": "573103967951",
-        "email": "",
-        "web_oficial": "www.calarca.net/ecoparquepenasblancas"
-    },
-    "descripcion": "Eco bachaco (alojamiento ancestral en superadobe, temperatura constante, sueño profundo y relajamiento total).",
-    "experiencias": [],
-    "multimedia": {
-        "fotos": [],
-        "videos": []
-    }
+  "id": "ecoparque-penas-blancas",
+  "slug": "ecoparque-penas-blancas",
+  "nombre": "Ecoparque Peñas Blancas",
+  "categoria": "sitio-turistico",
+  "tipo": "Ecoparque",
+  "desc": "Alojamiento ancestral en superadobe. Temperatura constante, sueño profundo y relajamiento total. Ecobachaco en Calarcá.",
+  "textoSeo": "Alojamiento ancestral en superadobe. Temperatura constante, sueño profundo y relajamiento total. Ecobachaco en Calarcá.",
+  "municipio": "Calarcá",
+  "municipioId": "calarca",
+  "direccion": "Calarcá, Quindío",
+  "telefono": "+57 310 396 7951",
+  "whatsapp": "573103967951",
+  "email": "",
+  "web_oficial": "http://www.ecoparquepenasblancas.com",
+  "lat": 4.4984,
+  "lng": -75.6547,
+  "maps": "https://maps.google.com/?q=Ecoparque+Penas+Blancas+Calarca+Quindio",
+  "imagen": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+  "image": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+  "foto": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+  "logo": "/pautantes/ecoparque-penas-blancas/logo.webp",
+  "multimedia": {
+    "fotos": [
+      "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
+      "/pautantes/ecoparque-penas-blancas/logo.webp"
+    ],
+    "videos": []
+  },
+  "nivel": "premium",
+  "rating": 5,
+  "fechaActualizacion": "2026-12-11T15:56:20.300Z"
 }

@@ -3,14 +3,14 @@
 
   // Lista hardcodeada de fincas con sus IDs correspondientes a subpáginas
   const items = [
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/casa_campestre_lacosecha.webp", nombre: "Casa Campestre La Cosecha", id: "casa-campestre-la-cosecha" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_cafetera_el_ocaso.webp", nombre: "Finca Cafetera El Ocaso", id: "finca-cafetera-el-ocaso" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/finca_la_floresta.webp", nombre: "Finca La Floresta", id: "la-floresta-hotel-campestre" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/hacienda_moraleja.webp", nombre: "Hacienda Moraleja", id: "hacienda-moraleja" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_alma_nativa.webp", nombre: "Hotel Alma Nativa", id: "alma-nativa-hotel-campestre" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_cafe_cafe_campestre.webp", nombre: "Hotel Café Café Campestre", id: "hotel-cafe-cafe-campestre" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_deliriocampestre.webp", nombre: "Hotel Delirio Campestre", id: "hotel-delirio-campestre-quindio" },
-    { file: "./pautas_publicitarias/Alquiler_de_fincas_quindio/hotel_linaje_salvaje.webp", nombre: "Hotel Linaje Salvaje", id: "linaje-salvaje" }
+    { file: "/pautantes/casa-campestre-la-cosecha/foto_principal.webp", nombre: "Casa Campestre La Cosecha", id: "casa-campestre-la-cosecha" },
+    { file: "/pautantes/finca-cafetera-el-ocaso/foto_principal.webp", nombre: "Finca Cafetera El Ocaso", id: "finca-cafetera-el-ocaso" },
+    { file: "/pautantes/la-floresta-hotel-campestre/foto_principal.webp", nombre: "Finca La Floresta", id: "la-floresta-hotel-campestre" },
+    { file: "/pautantes/finca-hotel-el-descanso/foto_principal.webp", nombre: "Hacienda Moraleja", id: "hacienda-moraleja" },
+    { file: "/pautantes/alma-nativa-hotel-campestre/foto_principal.webp", nombre: "Hotel Alma Nativa", id: "alma-nativa-hotel-campestre" },
+    { file: "/pautantes/hotel-cafe-cafe/foto_principal.webp", nombre: "Hotel Café Café Campestre", id: "hotel-cafe-cafe-campestre" },
+    { file: "/pautantes/finca-hotel-el-descanso/foto_principal.webp", nombre: "Hotel Delirio Campestre", id: "hotel-delirio-campestre-quindio" },
+    { file: "/pautantes/finca-hotel-el-descanso/foto_principal.webp", nombre: "Hotel Linaje Salvaje", id: "linaje-salvaje" }
   ];
 
   function load() {

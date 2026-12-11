@@ -4,26 +4,35 @@
 
   // Top negocios promocionados (orden del usuario) — acceso directo sin intermediarios
   const PRIORITY_IDS = [
-    'complejo-soleden',                 // Comfenalco / Soledén
-    'anatolia',                         // Café Avenida 19 (sucursal avenida)
-    'hotel-cafe-cafe',                  // Café Café Campestre
-    'recuca',
-    'la-pequena-granja-mama-lulu',
+    'hotel-lumina',
+    'mirador-encanto',
+    'parque_los_arrieros',
+    'qinti-parque-en-la-montana',
     'restaurante_el_roble',
-    'hotel-el-bosque',
+    'turismo_panaca',
+    'complejo-soleden',
+    'la-fogata-steak-house',
+    'la-pequena-granja-mama-lulu',
+    'recuca',
+    'artesanias-turron-y-cafe',
     'joselu-transporte',
     'alma-nativa-hotel-campestre',
-    'turismo_panaca',
     'casa-campestre-la-cosecha',
-    'parque_los_arrieros',
     'finca-cafetera-el-ocaso',
-    'mirador-encanto',
-    'qinti-parque-en-la-montana',
-    'hotel-lumina',
-    'casa-yanuba',
-    'super-forcha-tebaida',
+    'hotel-cafe-cafe',
+    'hotel-el-bosque',
     'la-floresta-hotel-campestre',
-    'la-fogata-steak-house'
+    'super-forcha-tebaida',
+    'casa-yanuba',
+    'hotel-cafe-cafe-avenida',
+    'finca-hotel-el-descanso',
+    'mirador-valdora',
+    'enlaces-viajes-y-turismo',
+    'confia-seguros',
+    'ceramicas-el-alfarero',
+    'ecoparque-penas-blancas',
+    'quindio-travel',
+    'clases-baile-extranjeros'
   ];
   const PRIORITY_SET = new Set(PRIORITY_IDS);
 
