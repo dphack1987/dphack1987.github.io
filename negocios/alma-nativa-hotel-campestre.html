@@ -21,7 +21,7 @@
   <link rel="alternate" hreflang="es" href="https://www.mapaturisticodelquindio.com/negocios/alma-nativa-hotel-campestre.html">
   <link rel="canonical" href="https://www.mapaturisticodelquindio.com/negocios/alma-nativa-hotel-campestre.html">
   <link rel="stylesheet" href="/assets/css/main.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
+  <script src="/assets/vendor/quicklink/quicklink.umd.js"></script>
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -586,7 +586,7 @@
   <script>
     // Inicializar quicklink
     window.addEventListener('load', () => {
-      quicklink.listen();
+      if (window.quicklink) quicklink.listen();
     });
   </script>
 </body>

@@ -5,11 +5,12 @@ const TRANSLATIONS = {
     lang_en: 'English',
     lang_fr: 'Français',
     lang_pt: 'Português',
-    hero_badge: '🌿 El Mapa Turístico del Quindío',
-    hero_title: 'El Mapa Turístico del Quindío',
-    hero_title_em: 'La Guía Oficial 2026',
-    hero_desc: 'Descubre alojamientos, sitios turísticos, gastronomía y transporte sin intermediarios en el Eje Cafetero. Más de 70 negocios del Quindío listos para atender tu viaje.',
-    btn_reserve: '🏨 Reservar hospedaje',
+    hero_badge: '🌿 Guía oficial 2026 · Eje Cafetero',
+    hero_title: 'Todo el Quindío',
+    hero_title_em: 'a tu alcance',
+    hero_desc: 'Mapas interactivos, 70+ negocios con reserva directa por WhatsApp y cero comisiones. Alojamientos, atractivos, gastronomía y transporte en un solo lugar.',
+    btn_explore: '🗺️ Explorar el mapa',
+    btn_reserve: '📲 Reservar hospedaje',
     btn_transport: '🚍 Solicitar transporte',
     stat_advertisers: 'Anunciantes directos',
     stat_commissions: 'Comisiones',
@@ -24,11 +25,12 @@ const TRANSLATIONS = {
     lang_en: 'English',
     lang_fr: 'French',
     lang_pt: 'Portuguese',
-    hero_badge: '🌿 The Quindío Tourist Map',
-    hero_title: 'The Quindío Tourist Map',
-    hero_title_em: 'The Official Guide 2026',
-    hero_desc: 'Discover accommodations, tourist sites, gastronomy and transportation without intermediaries in the Coffee Axis. More than 70 Quindío businesses ready to serve your trip.',
-    btn_reserve: '🏨 Book accommodation',
+    hero_badge: '🌿 Official Guide 2026 · Coffee Axis',
+    hero_title: 'All of Quindío',
+    hero_title_em: 'within your reach',
+    hero_desc: 'Interactive maps, 70+ businesses with direct booking via WhatsApp and zero commissions. Accommodation, attractions, gastronomy and transport in one place.',
+    btn_explore: '🗺️ Explore the map',
+    btn_reserve: '📲 Book accommodation',
     btn_transport: '🚍 Request transport',
     stat_advertisers: 'Direct advertisers',
     stat_commissions: 'Commissions',
@@ -43,11 +45,12 @@ const TRANSLATIONS = {
     lang_en: 'Anglais',
     lang_fr: 'Français',
     lang_pt: 'Portugais',
-    hero_badge: '🌿 La Carte Touristique du Quindío',
-    hero_title: 'La Carte Touristique du Quindío',
-    hero_title_em: 'Le Guide Officiel 2026',
-    hero_desc: 'Découvrez des hébergements, des sites touristiques, la gastronomie et les transports sans intermédiaires dans l\'Axe du Café. Plus de 70 entreprises du Quindío prêtes à servir votre voyage.',
-    btn_reserve: '🏨 Réserver un hébergement',
+    hero_badge: '🌿 Guide officiel 2026 · Axe du Café',
+    hero_title: 'Tout le Quindío',
+    hero_title_em: 'à votre portée',
+    hero_desc: 'Cartes interactives, plus de 70 établissements avec réservation directe par WhatsApp et zéro commission. Hébergements, attractions, gastronomie et transports au même endroit.',
+    btn_explore: '🗺️ Explorer la carte',
+    btn_reserve: '📲 Réserver un hébergement',
     btn_transport: '🚍 Demander un transport',
     stat_advertisers: 'Annonceurs directs',
     stat_commissions: 'Commissions',
@@ -62,11 +65,12 @@ const TRANSLATIONS = {
     lang_en: 'Inglês',
     lang_fr: 'Francês',
     lang_pt: 'Português',
-    hero_badge: '🌿 O Mapa Turístico do Quindío',
-    hero_title: 'O Mapa Turístico do Quindío',
-    hero_title_em: 'O Guia Oficial 2026',
-    hero_desc: 'Descubra acomodações, pontos turísticos, gastronomia e transporte sem intermediários no Eixo do Café. Mais de 70 negócios de Quindío prontos para servir sua viagem.',
-    btn_reserve: '🏨 Reservar hospedagem',
+    hero_badge: '🌿 Guia oficial 2026 · Eixo do Café',
+    hero_title: 'Todo o Quindío',
+    hero_title_em: 'ao seu alcance',
+    hero_desc: 'Mapas interativos, mais de 70 negócios com reserva direta pelo WhatsApp e zero comissões. Hospedagens, atrações, gastronomia e transporte em um só lugar.',
+    btn_explore: '🗺️ Explorar o mapa',
+    btn_reserve: '📲 Reservar hospedagem',
     btn_transport: '🚍 Solicitar transporte',
     stat_advertisers: 'Anunciantes diretos',
     stat_commissions: 'Comissões',
@@ -93,6 +97,8 @@ class i18n {
       }
     }
     
+    this.currentLang = this.currentLang || 'es';
+    document.documentElement.lang = this.currentLang;
     this.applyTranslations();
     this.createLanguageSwitcher();
   }
@@ -105,6 +111,7 @@ class i18n {
     if (TRANSLATIONS[lang]) {
       this.currentLang = lang;
       localStorage.setItem('language', lang);
+      document.documentElement.lang = lang;
       this.applyTranslations();
     }
   }
@@ -126,9 +133,12 @@ class i18n {
       </div>
     `;
 
-    // Insertar antes del header
+    // Insertar dentro de la barra superior del header (junto al logo)
+    const headerTop = document.querySelector('.header-top');
     const header = document.querySelector('.site-header');
-    if (header) {
+    if (headerTop) {
+      headerTop.appendChild(switcher);
+    } else if (header) {
       header.parentNode.insertBefore(switcher, header);
     }
 
@@ -143,50 +153,63 @@ class i18n {
     });
   }
 
+  remember(el) {
+    if (!el) return '';
+    if (el.dataset.i18nOriginal === undefined) {
+      el.dataset.i18nOriginal = el.innerHTML;
+    }
+    return el.dataset.i18nOriginal;
+  }
+
   applyTranslations() {
+    // El HTML está redactado en español: para 'es' se conserva el texto original.
+    const isEs = this.currentLang === 'es';
+    const setHTML = (el, html) => {
+      if (!el) return;
+      const original = this.remember(el);
+      el.innerHTML = isEs ? original : html;
+    };
+
     // Hero section
     const heroBadge = document.querySelector('.hero-badge');
-    if (heroBadge) heroBadge.textContent = this.t('hero_badge');
+    if (heroBadge) setHTML(heroBadge, this.t('hero_badge'));
 
     const heroTitle = document.querySelector('.hero-title');
     if (heroTitle) {
       const em = heroTitle.querySelector('em');
-      if (em) {
-        em.textContent = this.t('hero_title_em');
-      }
+      if (em) setHTML(em, this.t('hero_title_em'));
     }
 
     const heroDesc = document.querySelector('.hero-desc');
-    if (heroDesc) heroDesc.textContent = this.t('hero_desc');
+    if (heroDesc) setHTML(heroDesc, this.t('hero_desc'));
 
     // Buttons
     const btnHero = document.querySelector('.btn-hero');
-    if (btnHero) btnHero.textContent = this.t('btn_reserve');
+    if (btnHero) setHTML(btnHero, this.t('btn_explore'));
 
     const btnHeroOutline = document.querySelector('.btn-hero-outline');
-    if (btnHeroOutline) btnHeroOutline.textContent = this.t('btn_transport');
+    if (btnHeroOutline) setHTML(btnHeroOutline, this.t('btn_reserve'));
 
     // Stats
     const stats = document.querySelectorAll('.hero-stat-label');
     if (stats.length >= 4) {
-      stats[0].textContent = this.t('stat_advertisers');
-      stats[1].textContent = this.t('stat_commissions');
-      stats[2].textContent = this.t('stat_whatsapp');
-      stats[3].textContent = this.t('stat_safe');
+      const keys = ['stat_advertisers', 'stat_commissions', 'stat_whatsapp', 'stat_safe'];
+      stats.forEach((el, i) => { if (keys[i]) setHTML(el, this.t(keys[i])); });
     }
 
     // Scroll text
     const scrollText = document.querySelector('.hero-scroll');
     if (scrollText) {
-      scrollText.innerHTML = '<div class="hero-scroll-arrow"></div>' + this.t('scroll_text');
+      const original = this.remember(scrollText);
+      scrollText.innerHTML = isEs ? original : '<div class="hero-scroll-arrow"></div>' + this.t('scroll_text');
     }
 
     // Section headers (solo los marcados con data-i18n; no pisar otras secciones)
     const exploreTitle = document.querySelector('[data-i18n="explore_title"]');
-    if (exploreTitle) exploreTitle.textContent = this.t('explore_title');
+    if (exploreTitle) setHTML(exploreTitle, this.t('explore_title'));
 
     const exploreDesc = document.querySelector('[data-i18n="explore_desc"]');
-    if (exploreDesc) exploreDesc.textContent = this.t('explore_desc');
+    if (exploreDesc) setHTML(exploreDesc, this.t('explore_desc'));
   }
 }
 

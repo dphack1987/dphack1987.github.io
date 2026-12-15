@@ -518,7 +518,7 @@ const TEMPLATES = {
   <link rel="canonical" href="${canonicalUrl}">
   <meta name="theme-color" content="#059669">
   <link rel="stylesheet" href="../assets/css/main.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
+  <script src="/assets/vendor/quicklink/quicklink.umd.js"></script>
   <script type="application/ld+json">
   ${JSON.stringify(generateMunicipioSchema(municipio), null, 2)}
   </script>
@@ -601,7 +601,7 @@ const TEMPLATES = {
   <script>
     // Inicializar quicklink
     window.addEventListener('load', () => {
-      quicklink.listen();
+      if (window.quicklink) quicklink.listen();
     });
 
     // Motor de Ruta Inteligente
@@ -658,7 +658,7 @@ const TEMPLATES = {
   <link rel="alternate" hreflang="es" href="${canonicalUrl}">
   <link rel="canonical" href="${canonicalUrl}">
   <link rel="stylesheet" href="../assets/css/main.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
+  <script src="/assets/vendor/quicklink/quicklink.umd.js"></script>
   <script type="application/ld+json">
   ${JSON.stringify(generateNegocioSchema(negocio, municipio), null, 2)}
   </script>
@@ -1094,7 +1094,7 @@ const TEMPLATES = {
   <script>
     // Inicializar quicklink
     window.addEventListener('load', () => {
-      quicklink.listen();
+      if (window.quicklink) quicklink.listen();
     });
   </script>
 </body>

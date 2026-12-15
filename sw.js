@@ -1,12 +1,12 @@
 /* ============================================================
-   MAPA TURÍSTICO DEL QUINDÍO — Service Worker v1 (Fase 2 PWA)
+   MAPA TURÍSTICO DEL QUINDÍO — Service Worker v2 (Fase 2 PWA)
    Estrategia:
    - Navegaciones: network-first con fallback a caché (offline)
    - Estáticos same-origin (css/js/img/fonts): stale-while-revalidate
    - Cross-origin (CDN, OSM, fuentes Google): solo caché bajo demanda, sin precache
    ============================================================ */
 
-const VERSION = 'mtq-v1';
+const VERSION = 'mtq-v3';
 const STATIC_CACHE = `${VERSION}-static`;
 const PAGES_CACHE = `${VERSION}-pages`;
 
@@ -23,6 +23,7 @@ const PRECACHE = [
   '/assets/js/i18n.js',
   '/assets/js/image-paths.js',
   '/assets/js/geolocation-content.js',
+  '/assets/vendor/quicklink/quicklink.umd.js',
   '/manifest.webmanifest',
   '/favicon-192x192.png',
   '/favicon-32x32.png',

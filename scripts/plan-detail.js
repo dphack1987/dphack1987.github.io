@@ -128,6 +128,7 @@ function init(){
   [season, accom, transport, occupancy, nights].forEach(el => {
     if(el) el.addEventListener('change', calcQuote);
   });
+  if (calc) calc.addEventListener('click', calcQuote);
 }
 
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();

@@ -99,6 +99,7 @@
   border-radius: 999px !important;
   padding: 15px 28px !important;
   background: linear-gradient(135deg, var(--ev-primary) 0%, var(--ev-primary-light) 100%) !important;
+  color: #fff !important;
   box-shadow: 0 14px 34px rgba(5, 150, 105, 0.4) !important;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s !important;
   border: none !important;
@@ -588,7 +589,7 @@ section .sec-chip,
   }
 }
 
-/* ===== Modal QR dinámico ===== */
+/* ===== Modal QR dinï¿½mico ===== */
 .mapa-qr-btn {
   appearance: none;
   border: 2px solid #059669 !important;

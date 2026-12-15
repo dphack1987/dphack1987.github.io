@@ -156,7 +156,8 @@ async function trackEventToSheet(evento, metadata = {}) {
     // Enviar sin bloquear (async)
     fetch(url, {
       method: 'POST',
-      body: JSON.stringify(payload)
+      body: JSON.stringify(payload),
+      keepalive: true
     }).catch(err => {
       console.debug('Analytics sent:', evento);
     });
@@ -177,24 +178,53 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // ============================================
-// EVENTO: WhatsApp Click (MÁS IMPORTANTE)
+// EVENTOS: WhatsApp contextual + CTAs (delegación global)
+// Funciona con tarjetas dinámicas, fichas, planes y barra inferior.
 // ============================================
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('a[href^="https://wa.me"]').forEach(link => {
-    link.addEventListener('click', (e) => {
-      const negocioSlug = document.body.dataset.negocioSlug || 'general';
-      const municipio = document.body.dataset.municipio || 'unknown';
-      const whatsappNumber = (link.getAttribute('href').match(/\d+/) || [''])[0];
+(function initClickTracking() {
+  function cleanLabel(el) {
+    return String(el.getAttribute('aria-label') || el.textContent || '')
+      .replace(/\s+/g, ' ').trim().slice(0, 90);
+  }
 
+  document.addEventListener('click', function (e) {
+    const raw = e.target && e.target.nodeType === 1 ? e.target : (e.target && e.target.parentElement);
+    if (!raw || typeof raw.closest !== 'function') return;
+
+    const waLink = raw.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com"]');
+    if (waLink) {
+      const href = waLink.getAttribute('href') || '';
+      const numberMatch = href.match(/wa\.me\/(\d+)/) || href.match(/phone=(\d+)/);
+      const whatsappNumber = numberMatch ? numberMatch[1] : '';
+      const body = document.body;
+      const slug = waLink.dataset.listingId || (body && body.dataset.negocioSlug) || 'general';
+      const municipio = waLink.dataset.municipio || (body && body.dataset.municipio) || 'unknown';
       trackEventToSheet('whatsapp_click', {
-        negocio_slug: negocioSlug,
+        negocio_slug: slug,
+        listing_id: slug,
         municipio: municipio,
         whatsapp_number: whatsappNumber,
+        cta: waLink.dataset.cta || 'whatsapp_link',
+        source: waLink.dataset.source || 'page',
+        cta_label: cleanLabel(waLink),
         timestamp_click: new Date().toISOString()
       });
-    });
-  });
-});
+      return;
+    }
+
+    const tracked = raw.closest('[data-track]');
+    if (tracked) {
+      const eventName = tracked.dataset.track || 'cta_click';
+      trackEventToSheet(eventName, {
+        cta: tracked.dataset.cta || '',
+        source: tracked.dataset.source || 'page',
+        intent: tracked.dataset.intent || '',
+        cta_label: cleanLabel(tracked),
+        target_href: tracked.getAttribute('href') || ''
+      });
+    }
+  }, true);
+})();
 
 // ============================================
 // EVENTO: Cambio de filtro (En listados)

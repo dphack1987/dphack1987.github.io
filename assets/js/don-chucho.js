@@ -28,7 +28,7 @@
   // Create DOM
   const container = document.createElement('div'); container.id = 'don-chucho-root';
   container.innerHTML = `
-    <div class="don-chucho-btn" id="donChuchoBtn">🐦 Don Chucho</div>
+    <div class="don-chucho-btn" id="donChuchoBtn" role="button" tabindex="0" aria-label="Abrir chat Don Chucho">🐦 <span class="dc-btn-label">Don Chucho</span></div>
     <div class="don-chucho-panel" id="donChuchoPanel" aria-hidden="true">
       <div class="dc-header"><strong>Don Chucho</strong><span class="dc-close" id="donChuchoClose">✕</span></div>
       <div class="dc-body">
@@ -69,6 +69,7 @@
   // UI handlers
   const btn = document.getElementById('donChuchoBtn'); const panel = document.getElementById('donChuchoPanel'); const close = document.getElementById('donChuchoClose');
   btn.addEventListener('click', ()=>{panel.setAttribute('aria-hidden','false'); panel.classList.add('open'); btn.style.display='none'});
+  btn.addEventListener('keydown', e=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); btn.click(); } });
   close.addEventListener('click', ()=>{panel.setAttribute('aria-hidden','true'); panel.classList.remove('open'); btn.style.display='flex'});
 
   // Chat send

@@ -14,11 +14,13 @@
 
   function waLink(p) {
     if (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') {
-      try { return window.generateWhatsAppLink(p); } catch (e) {}
+      try {
+        return window.generateWhatsAppLink(p, { origin: 'home_destacados', pageId: 'top_pautas_home' });
+      } catch (e) {}
     }
     const num = String(p.whatsapp || '').replace(/\D/g, '');
     if (!num) return '#';
-    return 'https://wa.me/' + num + '?text=' + encodeURIComponent('Hola ' + (p.nombre || '') + ', vi tu anuncio en Mapa Turístico del Quindío.');
+    return 'https://wa.me/' + num + '?text=' + encodeURIComponent('Hola ' + (p.nombre || '') + ', vi tu anuncio en Mapa Turístico del Quindío y quiero información.');
   }
 
   function shuffle(arr) {
@@ -32,10 +34,13 @@
 
   function card(p) {
     const img = (typeof p.imagen === 'string' && p.imagen) ? p.imagen : PH;
-    const precio = p.precio && p.precio !== 'Consultar' ? esc(p.precio) : '';
+    const rawPrecio = p.precio ? String(p.precio).trim() : '';
+    const precio = rawPrecio && rawPrecio.toLowerCase() !== 'consultar'
+      ? '<span class="tp-price">' + esc(rawPrecio) + '</span>'
+      : '<span class="tp-price tp-price--ask">Precio a consultar</span>';
     const badge = p.nivel === 'premium'
-      ? '<span class="tp-badge tp-badge--premium">★ Premium</span>'
-      : '<span class="tp-badge">✓ Verificado</span>';
+      ? '<span class="tp-badge tp-badge--premium">Premium</span>'
+      : '<span class="tp-badge">Verificado</span>';
     const wa = waLink(p);
     const detail = p.id ? '/pauta.html?id=' + encodeURIComponent(p.id) : '#';
     return (
@@ -43,15 +48,15 @@
         '<div class="tp-media">' +
           '<img src="' + esc(img) + '" alt="' + esc(p.nombre) + '" loading="lazy">' +
           badge +
-          (precio ? '<span class="tp-price">' + precio + '</span>' : '') +
+          precio +
         '</div>' +
         '<div class="tp-body">' +
           '<div class="tp-meta">' + esc(p.tipo || p.categoria || '') + (p.municipio ? ' · ' + esc(p.municipio) : '') + '</div>' +
           '<h3 class="tp-name">' + esc(p.nombre) + '</h3>' +
-          '<p class="tp-desc">' + esc((p.desc || '').slice(0, 90)) + ((p.desc || '').length > 90 ? '…' : '') + '</p>' +
+          '<p class="tp-desc">' + esc((p.desc || '').slice(0, 90)) + ((p.desc || '').length > 90 ? '.' : '') + '</p>' +
           '<div class="tp-actions">' +
-            (wa && wa !== '#' ? '<a class="tp-wa" href="' + esc(wa) + '" target="_blank" rel="noopener">💬 WhatsApp</a>' : '') +
-            '<a class="tp-more" href="' + esc(detail) + '">Ver ficha →</a>' +
+            (wa && wa !== '#' ? '<a class="tp-wa" href="' + esc(wa) + '" target="_blank" rel="noopener" data-cta="reservar_whatsapp" data-source="top_pautas_home" data-listing-id="' + esc(p.id || '') + '" aria-label="Reservar ' + esc(p.nombre || 'servicio') + ' por WhatsApp">Reservar por WhatsApp</a>' : '') +
+            '<a class="tp-more" href="' + esc(detail) + '">Ver ficha</a>' +
           '</div>' +
         '</div>' +
       '</article>'

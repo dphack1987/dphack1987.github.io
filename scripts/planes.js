@@ -25,7 +25,7 @@ function renderPlanCard(plan, transport) {
           ${highlights}
         </ul>
         <div style="display:flex; gap:10px; align-items:center;">
-          <a class="btn-ws" href="${wa}" target="_blank" rel="noopener">Contactar por WhatsApp →</a>
+          <a class="btn-ws" href="${wa}" target="_blank" rel="noopener" data-cta="reservar_plan" data-source="planes_listado" data-listing-id="${plan.slug || ''}">Reservar por WhatsApp</a>
           <a class="btn-detail" href="/planes/${plan.slug}.html" style="background:#eef2ff;color:#3730a3;padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700;">Ver detalle</a>
         </div>
       </div>
@@ -40,15 +40,17 @@ async function loadPlans() {
     window._planesData = data;
     renderPlans(data);
   } catch (e) {
-    document.getElementById('plans-container').innerHTML = '<p style="color:#64748b;">No fue posible cargar la información en este momento.</p>';
+    const c = document.getElementById('plans-container');
+    if (c) c.innerHTML = '<p style="color:#64748b;">No fue posible cargar la información en este momento.</p>';
   }
 }
 
 function renderPlans(data) {
   const container = document.getElementById('plans-container');
+  if (!container) return;
   const transport = document.getElementById('transport-select')?.value || 'Placa blanca';
   const filter = document.getElementById('plan-filter')?.value || 'all';
-  const list = data.filter(p => filter === 'all' ? true : p.category === filter);
+  const list = (Array.isArray(data) ? data : []).filter(p => filter === 'all' ? true : p.category === filter);
   container.innerHTML = list.map(p => renderPlanCard(p, transport)).join('');
 }
 
@@ -63,7 +65,9 @@ function wireControls() {
   }
 }
 
-// init
-loadPlans().then(() => wireControls());
+// init (solo en la página que tiene el contenedor de planes)
+if (document.getElementById('plans-container')) {
+  loadPlans().then(() => wireControls());
+}
 
 export {};

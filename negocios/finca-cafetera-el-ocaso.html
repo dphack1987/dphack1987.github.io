@@ -21,7 +21,7 @@
   <link rel="alternate" hreflang="es" href="https://www.mapaturisticodelquindio.com/negocios/finca-cafetera-el-ocaso.html">
   <link rel="canonical" href="https://www.mapaturisticodelquindio.com/negocios/finca-cafetera-el-ocaso.html">
   <link rel="stylesheet" href="/assets/css/main.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
+  <script src="/assets/vendor/quicklink/quicklink.umd.js"></script>
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -382,7 +382,7 @@
       <div class="gallery-grid">
         
             <div class="gallery-item has-image">
-              <img src="foto_casa_ocaso.webp" alt="Finca Cafetera El Ocaso - Imagen 1" loading="lazy">
+              <img src="../pautantes/finca-cafetera-el-ocaso/foto_casa_ocaso.webp" alt="Finca Cafetera El Ocaso - Imagen 1" loading="lazy">
             </div>
           
       </div>
@@ -593,7 +593,7 @@
   <script>
     // Inicializar quicklink
     window.addEventListener('load', () => {
-      quicklink.listen();
+      if (window.quicklink) quicklink.listen();
     });
   </script>
 </body>

@@ -1610,6 +1610,12 @@ const NEGOCIOS = [
   }
 ];
 
+NEGOCIOS.forEach(n => {
+  if (n.descripcion === undefined) n.descripcion = n.desc || '';
+  if (!Array.isArray(n.servicios)) n.servicios = [];
+  if (n.precio === undefined || n.precio === null || String(n.precio).trim() === '') n.precio = 'Consultar';
+});
+
 const ITINERARIOS = [];
 
 function getNegociosByCategoria(cat){return NEGOCIOS.filter(n=>n.categoria===cat);}

@@ -74,7 +74,7 @@
         const rest = list.filter(p => !PRIORITY_SET.has(p.id));
         list = [...featured, ...rest].slice(0, Math.max(18, featured.length));
       } else {
-        list = featured;
+        list = featured.slice(0, 8);
       }
     } else {
       list = byPriority(list);
@@ -84,17 +84,19 @@
       const isPriority = PRIORITY_SET.has(p.id);
       const div = document.createElement('div');
       div.className = isPriority ? 'pauta-grid-item pauta-grid-item--priority' : 'pauta-grid-item';
-      const waLink = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(p) : (`https://wa.me/${(p.whatsapp||'')}`);
+      const pageId = container.id === 'pautas-container' ? 'home_principales' : (rawCat ? 'listado_' + rawCat : (container.id || 'listado'));
+      const waLink = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(p, { origin: 'MapaQuindio', pageId, municipio: p.municipio }) : (`https://wa.me/${(p.whatsapp||'')}`);
       const webp = (p.imagen || '').replace(/\.(png|jpe?g)$/i, '.webp');
-      const detailUrl = `./pauta.html?id=${encodeURIComponent(p.id)}`;
+      const detailUrl = `/pauta.html?id=${encodeURIComponent(p.id)}`;
       const badge = isPriority
-        ? '<span class="pauta-badge pauta-badge--priority">⭐ Principal</span>'
+        ? '<span class="pauta-badge pauta-badge--priority">Principal</span>'
         : (p.nivel === 'premium'
-          ? '<span class="pauta-badge pauta-badge--premium">★ Premium</span>'
-          : '<span class="pauta-badge">✓ Verificado</span>');
-      const precio = p.precio && p.precio !== 'Consultar'
-        ? `<span class="pauta-price">${String(p.precio)}</span>`
-        : '';
+          ? '<span class="pauta-badge pauta-badge--premium">Premium</span>'
+          : '<span class="pauta-badge">Verificado</span>');
+      const precioVal = String(p.precio || '').trim();
+      const precio = precioVal && precioVal.toLowerCase() !== 'consultar'
+        ? `<span class="pauta-price">${precioVal}</span>`
+        : `<span class="pauta-price pauta-price--ask">Precio a consultar</span>`;
       const meta = [p.tipo || p.categoria || '', p.municipio || ''].filter(Boolean).join(' · ');
       const waOk = waLink && waLink !== '#' && waLink !== 'https://wa.me/';
       div.innerHTML = `
@@ -108,9 +110,9 @@
           ${meta ? `<span class="pauta-meta-line">${meta}</span>` : ''}
           <p>${p.desc||''}</p>
           <div class="pauta-actions">
-            ${waOk ? `<a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp directo</a>` : ''}
-            <a href="${detailUrl}" class="btn-maps">📄 Ficha</a>
-            <a href="#" class="btn-maps" data-pauta-map="${p.maps||'#'}">📍 Llegar</a>
+            ${waOk ? `<a href="${waLink}" target="_blank" rel="noopener" class="btn-wa" data-cta="reservar_whatsapp" data-source="${pageId}" data-listing-id="${p.id}">Reservar por WhatsApp</a>` : ''}
+            <a href="${detailUrl}" class="btn-maps">Ver ficha</a>
+            <a href="#" class="btn-maps" data-pauta-map="${p.maps||'#'}">Llegar</a>
           </div>
         </div>`;
       container.appendChild(div);
@@ -180,7 +182,10 @@
     const meta = document.getElementById('pautaMeta');
     meta.innerHTML = `<div><strong>${item.tipo||''}</strong></div><div>${item.municipio||''}</div><div style="color:var(--a1);font-weight:800">${item.precio||''}</div>`;
     const wa = document.getElementById('pautaWA');
-    wa.href = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(item) : (`https://wa.me/${item.whatsapp}`);
+    wa.href = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(item, { origin: 'MapaQuindio', pageId: 'modal_' + item.id }) : (`https://wa.me/${item.whatsapp}`);
+    wa.dataset.cta = 'modal_whatsapp';
+    wa.dataset.listingId = item.id || '';
+    wa.dataset.source = 'modal';
     const mp = document.getElementById('pautaMAP');
     mp.href = item.maps || '#';
   }

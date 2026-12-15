@@ -21,6 +21,7 @@ function initEnhanced(){
   const itBtn = document.getElementById('pt-generate-itinerary');
   const calcBtn = document.getElementById('pt-calculate');
   const waBtn = document.getElementById('pt-wa-quote');
+  if (waBtn) { waBtn.dataset.cta = 'cotizar_plan'; waBtn.dataset.source = 'planes_cotizador'; }
   const itDiv = document.getElementById('pt-itinerary');
   const qDiv = document.getElementById('pt-quote');
 
@@ -96,7 +97,7 @@ function initEnhanced(){
 
   // attempt to load price JSON files from the given folders
   async function loadPriceFiles(){
-    const candidates = ['/planes_turisticos_transporte_especial/prices.json','/planes_turisticos_transporte_taxi/prices.json','/data/prices.json'];
+    const candidates = ['/planes_turisticos/planes_turisticos_transporte_especial/prices.json','/data/prices.json'];
     const aggregated = {};
     for(const url of candidates){
       try{
@@ -113,8 +114,18 @@ function initEnhanced(){
   loadPriceFiles();
 
   // events
-  itBtn.addEventListener('click', generateItinerary);
-  calcBtn.addEventListener('click', calculateQuote);
+  itBtn.addEventListener('click', function() {
+    generateItinerary();
+    if (window.Analytics && typeof window.Analytics.track === 'function') {
+      window.Analytics.track('plan_itinerary_generate', { plan: planSelect.value, nights: nights.value || '1', source: 'planes_cotizador' });
+    }
+  });
+  calcBtn.addEventListener('click', function() {
+    calculateQuote();
+    if (window.Analytics && typeof window.Analytics.track === 'function') {
+      window.Analytics.track('plan_quote_calculate', { plan: planSelect.value, nights: nights.value || '1', accommodation: accommodation.value, season: season.value, transport: transport.value, source: 'planes_cotizador' });
+    }
+  });
 
   // when data ready
   const waitData = setInterval(()=>{

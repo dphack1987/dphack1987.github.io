@@ -16,7 +16,7 @@
 
   // Barra principal: 6 items por intención del viajero
   const PRIMARY_ITEMS = [
-    { label: 'Explorar', url: 'mapa-del-quindio.html' },
+    { label: 'Planes', url: 'planes-turisticos.html' },
     { label: 'Alojamientos', url: 'alojamientos.html' },
     { label: 'Qué hacer', url: 'sitios-turisticos.html' },
     { label: 'Transporte', url: 'empresas-de-transporte.html' },
@@ -66,7 +66,7 @@
   const searchHTML = (idSuffix) => `
     <div class="site-search site-search--${idSuffix}" role="search">
       <input type="search" id="mtq-search${idSuffix}" class="site-search-input"
-        placeholder="🔍 Buscar hoteles, atractivos, municipios..."
+        placeholder="Buscar planes, hoteles, atractivos, municipios..."
         autocomplete="off" spellcheck="false"
         aria-label="Buscar en el Mapa Turístico del Quindío"
         aria-expanded="false" aria-controls="mtq-search-results${idSuffix}">
@@ -97,7 +97,8 @@
       ${renderDrawerMenu()}
     </div>
     <style>
-      .site-search{position:relative;flex:1;max-width:420px;min-width:160px;margin:0 16px}
+      .site-search{position:relative;flex:1 1 260px;max-width:460px;min-width:160px;margin:0 8px}
+      .site-search--hero{flex:none;max-width:560px;width:100%;min-width:0;margin:0 0 16px}
       .site-search-input{width:100%;padding:11px 18px;border-radius:999px;border:1.5px solid rgba(5,150,105,.25);
         background:rgba(240,253,244,.9);font-size:.92rem;font-family:'Inter',sans-serif;color:#064e3b;outline:none;
         transition:border-color .25s,box-shadow .25s,background .25s}
@@ -118,64 +119,189 @@
       .ss-tag{display:inline-block;font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.6px;
         color:#047857;background:#d1fae5;border-radius:999px;padding:2px 8px;margin-right:6px}
       @media (max-width:900px){
-        .site-search{margin:0 8px;max-width:none}
+        .site-search{margin:0 4px;max-width:360px}
         .site-search-input{padding:9px 14px;font-size:.85rem}
       }
-      @media (max-width:600px){
-        .header-top{flex-wrap:wrap}
-        .site-search{order:3;flex-basis:100%;max-width:none;margin:0 0 10px}
+      @media (max-width:768px){
+        .header-top{flex-wrap:wrap;row-gap:8px}
+        .site-search{order:4;flex:1 1 100%;max-width:none;margin:0}
       }
     </style>`;
 
   document.body.insertAdjacentHTML('afterbegin', html);
-  document.body.style.paddingTop = 'var(--nav-h, 132px)';
 
-  // Bottom bar sticky mobile: Buscar · WhatsApp · Mapa
-  const salesWa = (window.MTQ_VENTAS_WHATSAPP || '').replace(/\D/g, '');
-  const waHref = salesWa
-    ? 'https://wa.me/' + salesWa + '?text=' + encodeURIComponent('Hola, quiero información sobre el Quindío y el Mapa Turístico.')
-    : `${p}alojamientos.html`;
+  // Mantener --nav-h sincronizado con la altura real del header (responsive, fuentes, etc.)
+  const headerEl = document.querySelector('.site-header');
+  function syncHeaderHeight() {
+    if (!headerEl) return;
+    const h = Math.ceil(headerEl.getBoundingClientRect().height);
+    if (h > 0) document.documentElement.style.setProperty('--nav-h', h + 'px');
+  }
+  syncHeaderHeight();
+  window.addEventListener('resize', syncHeaderHeight);
+  window.addEventListener('load', syncHeaderHeight);
+  document.addEventListener('DOMContentLoaded', syncHeaderHeight);
+  if (window.ResizeObserver) {
+    try { new ResizeObserver(syncHeaderHeight).observe(headerEl); } catch (e) {}
+  }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(syncHeaderHeight).catch(() => {});
+  }
+
+  // ============================================
+  // BARRA INFERIOR MÓVIL CONTEXTUAL (máx. 2 acciones)
+  // ============================================
+  const SALES_WA_FALLBACK = '573174426044';
+  const currentPath = window.location.pathname || '/';
+  const isPlanesPage = /planes-turisticos(?:\.html)?\/?$/i.test(currentPath);
+  const isPlanDetail = /\/planes\/[^/]+\.html$/i.test(currentPath);
+  const isDetailPage = /\/negocios\/[^/]+\.html$/i.test(currentPath) || /\/pauta\.html$/i.test(currentPath) || isPlanDetail;
+
+  function salesWaHref(message) {
+    const number = String(window.MTQ_VENTAS_WHATSAPP || SALES_WA_FALLBACK).replace(/\D/g, '');
+    return 'https://wa.me/' + number + '?text=' + encodeURIComponent(message);
+  }
+
+  function buildBottomBarCfg() {
+    if (isRoot) {
+      return {
+        primary: {
+          href: '#planear-viaje', label: 'Planear viaje', icon: '\uD83E\uDDED', cls: '',
+          attrs: 'data-track="cta_click" data-cta="planear_viaje" data-source="bottom_bar"'
+        },
+        secondary: {
+          href: salesWaHref('Hola, quiero planear mi viaje al Quindío y recibir orientación.'),
+          label: 'WhatsApp', icon: '\uD83D\uDCAC', cls: 'bb-wa',
+          attrs: 'target="_blank" rel="noopener noreferrer" data-cta="bottom_bar_whatsapp" data-source="bottom_bar" data-bb-sales="1"'
+        }
+      };
+    }
+    if (isPlanesPage) {
+      return {
+        primary: {
+          href: '#pt-panel', label: 'Cotizar plan', icon: '\uD83E\uDDED', cls: '',
+          attrs: 'data-track="cta_click" data-cta="cotizar_plan" data-source="bottom_bar"'
+        },
+        secondary: {
+          href: salesWaHref('Hola, quiero cotizar un plan turístico por el Quindío.'),
+          label: 'WhatsApp', icon: '\uD83D\uDCAC', cls: 'bb-wa',
+          attrs: 'target="_blank" rel="noopener noreferrer" data-cta="bottom_bar_whatsapp" data-source="bottom_bar" data-bb-sales="1"'
+        }
+      };
+    }
+    if (isDetailPage) {
+      const pageName = (document.title.split('|')[0] || 'este servicio').replace(/\s+/g, ' ').trim().slice(0, 70);
+      return {
+        primary: {
+          href: salesWaHref('Hola, quiero información sobre ' + pageName + ' en el Quindío. Página: ' + currentPath),
+          label: isPlanDetail ? 'Cotizar plan' : 'Consultar disponibilidad', icon: '\uD83D\uDCAC', cls: 'bb-wa',
+          attrs: 'target="_blank" rel="noopener noreferrer" data-cta="detalle_consultar_whatsapp" data-source="bottom_bar" data-bb-detail="1"'
+        },
+        secondary: {
+          href: p + 'planes-turisticos.html', label: 'Ver planes', icon: '\uD83E\uDDED', cls: '',
+          attrs: 'data-track="cta_click" data-cta="ver_planes_desde_ficha" data-source="bottom_bar"'
+        }
+      };
+    }
+    return {
+      primary: {
+        href: salesWaHref('Hola, quiero cotizar un viaje al Quindío. Página: ' + currentPath),
+        label: 'Cotizar viaje', icon: '\uD83D\uDCAC', cls: 'bb-wa',
+        attrs: 'target="_blank" rel="noopener noreferrer" data-cta="bottom_bar_cotizar" data-source="bottom_bar" data-bb-sales="1"'
+      },
+      secondary: {
+        href: p + 'index.html#planear-viaje', label: 'Planear viaje', icon: '\uD83E\uDDED', cls: '',
+        attrs: 'data-track="cta_click" data-cta="planear_viaje" data-source="bottom_bar"'
+      }
+    };
+  }
+
+  const bbCfg = buildBottomBarCfg();
   const bottomBar = `
     <nav class="bottom-bar" aria-label="Acciones rápidas">
-      <button type="button" id="bb-search" aria-label="Buscar">
-        <span class="bb-ico" aria-hidden="true">🔍</span>
-        <span>Buscar</span>
-      </button>
-      <a class="bb-wa" href="${waHref}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-        <span class="bb-ico" aria-hidden="true">💬</span>
-        <span>WhatsApp</span>
+      <a class="bb-primary ${bbCfg.primary.cls}" id="bb-primary" href="${bbCfg.primary.href}" ${bbCfg.primary.attrs}>
+        <span class="bb-ico" aria-hidden="true">${bbCfg.primary.icon}</span>
+        <span class="bb-label">${bbCfg.primary.label}</span>
       </a>
-      <a href="${p}index.html#mapa" aria-label="Mapa">
-        <span class="bb-ico" aria-hidden="true">🗺️</span>
-        <span>Mapa</span>
+      <a class="bb-secondary ${bbCfg.secondary.cls}" id="bb-secondary" href="${bbCfg.secondary.href}" ${bbCfg.secondary.attrs}>
+        <span class="bb-ico" aria-hidden="true">${bbCfg.secondary.icon}</span>
+        <span class="bb-label">${bbCfg.secondary.label}</span>
       </a>
     </nav>`;
   document.body.insertAdjacentHTML('beforeend', bottomBar);
 
-  document.getElementById('bb-search')?.addEventListener('click', () => {
-    const input = document.getElementById('mtq-search-hero') || document.getElementById('mtq-search');
-    if (input) {
-      input.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      input.focus({ preventScroll: true });
-    }
-  });
+  function refreshSalesWa() {
+    const number = String(window.MTQ_VENTAS_WHATSAPP || SALES_WA_FALLBACK).replace(/\D/g, '');
+    document.querySelectorAll('[data-bb-sales="1"]').forEach(link => {
+      try {
+        const url = new URL(link.href, window.location.href);
+        if (url.hostname.includes('wa.me')) {
+          url.pathname = '/' + number;
+          link.href = url.toString();
+        }
+      } catch (e) {}
+    });
+  }
 
-  // Cargar config de ventas para el WA del bottom bar (si está después)
+  // Cargar config de ventas si no está disponible; luego refrescar enlaces de ventas
   if (!window.MTQ_VENTAS_WHATSAPP) {
     const vac = document.createElement('script');
     vac.src = p + 'assets/js/ventas-config.js';
     vac.defer = true;
-    vac.onload = () => {
-      const n = (window.MTQ_VENTAS_WHATSAPP || '').replace(/\D/g, '');
-      const link = document.querySelector('.bottom-bar .bb-wa');
-      if (n && link) {
-        link.href = 'https://wa.me/' + n + '?text=' + encodeURIComponent('Hola, quiero información sobre el Quindío y el Mapa Turístico.');
-      }
-    };
+    vac.onload = refreshSalesWa;
     document.body.appendChild(vac);
+  } else {
+    refreshSalesWa();
   }
 
-  // ── Botones subir / bajar (exploración por secciones) ──
+  // Fichas y páginas de negocio: añadir mensaje contextual a los WhatsApp existentes
+  function enhanceListingWhatsApp() {
+    const hasSlug = !!(document.body && document.body.dataset.negocioSlug);
+    const isPauta = /\/pauta\.html$/i.test(currentPath);
+    if (!hasSlug && !isPauta && !isPlanDetail) return;
+
+    const h1 = document.querySelector('h1');
+    const listingName = String((h1 && h1.textContent) || document.title.split('|')[0] || 'este servicio')
+      .replace(/\s+/g, ' ').trim().slice(0, 80) || 'este servicio';
+    const listingId = (document.body && document.body.dataset.negocioSlug) || new URLSearchParams(window.location.search).get('id') || '';
+    const pageLinks = Array.from(document.querySelectorAll('a[href*="wa.me/"]')).filter(a => !a.closest('.bottom-bar'));
+
+    pageLinks.forEach(link => {
+      try {
+        const url = new URL(link.href, window.location.href);
+        if (!url.searchParams.get('text')) {
+          url.searchParams.set('text', 'Hola, vi ' + listingName + ' en el Mapa Turístico del Quindío y quiero información para mi viaje. Página: ' + currentPath);
+          link.href = url.toString();
+        }
+      } catch (e) {}
+      if (!link.dataset.cta) {
+        link.dataset.cta = 'ficha_whatsapp';
+        link.dataset.source = 'ficha';
+        link.dataset.listingId = listingId;
+      }
+    });
+
+    const primary = document.getElementById('bb-primary');
+    if (primary && pageLinks.length) {
+      const target = pageLinks[0];
+      primary.href = target.href;
+      primary.target = '_blank';
+      primary.rel = 'noopener noreferrer';
+      primary.dataset.cta = 'detalle_consultar_whatsapp';
+      primary.dataset.source = 'bottom_bar';
+      primary.dataset.listingId = listingId;
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', enhanceListingWhatsApp);
+  } else {
+    enhanceListingWhatsApp();
+  }
+  window.addEventListener('load', enhanceListingWhatsApp);
+  [350, 1000, 2200].forEach(ms => setTimeout(enhanceListingWhatsApp, ms));
+
+  // Botones subir / bajar (exploración por secciones)
   const scrollNav = document.createElement('div');
   scrollNav.className = 'scroll-nav';
   scrollNav.setAttribute('aria-label', 'Navegar por la página');
@@ -220,6 +346,7 @@
 
   function updateScrollNav() {
     if (!btnUp || !btnDown) return;
+    scrollNav.classList.toggle('is-visible', window.scrollY > 320);
     const sections = getSections();
     if (sections.length < 2) {
       btnUp.hidden = false;
@@ -330,6 +457,25 @@ const script = document.createElement('script'); script.src = p + 'assets/js/don
 
     let active = -1;
     let current = [];
+    let searchTrackTimer = null;
+    let lastTrackedQuery = '';
+
+    function trackSearch(q, results) {
+      if (!q || q.length < 2) return;
+      clearTimeout(searchTrackTimer);
+      searchTrackTimer = setTimeout(function() {
+        if (q === lastTrackedQuery) return;
+        lastTrackedQuery = q;
+        if (window.Analytics && typeof window.Analytics.track === 'function') {
+          window.Analytics.track('search_performed', {
+            query: q,
+            results_count: results.length,
+            has_results: results.length > 0,
+            page_path: window.location.pathname
+          });
+        }
+      }, 600);
+    }
 
     function score(item, q) {
       const n = normalize(item.n);
@@ -351,8 +497,10 @@ const script = document.createElement('script'); script.src = p + 'assets/js/don
         .slice(0, 8)
         .map((r) => r.it);
 
+      trackSearch(q, current);
       if (!current.length) {
-        box.innerHTML = '<div class="ss-empty">Sin resultados para "' + q.replace(/</g, '&lt;') + '"</div>';
+        const helpUrl = salesWaHref('Hola, busco "' + q + '" en el Quind\u00edo y no lo encontr\u00e9 en el buscador. \u00bfMe ayudan?');
+        box.innerHTML = '<div class="ss-empty">No encontramos "' + q.replace(/</g, '&lt;') + '". <a href="' + helpUrl + '" target="_blank" rel="noopener" data-track="cta_click" data-cta="search_no_results_whatsapp" data-source="buscador" style="color:#047857;font-weight:700">P\u00eddelo por WhatsApp</a></div>';
       } else {
         box.innerHTML = current.map((it, i) => {
           const meta = [TAGS[it.t] || '', it.c && it.c !== it.n ? it.c : '', it.m || ''].filter(Boolean).join(' · ');
@@ -382,6 +530,20 @@ const script = document.createElement('script'); script.src = p + 'assets/js/don
       const el = box.querySelector('.ss-item.is-active');
       if (el) el.scrollIntoView({ block: 'nearest' });
     }
+
+    box.addEventListener('click', (e) => {
+      const el = e.target.closest ? e.target.closest('.ss-item') : null;
+      if (!el) return;
+      const it = current[Number(el.dataset.i)];
+      if (it && window.Analytics && typeof window.Analytics.track === 'function') {
+        window.Analytics.track('search_result_click', {
+          query: normalize(input.value.trim()),
+          target: it.n,
+          url: it.u,
+          type: it.t
+        });
+      }
+    });
 
     input.addEventListener('input', () => { active = -1; render(normalize(input.value.trim())); });
 

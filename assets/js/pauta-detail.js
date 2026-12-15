@@ -5,10 +5,23 @@
     if(!pauta){document.getElementById('pauta-root').innerHTML='<p style="color:#dc2626;font-weight:700">Pauta no encontrada.</p>';return}
     document.title = pauta.nombre + ' | ' + (pauta.tipo || 'Servicio') + ' Quindío';
     document.getElementById('pauta-title').textContent = pauta.nombre;
-    document.getElementById('pauta-subtitle').textContent = pauta.desc || '';
-    document.getElementById('pauta-meta').innerHTML = `<div><strong>${pauta.tipo||''}</strong></div><div>${pauta.municipio||''}</div><div>${pauta.precio? '💰 '+pauta.precio : ''}</div>`;
-    const waLink = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(pauta) : `https://wa.me/${pauta.whatsapp}`;
-    document.getElementById('pauta-whatsapp').href = waLink;
+    document.getElementById('pauta-subtitle').textContent = pauta.desc || pauta.descripcion || '';
+    document.getElementById('pauta-meta').innerHTML = `<div><strong>${pauta.tipo||''}</strong></div><div>${pauta.municipio||''}</div><div>${pauta.precio ? 'Precio: '+pauta.precio : 'Precio a consultar'}</div>`;
+    const waEl = document.getElementById('pauta-whatsapp');
+    const waLink = (window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(pauta, { origin: 'ficha_pauta', pageId: 'pauta_' + pauta.id }) : `https://wa.me/${pauta.whatsapp}`;
+    waEl.href = waLink;
+    waEl.dataset.cta = 'ficha_reservar_whatsapp';
+    waEl.dataset.source = 'ficha';
+    waEl.dataset.listingId = pauta.id || '';
+    const descEl = document.getElementById('pauta-description');
+    if (descEl) descEl.textContent = pauta.descripcionLong || pauta.descripcion || pauta.desc || '';
+    const servEl = document.getElementById('pauta-services');
+    if (servEl) {
+      const servicios = Array.isArray(pauta.servicios) ? pauta.servicios : [];
+      servEl.innerHTML = servicios.length
+        ? servicios.map(x => `<span style="padding:10px 12px;background:#f0fdf4;border-radius:12px;font-weight:600;">${x}</span>`).join('')
+        : '<span>Servicios y disponibilidad por confirmar por WhatsApp.</span>';
+    }
     document.getElementById('pauta-map-link').href = pauta.maps || '#';
     document.getElementById('pauta-video-frame').src = pauta.video || '';
     if(pauta.video){document.getElementById('pauta-video').style.display='block'}

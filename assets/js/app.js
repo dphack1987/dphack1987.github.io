@@ -3,40 +3,6 @@
    ============================================================ */
 
 (function() {
-  // ------------------------------
-  // TOASTS DE ESCASEZ Y URGENCIA
-  // ------------------------------
-  const urgencyMessages = [
-    { icon: "🔥", text: "3 personas están viendo este hospedaje ahora" },
-    { icon: "⚡", text: "¡Pasadía reservado hace 20 min por un turista!" },
-    { icon: "⭐", text: "¡Reserva confirmada hace 15 minutos!" },
-    { icon: "📞", text: "¡2 solicitudes de cotización en los últimos 30 minutos!" },
-    { icon: "🎉", text: "¡5 turistas visitaron este negocio hoy!" }
-  ];
-
-  function showRandomToast() {
-    const container = document.getElementById('toast-container');
-    if (!container) return;
-
-    const msg = urgencyMessages[Math.floor(Math.random() * urgencyMessages.length)];
-    const toast = document.createElement('div');
-    toast.className = 'toast';
-    toast.innerHTML = `<span class="icon">${msg.icon}</span><span>${msg.text}</span>`;
-    container.appendChild(toast);
-
-    setTimeout(() => {
-      toast.remove();
-    }, 4000);
-  }
-
-  // Mostrar toasts aleatorios cada 8-15 segundos
-  setTimeout(() => showRandomToast(), 3000);
-  setInterval(() => {
-    if (Math.random() > 0.4) showRandomToast();
-  }, 8000 + Math.random() * 7000);
-
-
-  // ------------------------------
   // LOCALSTORAGE: PERSISTENCIA GLOBAL
   // ------------------------------
   const Storage = {
@@ -342,13 +308,13 @@
 
     const leafletCSS = document.createElement('link');
     leafletCSS.rel = 'stylesheet';
-    leafletCSS.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+    leafletCSS.href = '/assets/vendor/leaflet/leaflet.css';
     leafletCSS.media = 'print';
     leafletCSS.onload = () => leafletCSS.media = 'all';
     document.head.appendChild(leafletCSS);
 
     const leafletJS = document.createElement('script');
-    leafletJS.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+    leafletJS.src = '/assets/vendor/leaflet/leaflet.js';
     leafletJS.async = true;
     leafletJS.onload = () => {
       if (!prefersReducedMotion) {
@@ -668,14 +634,6 @@
   // INICIALIZACIÓN DE TODO
   // ------------------------------
   document.addEventListener('DOMContentLoaded', () => {
-    // Crear contenedor de toasts
-    if (!document.getElementById('toast-container')) {
-      const container = document.createElement('div');
-      container.id = 'toast-container';
-      container.className = 'toast-container';
-      document.body.appendChild(container);
-    }
-
     initQrShare();
     initCotizador();
     initTransporte();

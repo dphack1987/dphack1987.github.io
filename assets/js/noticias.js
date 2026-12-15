@@ -33,7 +33,7 @@
         .sort(function(a, b) {
           return String(b.datePublished || b.fecha || '').localeCompare(String(a.datePublished || a.fecha || ''));
         })
-        .slice(0, 6);
+        .slice(0, 3);
 
       if (!list.length) {
         grid.innerHTML = '<p class="sec-sub">Pronto publicaremos novedades del Quindío.</p>';

@@ -1,6 +1,8 @@
 (function(){
   async function loadCategory(category){
-    const paths = [`/data/classified/${category}.json`, `/data/${category}.json`];
+    const paths = category === 'aliados'
+      ? ['/data/aliados.json']
+      : [`/data/classified/${category}.json`, `/data/${category}.json`];
     for(const path of paths){
       try{
         const res = await fetch(path);

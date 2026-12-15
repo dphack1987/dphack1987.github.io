@@ -34,7 +34,7 @@
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/design-system.css">
   <link rel="stylesheet" href="/assets/css/evolution.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/quicklink/2.3.0/quicklink.umd.js"></script>
+  <script src="/assets/vendor/quicklink/quicklink.umd.js"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,28 +161,29 @@
     <div class="hero-decor"></div>
     <div class="hero-inner">
       <div class="hero-text">
-        <span class="ds-eyebrow ds-eyebrow--light">🌿 Guía oficial 2026 · Eje Cafetero</span>
-        <h1 class="hero-title">Todo el Quindío<br><em>a tu alcance</em></h1>
-        <p class="hero-desc">Mapas interactivos, 70+ negocios con reserva directa por WhatsApp y cero comisiones. Alojamientos, atractivos, gastronomía y transporte en un solo lugar.</p>
+        <span class="ds-eyebrow ds-eyebrow--light">Guía de viaje 2026 · Eje Cafetero</span>
+        <h1 class="hero-title">Planifica tu viaje<br><em>al Quindío</em></h1>
+        <p class="hero-desc">Alojamiento, planes, atractivos y transporte con precios claros y contacto directo por WhatsApp. Sin comisiones ni intermediarios.</p>
         <div class="site-search site-search--hero" role="search">
           <input type="search" id="mtq-search-hero" class="site-search-input"
-            placeholder="🔍 Buscar hoteles, atractivos, municipios..."
+            placeholder="Buscar planes, hoteles o destinos..."
             autocomplete="off" spellcheck="false"
             aria-label="Buscar en el Mapa Turístico del Quindío"
             aria-expanded="false" aria-controls="mtq-search-results-hero">
           <div class="site-search-results" id="mtq-search-results-hero" role="listbox" hidden></div>
         </div>
-        <div class="hero-chips" role="list" aria-label="Atajos por categoría">
-          <a href="/alojamientos.html" class="hero-chip" role="listitem">🏨 Hoteles</a>
-          <a href="/finca-para-alquilar-quindio.html" class="hero-chip" role="listitem">🏡 Fincas</a>
-          <a href="/sitios-turisticos.html" class="hero-chip" role="listitem">⛰️ Atractivos</a>
-          <a href="/empresas-de-transporte.html" class="hero-chip" role="listitem">🚕 Transporte</a>
-          <a href="/quindio-comercial.html" class="hero-chip" role="listitem">🍽️ Gastronomía</a>
-          <a href="/planes-turisticos.html" class="hero-chip" role="listitem">☕ Planes</a>
+        <p class="hero-chips-label">¿Qué quieres hacer?</p>
+        <div class="hero-chips" role="list" aria-label="Atajos por intención de viaje">
+          <a href="/planes-turisticos.html" class="hero-chip" role="listitem" data-track="intent_click" data-intent="planes" data-source="hero">Planes y tours</a>
+          <a href="/alojamientos.html" class="hero-chip" role="listitem" data-track="intent_click" data-intent="alojamiento" data-source="hero">Hoteles y fincas</a>
+          <a href="/sitios-turisticos.html" class="hero-chip" role="listitem" data-track="intent_click" data-intent="que_hacer" data-source="hero">Qué hacer</a>
+          <a href="/empresas-de-transporte.html" class="hero-chip" role="listitem" data-track="intent_click" data-intent="transporte" data-source="hero">Transporte</a>
+          <a href="/quindio-comercial.html" class="hero-chip" role="listitem" data-track="intent_click" data-intent="gastronomia" data-source="hero">Gastronomía</a>
+          <a href="#mapa" class="hero-chip" role="listitem" data-track="intent_click" data-intent="mapa" data-source="hero">Mapa</a>
         </div>
         <div class="hero-btns">
-          <a href="#mapa" class="btn-hero">🗺️ Explorar el mapa</a>
-          <a href="/alojamientos.html" class="btn-hero-outline">🏨 Reservar hospedaje</a>
+          <a href="#planear-viaje" class="btn-hero" data-track="cta_click" data-cta="planear_viaje" data-source="hero">Planear mi viaje</a>
+          <a href="/alojamientos.html" class="btn-hero-outline" data-track="cta_click" data-cta="reservar_hospedaje" data-source="hero">Reservar hospedaje</a>
         </div>
       </div>
       <div class="hero-img-wrap">
@@ -218,7 +219,7 @@
       </div>
       <div class="top-pautas-foot">
         <a href="/anunciate.html" class="btn-pautas" style="padding:12px 28px;font-size:0.95rem">📢 Aparece aquí · Anúnciate</a>
-        <a href="/sitios-turisticos.html" class="top-pautas-all">Ver todos los servicios →</a>
+        <a href="#explorar" class="top-pautas-all">Explorar todas las categorías</a>
       </div>
     </div>
   </section>
@@ -230,6 +231,145 @@
       <div class="trust-item"><span class="trust-ico">🏛️</span><div><strong>13 municipios</strong><small>Cobertura total del Quindío</small></div></div>
       <div class="trust-item"><span class="trust-ico">🤝</span><div><strong>70+ negocios directos</strong><small>Sin comisiones ni intermediarios</small></div></div>
       <div class="trust-item"><span class="trust-ico">💬</span><div><strong>Reserva por WhatsApp</strong><small>Respuesta rápida y confirmada</small></div></div>
+    </div>
+  </section>
+
+<!-- 4. Planear viaje: itinerario + planes -->
+  <section class="ds-section ds-section--soft" id="planear-viaje">
+    <div class="ds-container ds-container--narrow">
+      <div class="ds-head">
+        <span class="ds-eyebrow">🤖 Personaliza tu experiencia</span>
+        <h2 class="ds-title ds-title--center">Arma tu <em>itinerario ideal</em></h2>
+        <p class="ds-lead ds-lead--center">Elige qué te gusta y te mostramos alojamientos, planes y experiencias con contacto directo por WhatsApp.</p>
+      </div>
+      <div class="ds-panel">
+        <div id="preferencias-container" class="ds-filter-grid">
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="cafe" data-track="itinerary_preference" data-intent="cafe" data-source="planear_viaje">Café</button>
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="aventura" data-track="itinerary_preference" data-intent="aventura" data-source="planear_viaje">Aventura</button>
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="mascotas" data-track="itinerary_preference" data-intent="mascotas" data-source="planear_viaje">Mascotas</button>
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="gastronomia" data-track="itinerary_preference" data-intent="gastronomia" data-source="planear_viaje">Gastronomía</button>
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="relax" data-track="itinerary_preference" data-intent="relax" data-source="planear_viaje">Relax</button>
+          <button type="button" class="filtro-btn ds-filter-chip" data-filter="familia" data-track="itinerary_preference" data-intent="familia" data-source="planear_viaje">Familia</button>
+        </div>
+        <div class="ds-btn-row ds-mt-5">
+          <button type="button" id="generar-itinerario-btn" data-track="cta_click" data-cta="generar_itinerario" data-source="planear_viaje" class="ds-btn ds-btn--primary" style="flex:2">Ver mi itinerario ideal</button>
+          <button type="button" id="limpiar-filtros-btn" class="ds-btn ds-btn--ghost" style="flex:1">Limpiar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="ds-section" style="padding: 8px 0 36px">
+    <div class="ds-container">
+      <div class="ds-panel ds-panel--soft">
+        <span class="ds-chip ds-mb-0">Quindío Travel</span>
+        <h2 class="ds-title" style="font-size:clamp(1.3rem,2.2vw,1.75rem);margin-top:12px">Planes y traslados privados por el Quindío</h2>
+        <p class="ds-lead" style="font-size:1rem;margin-bottom:16px">Cotiza traslados privados, taxis y recorridos por municipios y atractivos. Calcula una tarifa estimada y confirma por WhatsApp.</p>
+        <div class="ds-btn-row">
+          <a href="/planes-turisticos.html" class="ds-btn ds-btn--primary" data-track="cta_click" data-cta="ver_planes" data-source="home_planes">Ver planes y cotizar</a>
+          <a href="/empresas-de-transporte.html" class="ds-btn ds-btn--ghost" data-track="cta_click" data-cta="ir_transporte" data-source="home_planes">Ir a transporte</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="pautas-section" id="explorar" style="background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);">
+    <div class="pautas-section-inner">
+      <div class="sec-head">
+        <div class="sec-chip">Explora</div>
+        <h2 class="sec-h2">Explora por tipo de experiencia</h2>
+        <p class="sec-sub">Elige una categoría o usa el itinerario para ver opciones recomendadas con contacto directo</p>
+      </div>
+      <div id="negocios-filtrados-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 0;"></div>
+      <div class="ds-grid ds-grid--cards ds-mt-6">
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--cafe">☕</div>
+          <div class="ds-card__body">
+            <h3>Cultura Cafetera</h3>
+            <p>Tours de café, fincas y el Paisaje Cultural Cafetero, Patrimonio de la Humanidad.</p>
+            <a href="/cultura-cafetera-quindio.html" class="ds-card__link">Explorar →</a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--aventura">🎢</div>
+          <div class="ds-card__body">
+            <h3>Parques y Aventura</h3>
+            <p>Parques temáticos, canopy, rafting y actividades extremas para toda la familia.</p>
+            <a href="/parques-aventura-quindio.html" class="ds-card__link">Explorar →</a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--guia">🧭</div>
+          <div class="ds-card__body">
+            <h3>Guía de Turismo</h3>
+            <p>Cómo llegar, transporte, itinerarios y consejos prácticos para tu viaje.</p>
+            <a href="/guia-turismo-quindio.html" class="ds-card__link">Explorar →</a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--finca">🏠</div>
+          <div class="ds-card__body">
+            <h3>Alquiler de Fincas</h3>
+            <p>Disfruta de la naturaleza en fincas cafeteras y campestres con reserva directa.</p>
+            <a href="/alquiler-finca-hoteles.html" class="ds-card__link">Ver fincas →</a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--gastro">🍽️</div>
+          <div class="ds-card__body">
+            <h3>Gastronomía Típica</h3>
+            <p>Sabores auténticos del Quindío en los mejores restaurantes del Eje Cafetero.</p>
+            <a href="/quindio-comercial.html" class="ds-card__link">Ver restaurantes →</a>
+          </div>
+        </div>
+        <div class="ds-card">
+          <div class="ds-card__media ds-card__media--agencia">🎒</div>
+          <div class="ds-card__body">
+            <h3>Agencias Turísticas</h3>
+            <p>Tours, planes y experiencias organizadas para ti, con contacto directo.</p>
+            <a href="/agencias-operadoras-turisticas.html" class="ds-card__link">Ver agencias →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Reserva directa: QR + destacados -->
+  <section class="direct-section" id="reserva-directa" aria-label="Reserva directa y anunciantes">
+    <div class="direct-inner">
+      <aside class="direct-qr">
+        <span class="sec-chip">Móvil</span>
+        <h2 class="direct-qr-title">Lleva el mapa<br>en tu bolsillo</h2>
+        <div class="direct-qr-frame">
+          <img src="/assets/images/qr-mapa-turistico-elegante.png"
+            alt="QR para entrar al Mapa Turístico del Quindío"
+            width="180" height="180" loading="lazy">
+        </div>
+        <p class="direct-qr-hint">Escanea y abre la guía en segundos</p>
+        <button id="share-qr-btn" type="button" class="direct-qr-btn">
+          📱 Generar QR para compartir
+        </button>
+        <ul class="direct-perks">
+          <li>✅ Sin comisiones</li>
+          <li>💬 WhatsApp directo</li>
+          <li>🗺️ 13 municipios</li>
+        </ul>
+      </aside>
+
+      <div class="direct-main">
+        <div class="direct-head">
+          <div>
+            <span class="sec-chip">Reserva ahora</span>
+            <h2 class="sec-h2" style="margin:8px 0 6px">Principales del Quindío</h2>
+            <p class="sec-sub" style="margin:0">Top promocionados · Contacto directo sin intermediarios · WhatsApp al negocio</p>
+          </div>
+          <a href="/alojamientos.html" class="direct-all">Ver todos →</a>
+        </div>
+        <div class="pautas-grid direct-grid" id="pautas-container"></div>
+        <div class="direct-foot">
+          <a href="/anunciate.html" class="btn-pautas">📢 ¿Quieres aparecer aquí? Anúnciate</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -379,241 +519,6 @@
     </div>
   </section>
 
-  <!-- Itinerario (contenido secundario) -->
-  <section class="ds-section ds-section--soft">
-    <div class="ds-container ds-container--narrow">
-      <div class="ds-head">
-        <span class="ds-eyebrow">🤖 Personaliza tu experiencia</span>
-        <h2 class="ds-title ds-title--center">Crea tu <em>itinerario ideal</em></h2>
-        <p class="ds-lead ds-lead--center">Selecciona tus preferencias y filtra los negocios que se ajusten a tu estilo de viaje.</p>
-      </div>
-      <div class="ds-panel">
-        <div id="preferencias-container" class="ds-filter-grid">
-          <button class="filtro-btn ds-filter-chip" data-filter="cafe">☕ Café</button>
-          <button class="filtro-btn ds-filter-chip" data-filter="aventura">🧗 Aventura</button>
-          <button class="filtro-btn ds-filter-chip" data-filter="mascotas">🐶 Mascotas</button>
-          <button class="filtro-btn ds-filter-chip" data-filter="gastronomia">🍽️ Gastronomía</button>
-          <button class="filtro-btn ds-filter-chip" data-filter="relax">🧘 Relax</button>
-          <button class="filtro-btn ds-filter-chip" data-filter="familia">👨‍👩‍👧‍👦 Familia</button>
-        </div>
-        <div class="ds-btn-row ds-mt-5">
-          <button id="generar-itinerario-btn" class="ds-btn ds-btn--primary" style="flex:2">✨ Generar mi itinerario ideal</button>
-          <button id="limpiar-filtros-btn" class="ds-btn ds-btn--ghost" style="flex:1">Limpiar</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="ds-section" style="padding-bottom:0">
-    <div class="ds-container">
-      <div class="ds-panel ds-panel--soft">
-        <span class="ds-chip ds-mb-0">🧭 Quindío Travel</span>
-        <h2 class="ds-title" style="font-size:clamp(1.3rem,2.2vw,1.75rem);margin-top:12px">Nuevos planes turísticos para explorar el Quindío</h2>
-        <p class="ds-lead" style="font-size:1rem;margin-bottom:16px">Promocionamos propuestas de transporte especial y taxi para recorrer municipios, atractivos y rutas de forma cómoda y segura.</p>
-        <div class="ds-btn-row">
-          <a href="/planes-turisticos.html" class="ds-btn ds-btn--primary">Ver planes turísticos</a>
-          <a href="/empresas-de-transporte.html" class="ds-btn ds-btn--ghost">Ir a transporte</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cat-section">
-    <div class="cat-section-inner">
-      <div class="sec-head">
-        <div class="sec-chip">Reserva fácil</div>
-        <h2 class="sec-h2">Reserva directo por WhatsApp</h2>
-        <p class="sec-sub">Elige tu hospedaje y contacta al operador sin intermediarios. Precios claros, disponibilidad real y respuesta rápida.</p>
-      </div>
-      <div class="ds-center">
-        <span class="ds-eyebrow ds-eyebrow--gold">Guía rápida para tu viaje</span>
-        <div class="ds-btn-row ds-btn-row--center ds-mt-4">
-          <a href="/alojamientos.html" class="ds-btn ds-btn--ghost">🏨 Buscar alojamiento</a>
-          <a href="/empresas-de-transporte.html" class="ds-btn ds-btn--ghost">🚍 Solicitar transporte</a>
-          <a href="/municipios-del-quindio.html" class="ds-btn ds-btn--ghost">🗺️ Ver municipios</a>
-          <a href="/sitios-turisticos.html" class="ds-btn ds-btn--ghost">🎡 Ver atractivos</a>
-        </div>
-      </div>
-      <div class="cat-grid">
-        <a href="/#mapa" target="_blank" rel="noopener" class="cat-card"><span class="cat-icon">🗺️</span><h4>Mapa Quindío</h4><span>Interactivo</span></a>
-        <a href="/#mapa" target="_blank" rel="noopener" class="cat-card"><span class="cat-icon">🗺️</span><h4>Mapa Circasia</h4><span>Interactivo</span></a>
-        <a href="/#mapa" target="_blank" rel="noopener" class="cat-card"><span class="cat-icon">🗺️</span><h4>Mapa Calarcá</h4><span>Interactivo</span></a>
-        <a href="https://www.salentoalamano.com" target="_blank" rel="noopener" class="cat-card"><span class="cat-icon">🗺️</span><h4>Salento a Mano</h4><span>Interactivo</span></a>
-        <a href="/municipios-del-quindio.html" class="cat-card"><span class="cat-icon">🏠</span><h4>Municipios</h4><span>Conócelos</span></a>
-        <a href="/sitios-turisticos.html" class="cat-card"><span class="cat-icon">🎡</span><h4>Sitios Turísticos</h4><span>Descubre</span></a>
-        <a href="/alojamientos.html" class="btn-hero">🏨 Reservar hospedaje</a>
-        </div>
-    </div>
-  </section>
-
-  <section class="pautas-section" style="background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);">
-    <div class="pautas-section-inner">
-      <div class="sec-head">
-        <div class="sec-chip">Explora</div>
-        <h2 class="sec-h2">Descubre lo mejor del Quindío</h2>
-        <p class="sec-sub">Todo lo que necesitas para tu viaje en un solo lugar</p>
-      </div>
-      <div id="negocios-filtrados-container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 32px;"></div>
-      <div class="ds-grid ds-grid--cards ds-mt-6">
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--cafe">☕</div>
-          <div class="ds-card__body">
-            <h3>Cultura Cafetera</h3>
-            <p>Tours de café, fincas y el Paisaje Cultural Cafetero, Patrimonio de la Humanidad.</p>
-            <a href="/cultura-cafetera-quindio.html" class="ds-card__link">Explorar →</a>
-          </div>
-        </div>
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--aventura">🎢</div>
-          <div class="ds-card__body">
-            <h3>Parques y Aventura</h3>
-            <p>Parques temáticos, canopy, rafting y actividades extremas para toda la familia.</p>
-            <a href="/parques-aventura-quindio.html" class="ds-card__link">Explorar →</a>
-          </div>
-        </div>
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--guia">🧭</div>
-          <div class="ds-card__body">
-            <h3>Guía de Turismo</h3>
-            <p>Cómo llegar, transporte, itinerarios y consejos prácticos para tu viaje.</p>
-            <a href="/guia-turismo-quindio.html" class="ds-card__link">Explorar →</a>
-          </div>
-        </div>
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--finca">🏠</div>
-          <div class="ds-card__body">
-            <h3>Alquiler de Fincas</h3>
-            <p>Disfruta de la naturaleza en fincas cafeteras y campestres con reserva directa.</p>
-            <a href="/alquiler-finca-hoteles.html" class="ds-card__link">Ver fincas →</a>
-          </div>
-        </div>
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--gastro">🍽️</div>
-          <div class="ds-card__body">
-            <h3>Gastronomía Típica</h3>
-            <p>Sabores auténticos del Quindío en los mejores restaurantes del Eje Cafetero.</p>
-            <a href="/quindio-comercial.html" class="ds-card__link">Ver restaurantes →</a>
-          </div>
-        </div>
-        <div class="ds-card">
-          <div class="ds-card__media ds-card__media--agencia">🎒</div>
-          <div class="ds-card__body">
-            <h3>Agencias Turísticas</h3>
-            <p>Tours, planes y experiencias organizadas para ti, con contacto directo.</p>
-            <a href="/agencias-operadoras-turisticas.html" class="ds-card__link">Ver agencias →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="decor-strip">
-    <img src="/assets/images/decoraciones/2149015443.webp" alt="Decoración Quindío" loading="lazy">
-  </div>
-
-  <section class="dest-section">
-    <div class="dest-section-inner">
-      <div class="sec-head">
-        <div class="sec-chip">Lo más popular</div>
-        <h2 class="sec-h2">Destinos y servicios destacados</h2>
-        <p class="sec-sub">Los mejores negocios turísticos del Quindío con contacto directo</p>
-      </div>
-      <div class="dest-grid">
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">🎡</div>
-            <h3>Sitios Turísticos</h3>
-            <p>Parques, miradores, fincas cafeteras y experiencias únicas en el Quindío.</p>
-            <a href="/sitios-turisticos.html">Ver sitios →</a>
-          </div>
-        </div>
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">🏨</div>
-            <h3>Alojamientos</h3>
-            <p>Las mejores opciones de hospedaje para tu visita al Quindío.</p>
-            <a href="/alojamientos.html" class="btn-hero">🏨 Reservar hospedaje</a>
-        </div>
-        </div>
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">🏠</div>
-            <h3>Alquiler Finca Hoteles</h3>
-            <p>Las mejores fincas turísticas del Eje Cafetero para descansar.</p>
-            <a href="/alquiler-finca-hoteles.html">Ver fincas →</a>
-          </div>
-        </div>
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">🚌</div>
-            <h3>Transporte</h3>
-            <p>Muévete por el Quindío con seguridad y comodidad.</p>
-            <a href="/empresas-de-transporte.html">Ver transporte →</a>
-          </div>
-        </div>
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">🎒</div>
-            <h3>Agencias Turísticas</h3>
-            <p>Tours, planes y experiencias organizadas para ti.</p>
-            <a href="/agencias-operadoras-turisticas.html">Ver agencias →</a>
-          </div>
-        </div>
-        <div class="dest-card">
-          <div class="dest-card-body">
-            <div class="dest-icon">📢</div>
-            <h3>¿Tienes un negocio?</h3>
-            <p>Publica tu empresa en el mapa y llega a miles de turistas.</p>
-            <a href="/anunciate.html">Anúnciate →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="decor-strip" style="height:120px">
-    <img src="/assets/images/decoraciones/8940221_4042181.webp" alt="Decoración" loading="lazy">
-  </div>
-
-  <!-- Reserva directa: QR + destacados -->
-  <section class="direct-section" id="reserva-directa" aria-label="Reserva directa y anunciantes">
-    <div class="direct-inner">
-      <aside class="direct-qr">
-        <span class="sec-chip">Móvil</span>
-        <h2 class="direct-qr-title">Lleva el mapa<br>en tu bolsillo</h2>
-        <div class="direct-qr-frame">
-          <img src="/assets/images/qr-mapa-turistico-elegante.png"
-            alt="QR para entrar al Mapa Turístico del Quindío"
-            width="180" height="180" loading="lazy">
-        </div>
-        <p class="direct-qr-hint">Escanea y abre la guía en segundos</p>
-        <button id="share-qr-btn" type="button" class="direct-qr-btn">
-          📱 Generar QR para compartir
-        </button>
-        <ul class="direct-perks">
-          <li>✅ Sin comisiones</li>
-          <li>💬 WhatsApp directo</li>
-          <li>🗺️ 13 municipios</li>
-        </ul>
-      </aside>
-
-      <div class="direct-main">
-        <div class="direct-head">
-          <div>
-            <span class="sec-chip">Reserva ahora</span>
-            <h2 class="sec-h2" style="margin:8px 0 6px">Principales del Quindío</h2>
-            <p class="sec-sub" style="margin:0">Top promocionados · Contacto directo sin intermediarios · WhatsApp al negocio</p>
-          </div>
-          <a href="/alojamientos.html" class="direct-all">Ver todos →</a>
-        </div>
-        <div class="pautas-grid direct-grid" id="pautas-container"></div>
-        <div class="direct-foot">
-          <a href="/anunciate.html" class="btn-pautas">📢 ¿Quieres aparecer aquí? Anúnciate</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <div id="transporte-modal" class="modal-backdrop" style="display:none;align-items:center;justify-content:center">
     <div class="modal" style="max-width:520px;width:90%;position:relative">
       <button id="close-transporte-modal" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:24px;cursor:pointer">✖</button>
@@ -717,7 +622,7 @@
   <script src="/assets/js/app.js"></script>
   <script>
     window.addEventListener('load', () => {
-      quicklink.listen();
+      if (window.quicklink) quicklink.listen();
     });
 
     const filtrosSeleccionados = new Set();
@@ -752,7 +657,7 @@
     }
 
     function renderizarNegociosFiltrados() {
-      if (!negociosFiltradosContainer || typeof NEGOCIOS === 'undefined') return;
+      if (!negociosFiltradosContainer || typeof NEGOCIOS === 'undefined') return 0;
       
       negociosFiltradosContainer.innerHTML = '';
       
@@ -764,7 +669,7 @@
             <p style="color: #6b7280; font-size: 18px;">No se encontraron negocios con esas preferencias. ¡Prueba con otros filtros!</p>
           </div>
         `;
-        return;
+        return 0;
       }
 
       negociosFiltrados.forEach(negocio => {
@@ -778,12 +683,13 @@
             <h3 style="color: #064e3b; font-size: 22px; font-weight: 800; margin-bottom: 8px;">${negocio.nombre}</h3>
             <p style="color: #6b7280; font-size: 14px; margin-bottom: 16px; line-height: 1.6;">${negocio.descripcion || ''}</p>
             ${negocio.whatsapp ? `
-              <a href="https://wa.me/${negocio.whatsapp}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: #25D366; color: white; font-weight: 700; text-decoration: none; transition: transform 0.2s ease;">💬 Contactar por WhatsApp</a>
+              <a href="${(window.generateWhatsAppLink && typeof window.generateWhatsAppLink === 'function') ? window.generateWhatsAppLink(negocio, { origin: 'itinerario_home', pageId: 'itinerario_home', municipio: negocio.municipio || '' }) : ('https://wa.me/' + negocio.whatsapp)}" target="_blank" rel="noopener" data-cta="itinerario_whatsapp" data-source="itinerario_home" data-listing-id="${negocio.id || ''}" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 50px; background: #25D366; color: white; font-weight: 700; text-decoration: none;">Consultar por WhatsApp</a>
             ` : ''}
           </div>
         `;
         negociosFiltradosContainer.appendChild(div);
       });
+      return negociosFiltrados.length;
     }
 
     filtroBtns.forEach(btn => {
@@ -808,7 +714,14 @@
           alert('Por favor selecciona al menos una preferencia para generar tu itinerario.');
           return;
         }
-        renderizarNegociosFiltrados();
+        const resultCount = renderizarNegociosFiltrados();
+        if (window.Analytics && typeof window.Analytics.track === 'function') {
+          window.Analytics.track('itinerary_generate', {
+            filters: Array.from(filtrosSeleccionados),
+            results_count: resultCount,
+            page_path: window.location.pathname
+          });
+        }
         if (negociosFiltradosContainer) {
           negociosFiltradosContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }

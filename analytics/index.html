@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Analytics | Mapa Turístico del Quindío</title>
   <meta name="robots" content="noindex, nofollow">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+  <script src="/assets/vendor/chartjs/chart.min.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <style>
@@ -323,9 +323,42 @@
     }
 
     /* ========== RESPONSIVE ========== */
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
     @media (max-width: 768px) {
+      .site-header {
+        position: static;
+        padding: 12px;
+      }
+
+      .header-content {
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .header-title {
+        font-size: 1.1rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        gap: 8px;
+      }
+
+      .header-actions .btn {
+        flex: 1 1 auto;
+        justify-content: center;
+      }
+
       .container {
-        padding: 80px 12px 20px;
+        padding: 20px 12px;
+      }
+
+      table {
+        min-width: 600px;
       }
 
       .page-title {
@@ -468,6 +501,7 @@
     <!-- TABLA: TOP 10 NEGOCIOS -->
     <div class="table-section">
       <h2 class="section-title">🏆 Top 10 Negocios por WhatsApp Clicks</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr>
@@ -485,11 +519,13 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
 
     <!-- TABLA: TOP MUNICIPIOS -->
     <div class="table-section">
       <h2 class="section-title">📍 Top Municipios por Visitas</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr>
@@ -506,6 +542,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
 
     <!-- FOOTER -->
