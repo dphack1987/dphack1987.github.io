@@ -26,6 +26,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" as="image" href="/pautantes/hotel-lumina/galeria_1.webp" fetchpriority="high">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <script type="application/ld+json">
@@ -97,6 +98,7 @@
 
     /* ---------- HERO ---------- */
     .lumina-hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--lumina-green)}
+    .lumina-hero-media{position:absolute;inset:-14% 0;will-change:transform}
     .lumina-hero-bg{position:absolute;inset:0;background:url('/pautantes/hotel-lumina/galeria_1.webp') center/cover no-repeat;transform:scale(1.04);animation:luminaKenburns 22s ease-in-out infinite alternate}
     @keyframes luminaKenburns{from{transform:scale(1.04) translateY(0)}to{transform:scale(1.12) translateY(-1.5%)}}
     .lumina-hero-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,14,.55) 0%,rgba(6,20,14,.25) 35%,rgba(6,20,14,.88) 100%)}
@@ -130,6 +132,7 @@
     /* scroll cue */
     .lumina-scrollcue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:3;color:rgba(255,255,255,.6);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
     .lumina-scrollcue::after{content:'';width:1px;height:44px;background:linear-gradient(180deg,rgba(255,255,255,.7),transparent);animation:luminaDrop 1.8s ease-in-out infinite}
+    .lumina-hero-fade{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,var(--lumina-bg));z-index:1;pointer-events:none}
     @keyframes luminaDrop{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
     /* ---------- sections ---------- */
@@ -186,11 +189,11 @@
 
     /* amenities */
     .lumina-amen{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .lumina-amen-item{background:#fff;border:1px solid var(--lumina-line);border-radius:18px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;transition:transform .25s,border-color .25s}
+    .lumina-amen-item{background:#fff;border:1px solid var(--lumina-line);border-radius:18px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;transition:transform .25s,border-color .25s;min-width:0}
     .lumina-amen-item:hover{transform:translateY(-4px);border-color:rgba(52,211,153,.5)}
-    .lumina-amen-ico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#ecfdf5,#d1fae5);display:grid;place-items:center;font-size:1.3rem}
-    .lumina-amen-item strong{font-size:.92rem;color:var(--lumina-text)}
-    .lumina-amen-item span{font-size:.78rem;color:var(--lumina-muted);line-height:1.5}
+    .lumina-amen-ico{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#ecfdf5,#d1fae5);display:grid;place-items:center;font-size:1.3rem;flex:none}
+    .lumina-amen-item strong{font-size:.92rem;color:var(--lumina-text);overflow-wrap:anywhere}
+    .lumina-amen-item span{font-size:.78rem;color:var(--lumina-muted);line-height:1.5;overflow-wrap:anywhere}
 
     /* location */
     .lumina-loc{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch}
@@ -205,7 +208,7 @@
     .lumina-loc-note{margin-top:22px;padding:18px 22px;border-radius:18px;background:linear-gradient(135deg,#ecfdf5,#f0fdf4);border:1px solid #d1fae5;font-size:.88rem;color:var(--lumina-text2,#065f46);line-height:1.6}
 
     /* reviews */
-    .lumina-reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .lumina-reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:20px}
     .lumina-review{background:#fff;border:1px solid var(--lumina-line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
     .lumina-review .lumina-stars{font-size:.95rem}
     .lumina-review p{margin:0;color:var(--lumina-muted);font-size:.9rem;line-height:1.7;flex:1}
@@ -238,6 +241,24 @@
     .lumina-final h2{font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.2rem);font-weight:600;margin:18px 0 14px}
     .lumina-final p{color:rgba(255,255,255,.75);max-width:560px;margin:0 auto 34px;font-size:1.05rem}
 
+    /* sticky subnav */
+    .lumina-subnav{position:sticky;top:var(--nav-h, 76px);z-index:7000;background:rgba(6,20,14,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1);padding:0;transition:transform .35s ease,opacity .35s}
+    .lumina-subnav.hidden{transform:translateY(-110%);opacity:0;pointer-events:none}
+    .lumina-subnav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .lumina-subnav ul::-webkit-scrollbar{display:none}
+    .lumina-subnav a{display:block;padding:15px 18px;font-size:.8rem;font-weight:700;color:rgba(255,255,255,.65);text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+    .lumina-subnav a:hover,.lumina-subnav a.active{color:#fff;border-bottom-color:#34d399}
+
+    /* booking widget */
+    .lumina-booker{background:#fff;border:1px solid var(--lumina-line);border-radius:26px;box-shadow:0 26px 70px rgba(10,46,31,.14);padding:34px;display:grid;grid-template-columns:1fr 1fr auto;gap:20px;align-items:end}
+    .lumina-field{min-width:0}
+    .lumina-field label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--lumina-muted);margin-bottom:8px}
+    .lumina-field input,.lumina-field select{width:100%;padding:15px 16px;border:1.5px solid var(--lumina-line);border-radius:14px;font:inherit;font-size:.95rem;color:var(--lumina-text);background:#fbfdfc;transition:border-color .2s,box-shadow .2s}
+    .lumina-field input:focus,.lumina-field select:focus{outline:none;border-color:var(--lumina-mint);box-shadow:0 0 0 4px rgba(52,211,153,.15)}
+    .lumina-field .lum-hint{font-size:.75rem;color:var(--lumina-muted);margin-top:6px;min-height:1.1em}
+    .lumina-field .lum-hint strong{color:var(--lumina-green)}
+    .lumina-booker .lumina-btn{height:fit-content;white-space:nowrap}
+
     /* sticky CTA */
     .lumina-sticky{position:fixed;left:0;right:0;bottom:0;z-index:8000;background:rgba(6,20,14,.92);backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.12);padding:12px 20px;display:none;gap:12px;transform:translateY(100%);transition:transform .35s ease}
     .lumina-sticky.show{transform:translateY(0)}
@@ -250,6 +271,8 @@
     /* reveal */
     .lum-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
     .lum-reveal.in{opacity:1;transform:none}
+    section[id], .lumina-subnav a{scroll-margin-top:calc(var(--nav-h, 76px) + 56px)}
+    .lumina-subnav a{scroll-margin-top:0}
 
     /* footer */
     .lumina-footer{background:#071d13;color:rgba(255,255,255,.65);padding:44px 0;font-size:.85rem;text-align:center}
@@ -261,19 +284,23 @@
       .lumina-book-card{max-width:420px}
       .lumina-split,.lumina-loc{grid-template-columns:1fr;gap:36px}
       .lumina-rooms{grid-template-columns:1fr}
-      .lumina-amen{grid-template-columns:repeat(2,1fr)}
-      .lumina-reviews{grid-template-columns:1fr}
-      .lumina-info-grid{grid-template-columns:repeat(2,1fr)}
+      .lumina-amen{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .lumina-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .lumina-info-item:nth-child(2){border-right:none}
       .lumina-gallery{columns:2}
+      .lumina-booker{grid-template-columns:1fr 1fr}
+      .lumina-booker .lumina-btn{grid-column:1/-1}
       .lumina-section{padding:72px 0}
     }
     @media (max-width:560px){
-      .lumina-amen{grid-template-columns:1fr 1fr}
-      .lumina-info-grid{grid-template-columns:1fr 1fr}
+      .lumina-amen{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .lumina-amen-item{padding:16px 12px}
+      .lumina-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
       .lumina-info-item{border-bottom:1px solid rgba(255,255,255,.12)}
       .lumina-gallery{columns:1}
       .lumina-hero{min-height:88vh}
+      .lumina-booker{grid-template-columns:1fr;gap:14px;padding:24px}
+      .lumina-booker .lumina-btn{width:100%;justify-self:stretch}
       .lumina-sticky{display:flex}
       body.lumina-body{padding-bottom:76px}
     }
@@ -284,7 +311,7 @@
 
   <!-- ============ HERO ============ -->
   <section class="lumina-hero" aria-label="Hotel Lúmina Armenia">
-    <div class="lumina-hero-bg" role="img" aria-label="Exterior del Hotel Lúmina"></div>
+    <div class="lumina-hero-media" id="lumina-hero-media"><div class="lumina-hero-bg" role="img" aria-label="Exterior del Hotel Lúmina"></div></div>
     <div class="lumina-hero-veil"></div>
     <div class="lumina-hero-inner">
       <div class="lumina-wrap lumina-hero-grid">
@@ -320,7 +347,23 @@
       </div>
     </div>
     <div class="lumina-scrollcue">Desliza</div>
+    <div class="lumina-hero-fade"></div>
   </section>
+
+  <!-- ============ SUBNAV ============ -->
+  <nav class="lumina-subnav hidden" id="lumina-subnav" aria-label="Secciones del hotel">
+    <div class="lumina-wrap" style="padding:0">
+      <ul>
+        <li><a href="#experiencia">La experiencia</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#amenidades">Amenidades</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
 
   <!-- ============ INFO STRIP ============ -->
   <section class="lumina-info" aria-label="Datos del hotel">
@@ -329,6 +372,43 @@
       <div class="lumina-info-item"><div class="lum-ico">📍</div><strong>Norte de Armenia</strong><span>Cll. 14 Nte. #10-78</span></div>
       <div class="lumina-info-item"><div class="lum-ico">🌿</div><strong>9 habitaciones</strong><span>Con balcón o patio privado</span></div>
       <div class="lumina-info-item"><div class="lum-ico">💬</div><strong>WhatsApp directo</strong><span>+57 310 460 2644</span></div>
+    </div>
+  </section>
+
+  <!-- ============ RESERVA / COTIZADOR ============ -->
+  <section class="lumina-section" id="reservar" style="padding-top:0;padding-bottom:40px">
+    <div class="lumina-wrap">
+      <div class="lumina-booker lum-reveal">
+        <div class="lumina-field">
+          <label for="lum-checkin">Llegada</label>
+          <input type="date" id="lum-checkin" min="" aria-describedby="lum-hint">
+        </div>
+        <div class="lumina-field">
+          <label for="lum-checkout">Salida</label>
+          <input type="date" id="lum-checkout" aria-describedby="lum-hint">
+        </div>
+        <div class="lumina-field" style="grid-column:span 1">
+          <label for="lum-guests">Huéspedes</label>
+          <select id="lum-guests">
+            <option value="1">1 huésped</option>
+            <option value="2" selected>2 huéspedes</option>
+            <option value="3">3 huéspedes</option>
+            <option value="4">4 huéspedes</option>
+            <option value="5">5+ huéspedes (grupo)</option>
+          </select>
+          <div class="lum-hint" id="lum-hint">Check-in desde las 13:00 · Check-out hasta las 12:00</div>
+        </div>
+        <a class="lumina-btn lumina-btn--wa" id="lum-quote-btn" href="#" target="_blank" rel="noopener" data-track="cta_click" data-cta="cotizar_whatsapp" data-source="hotel_lumina_booker" style="grid-column:1/-1;justify-self:stretch">
+          Cotizar por WhatsApp →
+        </a>
+      </div>
+      <p class="lum-reveal" style="text-align:center;color:var(--lumina-muted);font-size:.82rem;margin-top:16px">Te respondemos en minutos · confirmación directa con el hotel · sin comisiones</p>
+      <div class="lum-reveal" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px">
+        <span style="font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--lumina-muted);align-self:center;margin-right:6px">También disponible en:</span>
+        <a href="https://www.airbnb.mx/rooms/1708179142569757664" target="_blank" rel="noopener" style="font-size:.82rem;font-weight:700;color:var(--lumina-green);background:#fff;border:1px solid var(--lumina-line);border-radius:999px;padding:8px 16px;text-decoration:none">Airbnb ↗</a>
+        <a href="https://www.agoda.com/en-nz/lumina-hotel-elegancia-y-confort/hotel/armenia-co.html" target="_blank" rel="noopener" style="font-size:.82rem;font-weight:700;color:var(--lumina-green);background:#fff;border:1px solid var(--lumina-line);border-radius:999px;padding:8px 16px;text-decoration:none">Agoda ↗</a>
+        <a href="https://uk.trip.com/hotels/armenia-hotel-detail-134911377/lumina-hotel-norte-confort-y-elegancia/" target="_blank" rel="noopener" style="font-size:.82rem;font-weight:700;color:var(--lumina-green);background:#fff;border:1px solid var(--lumina-line);border-radius:999px;padding:8px 16px;text-decoration:none">Trip.com ↗</a>
+      </div>
     </div>
   </section>
 
@@ -406,7 +486,7 @@
           </div>
         </article>
         <article class="lumina-room lum-reveal">
-          <img src="/pautantes/hotel-lumina/galeria_2.webp" alt="Deluxe Double Room amplia" loading="lazy">
+          <img src="/pautantes/hotel-lumina/galeria_14.webp" alt="Deluxe Double Room amplia" loading="lazy">
           <div class="lumina-room-body">
             <span class="lumina-room-tag">2 camas o King</span>
             <h3>Deluxe Double · King / Twin</h3>
@@ -415,7 +495,7 @@
           </div>
         </article>
         <article class="lumina-room lum-reveal">
-          <img src="/pautantes/hotel-lumina/galeria_6.webp" alt="Deluxe Double Room con vista a la ciudad" loading="lazy">
+          <img src="/pautantes/hotel-lumina/galeria_13.webp" alt="Deluxe Double Room con vista a la ciudad" loading="lazy">
           <div class="lumina-room-body">
             <span class="lumina-room-tag">Vista a la ciudad</span>
             <h3>Deluxe Double · City View</h3>
@@ -511,6 +591,11 @@
           <p>«La atención del personal es lo mejor: amable, pendiente y resolutiva. Check-in temprano sin problema y un ambiente muy tranquilo en el norte.»</p>
           <footer>Huéspedes recientes<small>Booking.com · 9.6 Exceptional</small></footer>
         </article>
+        <article class="lumina-review lum-reveal">
+          <span class="lumina-stars">★★★★★</span>
+          <p>«Espacio bonito y acogedor, personal atento. La fogata y el comedor al aire libre son un plus enorme para las noches en familia o con amigos.»</p>
+          <footer>Huésped verificado<small>Airbnb · 5.0/5</small></footer>
+        </article>
       </div>
     </div>
   </section>
@@ -567,7 +652,7 @@
   <div class="lumina-lightbox" id="lumina-lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotos">
     <button class="lum-close" id="lum-close" aria-label="Cerrar">✕</button>
     <button class="lum-prev" id="lum-prev" aria-label="Anterior">‹</button>
-    <img id="lum-img" src="" alt="">
+    <img id="lum-img" alt="">
     <button class="lum-next" id="lum-next" aria-label="Siguiente">›</button>
     <div class="lum-count" id="lum-count"></div>
   </div>
@@ -640,6 +725,85 @@
         var show=window.scrollY>hero.offsetHeight*0.75 && window.innerWidth<=560;
         if(show!==last){ last=show; sticky.classList.toggle('show',show); }
       },{passive:true});
+    })();
+
+    // ---- Subnav: aparece tras el hero y resalta la sección activa ----
+    (function(){
+      var sub=document.getElementById('lumina-subnav');
+      if(!sub) return;
+      var hero=document.querySelector('.lumina-hero');
+      var links=Array.prototype.slice.call(sub.querySelectorAll('a'));
+      var map={}; links.forEach(function(a){ map[a.getAttribute('href').slice(1)]=a; });
+      var ticking=false;
+      function onScroll(){
+        if(ticking) return; ticking=true;
+        requestAnimationFrame(function(){
+          ticking=false;
+          var pastHero = window.scrollY > hero.offsetHeight - 120;
+          sub.classList.toggle('hidden', !pastHero);
+          // scroll-spy
+          var current='';
+          links.forEach(function(a){
+            var el=document.getElementById(a.getAttribute('href').slice(1));
+            if(el && el.getBoundingClientRect().top < window.innerHeight*0.45) current=a.getAttribute('href').slice(1);
+          });
+          links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href').slice(1)===current); });
+        });
+      }
+      window.addEventListener('scroll',onScroll,{passive:true});
+      onScroll();
+    })();
+
+    // ---- Hero parallax sutil ----
+    (function(){
+      var media=document.getElementById('lumina-hero-media');
+      if(!media || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+      var ticking=false;
+      window.addEventListener('scroll',function(){
+        if(ticking) return; ticking=true;
+        requestAnimationFrame(function(){
+          ticking=false;
+          var y=Math.min(window.scrollY*0.14, 140);
+          media.style.transform='translate3d(0,'+y+'px,0)';
+        });
+      },{passive:true});
+    })();
+
+    // ---- Cotizador: arma mensaje de WhatsApp con fechas e huéspedes ----
+    (function(){
+      var ci=document.getElementById('lum-checkin'),
+          co=document.getElementById('lum-checkout'),
+          gu=document.getElementById('lum-guests'),
+          hint=document.getElementById('lum-hint'),
+          btn=document.getElementById('lum-quote-btn');
+      if(!ci||!btn) return;
+      var today=new Date(); var iso=function(d){return d.toISOString().slice(0,10);};
+      ci.min=iso(today);
+      co.min=iso(new Date(today.getTime()+864e5));
+      function nights(){
+        if(!ci.value||!co.value) return null;
+        var n=Math.round((new Date(co.value)-new Date(ci.value))/864e5);
+        return n>0?n:null;
+      }
+      function fmt(d){ if(!d) return ''; var p=d.split('-'); return p[2]+'/'+p[1]+'/'+p[0]; }
+      function update(){
+        var n=nights();
+        if(n) hint.innerHTML='≈ <strong>'+n+' noche'+(n>1?'s':'')+'</strong> · '+fmt(ci.value)+' → '+fmt(co.value);
+        else hint.textContent='Check-in desde las 13:00 · Check-out hasta las 12:00';
+      }
+      function wa(){
+        var msg='Hola Lúmina Hotel, quiero cotizar mi estadía.';
+        var parts=[];
+        if(ci.value) parts.push('Llegada: '+fmt(ci.value));
+        if(co.value) parts.push('Salida: '+fmt(co.value));
+        var n=nights(); if(n) parts.push('Noches: '+n);
+        parts.push('Huéspedes: '+gu.options[gu.selectedIndex].text);
+        if(parts.length>1) msg+='\n'+parts.join('\n');
+        return 'https://wa.me/573104602644?text='+encodeURIComponent(msg);
+      }
+      [ci,co,gu].forEach(function(el){ el.addEventListener('change',update); el.addEventListener('input',update); });
+      btn.addEventListener('click',function(e){ btn.href=wa(); });
+      btn.href=wa(); update();
     })();
 
     // ---- Quicklink ----
