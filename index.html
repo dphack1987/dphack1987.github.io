@@ -30,7 +30,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Poppins:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/design-system.css">
   <link rel="stylesheet" href="/assets/css/evolution.css">
@@ -220,6 +220,68 @@
       <div class="top-pautas-foot">
         <a href="/anunciate.html" class="btn-pautas" style="padding:12px 28px;font-size:0.95rem">📢 Aparece aquí · Anúnciate</a>
         <a href="#explorar" class="top-pautas-all">Explorar todas las categorías</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spotlight: Hotel Lumina -->
+  <style>
+    .lumina-spot{position:relative;overflow:hidden;background:linear-gradient(120deg,#081f14 0%,#0a2e1f 55%,#0f3d28 100%);color:#fff}
+    .lumina-spot::before{content:'';position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(52,211,153,.16),transparent 65%);top:-180px;right:-120px;pointer-events:none}
+    .lumina-spot-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:0;align-items:stretch;max-width:1280px;margin:0 auto}
+    .lumina-spot-copy{padding:72px 48px 72px 0;display:flex;flex-direction:column;justify-content:center}
+    .lumina-spot-badge{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#d1fae5;background:rgba(52,211,153,.14);border:1px solid rgba(52,211,153,.35);padding:8px 16px;border-radius:999px;margin-bottom:20px}
+    .lumina-spot-badge .dot{width:8px;height:8px;border-radius:50%;background:#34d399;animation:luminaPulse 2s infinite}
+    @keyframes luminaPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+    .lumina-spot h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.9rem,3.6vw,3rem);font-weight:600;line-height:1.08;margin:0 0 16px}
+    .lumina-spot h2 em{font-style:italic;color:#34d399}
+    .lumina-spot p{color:rgba(255,255,255,.78);font-size:1.02rem;line-height:1.7;max-width:520px;margin:0 0 22px}
+    .lumina-spot-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+    .lumina-spot-chip{font-size:.78rem;font-weight:700;color:rgba(255,255,255,.9);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+    .lumina-spot-chip b{color:#fbbf24;font-weight:800}
+    .lumina-spot-ctas{display:flex;flex-wrap:wrap;gap:14px}
+    .lumina-spot-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:800;font-size:.92rem;text-decoration:none;transition:transform .25s,box-shadow .25s}
+    .lumina-spot-btn--wa{background:#25d366;color:#062b16;box-shadow:0 12px 30px rgba(37,211,102,.35)}
+    .lumina-spot-btn--wa:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(37,211,102,.45)}
+    .lumina-spot-btn--ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.3)}
+    .lumina-spot-btn--ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+    .lumina-spot-media{position:relative;min-height:420px}
+    .lumina-spot-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .lumina-spot-media::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,31,20,.55),transparent 45%)}
+    .lumina-spot-float{position:absolute;left:-28px;bottom:34px;z-index:2;background:rgba(255,255,255,.1);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:14px 20px;display:flex;align-items:center;gap:12px;color:#fff}
+    .lumina-spot-float .stars{color:#fbbf24;letter-spacing:2px;font-size:.9rem}
+    .lumina-spot-float small{display:block;font-size:.68rem;color:rgba(255,255,255,.65);letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+    .lumina-spot-float strong{font-size:.95rem}
+    @media (max-width:960px){
+      .lumina-spot-inner{grid-template-columns:1fr}
+      .lumina-spot-copy{padding:56px 24px 40px}
+      .lumina-spot-media{min-height:300px;order:-1}
+      .lumina-spot-media::after{background:linear-gradient(180deg,rgba(8,31,20,.1),rgba(8,31,20,.7))}
+      .lumina-spot-float{left:24px;bottom:20px}
+    }
+  </style>
+  <section class="lumina-spot" id="hotel-lumina" aria-label="Hotel Lumina destacado">
+    <div class="lumina-spot-inner">
+      <div class="lumina-spot-copy">
+        <span class="lumina-spot-badge"><span class="dot"></span>Hotel destacado · Armenia</span>
+        <h2>Lúmina Hotel<br><em>Norte, confort y elegancia</em></h2>
+        <p>Hotel boutique en el norte de Armenia, a pasos del Parque de la Vida. 9 habitaciones con balcón privado, jardín, coworking y recepción 24 horas. Reserva directa por WhatsApp, sin intermediarios.</p>
+        <div class="lumina-spot-meta">
+          <span class="lumina-spot-chip"><b>★★★★★</b> 8.3/10 Muy bueno</span>
+          <span class="lumina-spot-chip">📍 Cll. 14 Nte. #10-78</span>
+          <span class="lumina-spot-chip">🕐 Recepción 24h</span>
+          <span class="lumina-spot-chip">🌿 9 habitaciones</span>
+        </div>
+        <div class="lumina-spot-ctas">
+          <a href="https://wa.me/573104602644?text=Hola%20L%C3%BAmina%20Hotel%2C%20vi%20su%20destacado%20en%20el%20Mapa%20Tur%C3%ADstico%20del%20Quind%C3%ADo%20y%20quiero%20reservar." target="_blank" rel="noopener" class="lumina-spot-btn lumina-spot-btn--wa" data-track="cta_click" data-cta="reservar_whatsapp" data-source="home_lumina_spot" data-listing-id="hotel-lumina">💬 Reservar por WhatsApp</a>
+          <a href="/hotel-lumina.html" class="lumina-spot-btn lumina-spot-btn--ghost" data-track="cta_click" data-cta="ver_hotel_lumina" data-source="home_lumina_spot">Conocer el hotel →</a>
+        </div>
+      </div>
+      <div class="lumina-spot-media">
+        <img src="/pautantes/hotel-lumina/galeria_1.webp" alt="Hotel Lúmina Armenia — exterior y jardín" loading="lazy" fetchpriority="high">
+        <div class="lumina-spot-float">
+          <div><small>Calificación</small><strong><span class="stars">★★★★★</span> 9.6 Excepcional</strong></div>
+        </div>
       </div>
     </div>
   </section>
