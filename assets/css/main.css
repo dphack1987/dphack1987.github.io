@@ -2767,3 +2767,95 @@ a,button,.nav-toggle,.filtro-btn{min-width:var(--touch-target);min-height:var(--
   .site-search--hero .site-search-input { font-size: .95rem; padding: 14px 18px; }
   .hero-desc { margin-bottom: 22px; }
 }
+/* ============================================================
+   v6 — CAPA DE PULIDO GLOBAL (diseño premium)
+   Se carga al final de main.css: aplica a todas las páginas.
+   ============================================================ */
+::selection{background:rgba(16,185,129,.25);color:var(--text)}
+body{letter-spacing:-.004em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{letter-spacing:-.02em}
+img{transition:opacity .3s ease}
+
+/* Encabezados de página más editoriales */
+.page-hero{padding:78px 24px 58px;
+  background:radial-gradient(900px 420px at 50% -12%,rgba(16,185,129,.16),transparent 62%),
+             linear-gradient(135deg,rgba(16,185,129,.08) 0%,rgba(245,158,11,.05) 100%);
+  border-bottom:1px solid rgba(16,185,129,.16)}
+.page-hero h1{letter-spacing:-.03em}
+.page-hero h1 em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:600}
+.page-hero p{line-height:1.7}
+
+/* Títulos de sección más finos */
+.section-title{letter-spacing:-.02em;text-wrap:balance}
+.section-label{letter-spacing:.16em}
+.section-sub{line-height:1.7}
+
+/* Tarjetas de negocios: más profundidad y elegancia */
+.biz-card{border-radius:20px;border:1px solid rgba(6,78,59,.07);
+  box-shadow:0 4px 18px rgba(6,78,59,.06),0 1px 3px rgba(6,78,59,.05);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+@media(min-width:768px){
+  .biz-card:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(6,78,59,.16);border-color:rgba(16,185,129,.2)}
+}
+.biz-card-img{height:210px}
+.biz-card-img-wrap{border-radius:20px 20px 0 0}
+.biz-card-body{padding:26px}
+.biz-card-body h3{letter-spacing:-.01em}
+.biz-tipo{letter-spacing:.14em}
+.biz-tag{border:1px solid rgba(16,185,129,.18)}
+.biz-precio{letter-spacing:-.01em}
+
+/* Tarjetas de municipios */
+.muni-card{border:1px solid rgba(6,78,59,.07);border-radius:22px;
+  box-shadow:0 4px 18px rgba(6,78,59,.06);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.muni-card:hover{transform:translateY(-7px);box-shadow:0 24px 54px rgba(6,78,59,.15);border-color:rgba(16,185,129,.22)}
+.muni-card h3{letter-spacing:-.01em}
+
+/* Botones CTA más premium */
+.btn-cta{letter-spacing:.02em;border-radius:999px}
+.btn-submit{letter-spacing:.03em}
+.search-bar button{letter-spacing:.02em}
+.btn-wa,.btn-maps,.btn-tel{border-radius:999px}
+
+/* Buscador y formularios */
+.search-bar{border-radius:999px;box-shadow:0 10px 36px rgba(16,185,129,.16);border:1px solid rgba(16,185,129,.2)}
+.form-card{border:1px solid rgba(6,78,59,.07);box-shadow:0 16px 54px rgba(6,78,59,.1)}
+.form-group input,.form-group select,.form-group textarea{border:1.5px solid rgba(209,250,229,.9);border-radius:14px;transition:border-color .2s,box-shadow .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--g2);box-shadow:0 0 0 4px rgba(16,185,129,.12)}
+
+/* CTA de anuncio más rico */
+.cta-anunciate{position:relative;overflow:hidden;
+  background:radial-gradient(600px 300px at 50% -20%,rgba(255,255,255,.18),transparent 65%),linear-gradient(135deg,#064e3b 0%,#059669 100%);
+  box-shadow:0 24px 60px rgba(5,150,105,.22)}
+.cta-anunciate::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:22px 22px;opacity:.5}
+.cta-anunciate h2,.cta-anunciate p{position:relative}
+
+/* Footer premium oscuro */
+footer{background:linear-gradient(180deg,#0a2e1f 0%,#071d13 100%);color:rgba(255,255,255,.62);
+  border-top:none;padding:64px 24px 36px}
+footer .footer-col h4{color:#fff}
+footer .footer-col a{color:rgba(255,255,255,.68)}
+footer .footer-col a:hover{color:#fff}
+footer .footer-bottom{color:rgba(255,255,255,.45);border-top:1px solid rgba(255,255,255,.1)}
+footer .footer-logo{filter:brightness(0) invert(1);opacity:.9}
+
+/* Filtros tipo chip más finos */
+.filtro-btn{border:1.5px solid rgba(16,185,129,.22);border-radius:999px;
+  transition:all .25s cubic-bezier(.2,.8,.2,1)}
+.filtro-btn:hover{transform:translateY(-2px);border-color:var(--g1);box-shadow:0 6px 18px rgba(16,185,129,.18)}
+
+/* Mapas y contenedores */
+#mapa-interactivo{border-radius:24px}
+
+/* Scrollbar discreta */
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:rgba(16,185,129,.35);border-radius:99px;border:2px solid transparent;background-clip:content-box}
+::-webkit-scrollbar-thumb:hover{background:rgba(16,185,129,.55);background-clip:content-box}
+::-webkit-scrollbar-track{background:transparent}
+
+@media (max-width:768px){
+  .page-hero{padding:52px 18px 42px}
+  footer{padding:48px 20px 30px}
+}
