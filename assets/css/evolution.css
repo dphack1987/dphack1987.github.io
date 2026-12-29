@@ -712,3 +712,293 @@ section .sec-chip,
   color: #059669;
   font-weight: 600;
 }
+
+/* ============================================================
+   EVOLUTION CSS v7 — HOME POLISH (nivel editorial internacional)
+   ============================================================ */
+
+/* ---------- HERO CINEMATOGRÁFICO ---------- */
+.hero {
+  min-height: clamp(660px, 92svh, 940px);
+  display: flex;
+  align-items: center;
+  padding-top: 96px;
+  padding-bottom: 120px;
+}
+.hero-bg {
+  opacity: .3;
+  filter: saturate(1.05) blur(1px);
+}
+.hero-overlay {
+  background:
+    radial-gradient(900px 500px at 85% 20%, rgba(16,185,129,.22), transparent 60%),
+    linear-gradient(100deg, rgba(4,47,32,.92) 0%, rgba(6,78,59,.78) 45%, rgba(5,150,105,.45) 100%);
+}
+.hero-decor {
+  opacity: .18;
+}
+.hero-title {
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 560 !important;
+  letter-spacing: -.02em !important;
+  font-size: clamp(2.6rem, 5.2vw, 4.4rem) !important;
+}
+.hero-title em {
+  font-style: italic;
+  font-weight: 500;
+  background: none;
+  -webkit-text-fill-color: #fcd9a0;
+  color: #fcd9a0;
+}
+.hero-desc {
+  font-size: clamp(1rem, 1.5vw, 1.2rem) !important;
+  color: rgba(255,255,255,.82) !important;
+}
+.hero-chips-label {
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.55);
+  margin-bottom: 10px;
+}
+.hero-chip {
+  background: rgba(255,255,255,.1) !important;
+  border-color: rgba(255,255,255,.22) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-weight: 600;
+  transition: background .25s, border-color .25s, transform .25s;
+}
+.hero-chip:hover {
+  background: rgba(255,255,255,.22) !important;
+  border-color: rgba(255,255,255,.5) !important;
+}
+.btn-hero {
+  font-family: 'Poppins', sans-serif !important;
+  letter-spacing: .02em;
+}
+.hero-img-wrap {
+  border-radius: 28px;
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 40px 90px rgba(0,0,0,.45), 0 0 0 8px rgba(255,255,255,.04);
+}
+.hero-scroll {
+  bottom: 28px;
+  font-size: .78rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+.hero-scroll-arrow {
+  border-color: rgba(255,255,255,.35);
+}
+.hero-slider-counter {
+  border-radius: 999px;
+  font-size: .78rem;
+  padding: 6px 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------- ENCABEZADOS DE SECCIÓN (editorial serif) ---------- */
+.sec-head {
+  margin-bottom: 44px;
+}
+.sec-chip {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: .7rem !important;
+  font-weight: 800 !important;
+  letter-spacing: .22em !important;
+  padding: 8px 18px !important;
+  border: 1px solid rgba(5,150,105,.22) !important;
+  background: rgba(5,150,105,.07) !important;
+  color: var(--ev-primary-dark) !important;
+  box-shadow: none !important;
+}
+.sec-h2 {
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 560 !important;
+  letter-spacing: -.015em !important;
+  font-size: clamp(1.8rem, 3.4vw, 2.7rem) !important;
+  line-height: 1.12 !important;
+}
+.sec-sub {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 1.02rem !important;
+}
+.ds-title {
+  font-family: 'Fraunces', Georgia, serif !important;
+  font-weight: 560 !important;
+  letter-spacing: -.015em;
+}
+.ds-title em {
+  font-style: italic;
+  font-weight: 500;
+}
+.ds-eyebrow {
+  letter-spacing: .2em !important;
+}
+
+/* ---------- RITMO ENTRE SECCIONES ---------- */
+.pautas-section,
+.direct-section,
+.mun-section,
+.mapa-section,
+.news-section,
+.faq-section,
+.anun-compact {
+  position: relative;
+}
+.top-pautas {
+  padding: 56px 24px 48px;
+}
+.direct-section {
+  padding: 72px 32px;
+}
+.mun-section {
+  padding: 72px 32px;
+}
+.mapa-section {
+  padding: 72px 32px;
+}
+.news-section {
+  padding: 64px 32px;
+}
+.faq-section {
+  padding: 64px 32px;
+}
+.anun-compact {
+  padding: 48px 32px 72px;
+}
+@media (max-width: 768px) {
+  .direct-section, .mun-section, .mapa-section,
+  .news-section, .faq-section, .anun-compact {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* ---------- TARJETAS DE NEGOCIOS (pautas-grid) ---------- */
+.pautas-grid {
+  gap: 20px;
+}
+.pauta-grid-item {
+  border-radius: 20px !important;
+  border: 1px solid rgba(6,78,59,.08);
+  box-shadow: 0 4px 18px rgba(6,78,59,.07) !important;
+  transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s, border-color .35s !important;
+}
+.pauta-grid-item:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 22px 48px rgba(6,78,59,.16) !important;
+  border-color: rgba(5,150,105,.3) !important;
+}
+
+/* ---------- MUNICIPIOS ---------- */
+.mun-card {
+  border-radius: 22px !important;
+  box-shadow: 0 8px 26px rgba(6,78,59,.12) !important;
+}
+.mun-card-body {
+  font-family: 'Poppins', sans-serif;
+}
+.mun-card--all {
+  background: linear-gradient(135deg, var(--ev-primary-dark), var(--ev-primary)) !important;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+}
+
+/* ---------- QR / RESERVA DIRECTA ---------- */
+.direct-qr {
+  border-radius: 26px !important;
+}
+.direct-qr-frame {
+  border-radius: 20px !important;
+  box-shadow: 0 18px 44px rgba(6,78,59,.18);
+}
+.direct-perks li {
+  font-weight: 600;
+}
+
+/* ---------- MAPA ---------- */
+.mapa-links {
+  margin-top: 22px;
+}
+.mapa-link {
+  border-radius: 999px;
+  transition: transform .25s, box-shadow .25s, background .25s;
+}
+.mapa-link:hover {
+  transform: translateY(-2px);
+}
+
+/* ---------- FAQ ---------- */
+.faq-item {
+  border-radius: 16px !important;
+  border: 1px solid rgba(6,78,59,.1) !important;
+  background: #fff !important;
+  box-shadow: 0 3px 14px rgba(6,78,59,.05) !important;
+  transition: box-shadow .3s, border-color .3s;
+}
+.faq-item[open] {
+  border-color: rgba(5,150,105,.35) !important;
+  box-shadow: 0 14px 34px rgba(6,78,59,.1) !important;
+}
+.faq-item summary {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+
+/* ---------- ANÚNCIATE COMPACTO ---------- */
+.anun-compact-inner {
+  border-radius: 28px;
+  box-shadow: 0 20px 56px rgba(6,78,59,.14);
+}
+
+/* ---------- METRICS STRIP ---------- */
+.metrics-strip {
+  border-top: 1px solid rgba(6,78,59,.08);
+  border-bottom: 1px solid rgba(6,78,59,.08);
+}
+
+/* ---------- SELECCIÓN Y SCROLLBAR ---------- */
+::selection {
+  background: rgba(16,185,129,.28);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 0;
+    padding-top: 84px;
+    padding-bottom: 96px;
+    align-items: flex-start;
+  }
+  .hero-inner {
+    gap: 28px;
+  }
+  .hero-img-wrap {
+    min-height: 240px;
+    height: clamp(240px, 62vw, 320px);
+  }
+  .hero-scroll {
+    display: none;
+  }
+}
+
+/* Iconos SVG en tarjetas de categoría */
+.ds-card__media svg {
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.28));
+  transition: transform .35s cubic-bezier(.22,1,.36,1);
+}
+.ds-card:hover .ds-card__media svg {
+  transform: scale(1.08) rotate(-3deg);
+}
+.mun-card--all svg {
+  opacity: .9;
+}
