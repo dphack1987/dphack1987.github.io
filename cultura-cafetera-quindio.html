@@ -18,14 +18,15 @@
   <meta property="og:locale" content="es_CO">
   <meta property="og:site_name" content="Mapa Turístico del Quindío">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#059669">
+  <meta name="theme-color" content="#713f12">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/listing.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,83 +85,112 @@
   }
   </script>
 </head>
-<body>
+<body class="lst-page lst-page--cafe">
   <script src="/assets/js/nav.js"></script>
-  
-  <header class="page-hero">
-    <h1>☕ Cultura Cafetera</h1>
-    <p>Tours de café, fincas cafeteras y la experiencia del Paisaje Cultural Cafetero del Quindío</p>
+
+  <header class="lst-hero">
+    <span class="lst-eyebrow">Tours de café · Fincas · Degustación</span>
+    <h1>Cultura <em>cafetera</em></h1>
+    <p>Del cafeto a la taza: tours guiados, fincas turísticas y el Paisaje Cultural Cafetero declarado Patrimonio UNESCO.</p>
+    <div class="lst-stats" id="lst-stats"></div>
   </header>
-  
-  <div class="container">
-    <div style="padding: 32px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); border-radius: 24px; color: white; margin-bottom: 40px;">
-      <h2 style="margin: 0 0 12px; font-size: 1.8rem;">Paisaje Cultural Cafetero — Patrimonio de la Humanidad</h2>
-      <p style="margin: 0; font-size: 1.1rem; line-height: 1.7;">Descubre el corazón del Eje Cafetero colombiano, donde el café ha dado forma a paisajes, tradiciones y comunidades únicas.</p>
+
+  <div class="container" style="padding-top:40px">
+    <div class="lst-intro">
+      <h2>Paisaje Cultural Cafetero — Patrimonio de la Humanidad</h2>
+      <p>Descubre el corazón del Eje Cafetero colombiano, donde el café ha dado forma a paisajes, tradiciones y comunidades únicas desde el siglo XIX.</p>
     </div>
 
-    <div style="margin-bottom: 40px;">
-      <h2 style="color: #064e3b; font-weight: 800; margin-bottom: 16px; font-size: clamp(1.5rem, 3vw, 1.8rem);">📍 Destinos Imperdibles para los Amantes del Café</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px,100%),1fr)); gap: 20px;">
-        <div style="background: white; border-radius: 20px; padding: 24px; box-shadow: 0 10px 40px rgba(139, 69, 19, 0.15);">
-          <div style="font-size: 2.5rem; margin-bottom: 12px;">🏞️</div>
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: 1.3rem;">Salento y Cocora</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin-bottom: 16px; font-size: 1rem;">El pueblo más lindo del Quindío, el Valle del Cocora y sus palmas de cera, emblemáticas del paisaje cafetero.</p>
-          <a href="/municipios/salento-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); color: white; font-weight: 700; text-decoration: none;">Explorar →</a>
+    <div class="lst-section">
+      <div class="lst-results-head" style="margin-bottom:22px">
+        <h2>Destinos imperdibles para los amantes del café</h2>
+      </div>
+      <div class="lst-features-grid">
+        <div class="lst-feature">
+          <div class="lst-feature-ico">🏞️</div>
+          <h3>Salento y Cocora</h3>
+          <p>El pueblo más lindo del Quindío, el Valle del Cocora y sus palmas de cera, emblemáticas del paisaje cafetero.</p>
+          <a href="/municipios/salento-quindio.html" class="lst-feature-cta">Explorar →</a>
         </div>
-        <div style="background: white; border-radius: 20px; padding: 24px; box-shadow: 0 10px 40px rgba(139, 69, 19, 0.15);">
-          <div style="font-size: 2.5rem; margin-bottom: 12px;">🏡</div>
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: 1.3rem;">Filandia y su Mirador</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin-bottom: 16px; font-size: 1rem;">Pueblo cafetero con arquitectura tradicional y el mejor mirador del Quindío para apreciar todo el paisaje.</p>
-          <a href="/municipios/filandia-quindio.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); color: white; font-weight: 700; text-decoration: none;">Explorar →</a>
+        <div class="lst-feature">
+          <div class="lst-feature-ico">🏡</div>
+          <h3>Filandia y su Mirador</h3>
+          <p>Pueblo cafetero con arquitectura tradicional y el mejor mirador del Quindío para apreciar todo el paisaje.</p>
+          <a href="/municipios/filandia-quindio.html" class="lst-feature-cta">Explorar →</a>
         </div>
-        <div style="background: white; border-radius: 20px; padding: 24px; box-shadow: 0 10px 40px rgba(139, 69, 19, 0.15);">
-          <div style="font-size: 2.5rem; margin-bottom: 12px;">🎡</div>
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: 1.3rem;">Parques Temáticos</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin-bottom: 16px; font-size: 1rem;">Parque del Café, Panaca y Recuca, experiencias inolvidables de la cultura cafetera para toda la familia.</p>
-          <a href="/sitios-turisticos.html" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%); color: white; font-weight: 700; text-decoration: none;">Explorar →</a>
+        <div class="lst-feature">
+          <div class="lst-feature-ico">🎡</div>
+          <h3>Parques Temáticos</h3>
+          <p>Parque del Café, Panaca y Recuca, experiencias inolvidables de la cultura cafetera para toda la familia.</p>
+          <a href="/sitios-turisticos.html" class="lst-feature-cta">Explorar →</a>
         </div>
       </div>
     </div>
 
-    <div style="margin-bottom: 40px;">
-      <h2 style="color: #064e3b; font-weight: 800; margin-bottom: 16px; font-size: clamp(1.5rem, 3vw, 1.8rem);">❓ Preguntas Frecuentes sobre la Cultura Cafetera</h2>
-      <div style="display: grid; gap: 16px;">
-        <div style="background: white; border-radius: 20px; padding: 20px; box-shadow: 0 4px 24px rgba(5, 150, 105, 0.08); border: 1px solid rgba(5, 150, 105, 0.1);">
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: clamp(1.1rem, 2vw, 1.3rem);">¿Qué es la Cultura Cafetera del Quindío?</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin: 0; font-size: 1rem;">La cultura cafetera del Quindío es el patrimonio intangible y material que ha desarrollado la región alrededor del café desde el siglo XIX. Incluye tradiciones, paisajes, arquitectura, gastronomía y formas de vida relacionadas con el cultivo, cosecha y procesamiento del café.</p>
+    <div class="lst-faq">
+      <h2>Preguntas frecuentes</h2>
+      <div class="lst-faq-grid">
+        <div class="lst-faq-item">
+          <h3>¿Qué es la Cultura Cafetera del Quindío?</h3>
+          <p>La cultura cafetera del Quindío es el patrimonio intangible y material que ha desarrollado la región alrededor del café desde el siglo XIX. Incluye tradiciones, paisajes, arquitectura, gastronomía y formas de vida relacionadas con el cultivo, cosecha y procesamiento del café.</p>
         </div>
-        <div style="background: white; border-radius: 20px; padding: 20px; box-shadow: 0 4px 24px rgba(5, 150, 105, 0.08); border: 1px solid rgba(5, 150, 105, 0.1);">
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: clamp(1.1rem, 2vw, 1.3rem);">¿Dónde hacer un tour de café en el Quindío?</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin: 0; font-size: 1rem;">Puedes hacer tours de café en fincas cafeteras en municipios como Salento, Filandia, Circasia, Calarcá y Armenia. Muchas fincas ofrecen visitas guiadas donde explican todo el proceso desde el cafeto hasta la taza, incluyendo degustaciones.</p>
+        <div class="lst-faq-item">
+          <h3>¿Dónde hacer un tour de café en el Quindío?</h3>
+          <p>Puedes hacer tours de café en fincas cafeteras en municipios como Salento, Filandia, Circasia, Calarcá y Armenia. Muchas fincas ofrecen visitas guiadas donde explican todo el proceso desde el cafeto hasta la taza, incluyendo degustaciones.</p>
         </div>
-        <div style="background: white; border-radius: 20px; padding: 20px; box-shadow: 0 4px 24px rgba(5, 150, 105, 0.08); border: 1px solid rgba(5, 150, 105, 0.1);">
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: clamp(1.1rem, 2vw, 1.3rem);">¿Qué es el Paisaje Cultural Cafetero?</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin: 0; font-size: 1rem;">El Paisaje Cultural Cafetero es un territorio declarado Patrimonio de la Humanidad por la UNESCO en 2011. Abarca parte de los departamentos del Quindío, Caldas, Risaralda y Valle del Cauca, y es reconocido por su paisaje único, tradiciones cafetaleras y arquitectura tradicional.</p>
+        <div class="lst-faq-item">
+          <h3>¿Qué es el Paisaje Cultural Cafetero?</h3>
+          <p>El Paisaje Cultural Cafetero es un territorio declarado Patrimonio de la Humanidad por la UNESCO en 2011. Abarca parte de los departamentos del Quindío, Caldas, Risaralda y Valle del Cauca, y es reconocido por su paisaje único, tradiciones cafetaleras y arquitectura tradicional.</p>
         </div>
-        <div style="background: white; border-radius: 20px; padding: 20px; box-shadow: 0 4px 24px rgba(5, 150, 105, 0.08); border: 1px solid rgba(5, 150, 105, 0.1);">
-          <h3 style="color: #064e3b; font-weight: 800; margin-bottom: 8px; font-size: clamp(1.1rem, 2vw, 1.3rem);">¿Qué incluye un tour de café típico?</h3>
-          <p style="color: #6b7280; line-height: 1.7; margin: 0; font-size: 1rem;">Un tour de café típico incluye caminata por los cafetales, explicación del cultivo y cosecha, recorrido por la beneficio (procesamiento), aprendizaje sobre tostión y molienda, y finalmente una degustación guiada de diferentes tipos de café.</p>
+        <div class="lst-faq-item">
+          <h3>¿Qué incluye un tour de café típico?</h3>
+          <p>Un tour de café típico incluye caminata por los cafetales, explicación del cultivo y cosecha, recorrido por la beneficio (procesamiento), aprendizaje sobre tostión y molienda, y finalmente una degustación guiada de diferentes tipos de café.</p>
         </div>
       </div>
     </div>
 
-    <div id="cards" class="cards-grid" role="list" aria-live="polite" data-list-category="tiendas_de_cafe"></div>
-    <div id="empty" class="no-results" style="display:none"><div class="icon">🔍</div><p>Sin resultados.</p></div>
+    <div class="lst-toolbar" role="search">
+      <div class="lst-search">
+        <input type="search" id="q" placeholder="Buscar finca, tour o experiencia..." aria-label="Buscar">
+        <button onclick="buscar()">Buscar</button>
+      </div>
+      <div class="lst-filters">
+        <span class="lst-count" id="lst-count"></span>
+      </div>
+    </div>
 
-    <div style="background:linear-gradient(135deg,#064e3b 0%,#059669 100%);color:white;border-radius:24px;padding:28px;margin:40px 0;box-shadow:0 16px 40px rgba(5,150,105,.18)">
-      <h3 style="margin-bottom:8px;font-size:1.2rem">📲 Encuentra la Mejor Experiencia</h3>
-      <p style="margin-bottom:16px;line-height:1.7;color:rgba(255,255,255,.92)">Contacta directamente con fincas cafeteras y agencias para reservar tu tour de café.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <a href="/agencias-operadoras-turisticas.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:white;color:#065f46;font-weight:700;text-decoration:none">🧭 Ver Agencias</a>
-        <a href="/alojamientos.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:rgba(255,255,255,.16);color:white;font-weight:700;text-decoration:none;border:1px solid rgba(255,255,255,.25)">🏨 Alojamientos</a>
+    <div class="lst-results-head">
+      <h2>Fincas y tiendas de café</h2>
+      <span id="lst-subcount"></span>
+    </div>
+    <div id="cards" class="lst-grid" role="list" aria-live="polite" data-list-category="tiendas_de_cafe"></div>
+    <div id="empty" class="no-results" style="display:none"><div class="icon">🔍</div><p>Sin resultados para tu búsqueda.</p></div>
+
+    <div class="lst-cta">
+      <div class="lst-cta-inner">
+        <div>
+          <h3>Encuentra la <em>mejor experiencia</em></h3>
+          <p>Contacta directamente con fincas cafeteras y agencias para reservar tu tour de café en el Quindío.</p>
+          <div class="lst-cta-actions">
+            <a href="/agencias-operadoras-turisticas.html" class="lst-cta-btn lst-cta-btn--primary">Ver agencias</a>
+            <a href="/alojamientos.html" class="lst-cta-btn lst-cta-btn--ghost">Alojamientos</a>
+          </div>
+        </div>
+        <ul class="lst-cta-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tours guiados por caficultores</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Degustaciones incluidas</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Reserva directa por WhatsApp</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Experiencias para toda la familia</li>
+        </ul>
       </div>
     </div>
 
     <div class="cta-anunciate">
       <h2>¿Tienes una finca cafetera o tienda de café?</h2>
       <p>Publica tu negocio y llega a miles de turistas que buscan experiencias auténticas del Eje Cafetero.</p>
-      <a href="/anunciate.html" class="btn-cta">📣 Publicar mi negocio</a>
+      <a href="/anunciate.html" class="btn-cta">Publicar mi negocio</a>
     </div>
+    <p class="lst-footer-note">Precios y disponibilidad sujetos a confirmación directa con cada finca.</p>
   </div>
 
   <div class="pautas-section" style="margin:28px 0;">
@@ -184,12 +214,17 @@
     </div>
   </div>
 
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-col"><h4>🌿 Mapa Turístico</h4><p style="color:#6b7280;font-size:.9rem">La plataforma turística del Quindío.</p></div>
-      <div class="footer-col"><h4>Navegación</h4><a href="/">Inicio</a><a href="/sitios-turisticos.html">Sitios Turísticos</a><a href="/alojamientos.html">Alojamientos</a><a href="/anunciate.html">Anúnciate</a></div>
+  <footer class="footer">
+    <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <div class="footer-links">
+      <a href="/">Inicio</a>
+      <a href="/municipios-del-quindio.html">Municipios</a>
+      <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/alojamientos.html">Alojamientos</a>
+      <a href="/anunciate.html">Anúnciate</a>
     </div>
-    <div class="footer-bottom"><p>© 2026 www.mapaturisticodelquindio.com</p></div>
+    <p class="footer-metrics">Experiencias cafetaleras verificadas · 13 municipios del Quindío</p>
+    <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
 
   <script src="/assets/js/datos.js"></script>
@@ -200,19 +235,35 @@
     const CATS = ['tiendas_de_cafe'];
     let todos = [];
     let lista = [];
-    
+
+    function updateCounts(){
+      const cnt=document.getElementById('lst-count');
+      if(cnt) cnt.textContent = lista.length + (lista.length===1?' experiencia':' experiencias');
+      const sub=document.getElementById('lst-subcount');
+      if(sub && todos.length) sub.textContent = todos.length + ' fincas y tiendas en el departamento';
+      const st=document.getElementById('lst-stats');
+      if(st && todos.length && !st.dataset.done){
+        st.dataset.done='1';
+        const mun=new Set(todos.map(n=>n.municipio).filter(Boolean));
+        st.innerHTML=`<div class="lst-stat"><strong>${todos.length}</strong> experiencias</div><div class="lst-stat"><strong>${mun.size}</strong> municipios</div><div class="lst-stat"><strong>UNESCO</strong> Paisaje Cafetero</div><div class="lst-stat"><strong>100%</strong> verificadas</div>`;
+      }
+    }
     function render(l){
+      updateCounts();
       const c=document.getElementById('cards'),e=document.getElementById('empty');
       c.innerHTML='';if(!l.length){e.style.display='block';return}e.style.display='none';
       l.forEach(n=>{const d=document.createElement('article');d.className='biz-card';d.setAttribute('role','listitem');
         const subpageLink = n.id ? `./negocios/${n.id}.html` : '#';
-        d.innerHTML=`<div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen}" alt="${n.nombre}" class="biz-card-img" loading="lazy"></a><span class="biz-badge ${n.nivel}">${n.nivel==='premium'?'⭐ Premium':'✓ Verificado'}</span></div>
-        <div class="biz-card-body"><div class="biz-tipo">${n.tipo}</div><h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${n.nombre}</a></h3><p>${n.descripcion}</p>
+        const precioTxt = (n.precio && n.precio!=='Consultar') ? n.precio : 'Consultar precio';
+        d.innerHTML=`<div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen || '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp'}" alt="${n.nombre}" class="biz-card-img" loading="lazy"></a><span class="biz-badge ${n.nivel}">${n.nivel==='premium'?'Premium':'Verificado'}</span></div>
+        <div class="biz-card-body"><div class="biz-tipo">${n.tipo}${n.municipio?' · '+n.municipio:''}</div><h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${n.nombre}</a></h3><p>${n.descripcion}</p>
         <div class="biz-servicios">${(n.servicios||[]).slice(0,3).map(s=>`<span class="biz-tag">${s}</span>`).join('')}</div>
-        <div class="biz-precio">${n.precio? '💰 '+n.precio : ''}</div>
-        <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">📋 Ver detalles</a><a href="${(window.generateWhatsAppLink && typeof window.generateWhatsAppLink==='function')?window.generateWhatsAppLink(n):('#')}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp</a><a href="${n.maps||'#'}" target="_blank" rel="noopener" class="btn-maps">📍 Llegar</a><a href="tel:${n.telefono}" class="btn-tel">📞</a></div></div>`;
+        <div class="biz-precio">${precioTxt}</div>
+        <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">Ver detalles</a><a href="${(window.generateWhatsAppLink && typeof window.generateWhatsAppLink==='function')?window.generateWhatsAppLink(n):('#')}" target="_blank" rel="noopener" class="btn-wa">WhatsApp</a><a href="${n.maps||'#'}" target="_blank" rel="noopener" class="btn-maps">Ubicación</a><a href="tel:${n.telefono}" class="btn-tel">Llamar</a></div></div>`;
         c.appendChild(d)});
     }
+    function buscar(){const q=document.getElementById('q').value.toLowerCase().trim();lista=q?todos.filter(n=>n.nombre.toLowerCase().includes(q)||(n.descripcion||'').toLowerCase().includes(q)||(n.municipio||'').toLowerCase().includes(q)||(n.servicios||[]).some(s=>s.toLowerCase().includes(q))):[...todos];render(lista)}
+    document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')buscar()});
 
     window.onListingsLoaded = function(items){ todos = items.filter(n => CATS.includes(n.categoria)); lista = [...todos]; render(lista); };
   </script>

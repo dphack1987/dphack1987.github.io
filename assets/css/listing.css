@@ -1,0 +1,249 @@
+/* ============================================================
+   LISTING CSS — páginas de listado (alojamientos, sitios,
+   comercial, aventura, transporte, café, agencias)
+   Cada página define su acento con .lst-page--<nombre>
+   ============================================================ */
+
+.lst-page{
+  --lst-accent:#059669;
+  --lst-accent-dark:#064e3b;
+  --lst-accent-2:#10b981;
+  --lst-ink:#064e3b;
+  --lst-soft:#f0fdf4;
+  --lst-soft-2:#ecfdf5;
+  --lst-line:#d1fae5;
+  --lst-hero-img:none;
+}
+
+/* ---------- HERO ---------- */
+.lst-hero{
+  padding:72px 24px 56px;text-align:center;position:relative;overflow:hidden;
+  background:linear-gradient(180deg,var(--lst-soft) 0%,#ffffff 100%);
+}
+.lst-hero::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:var(--lst-hero-img);background-size:cover;background-position:center;
+  opacity:.14;
+}
+.lst-hero::after{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(900px 480px at 15% -10%, var(--lst-soft) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,.4), rgba(255,255,255,.92) 85%);
+}
+.lst-hero>*{position:relative;z-index:1}
+.lst-hero h1{
+  font-family:'Fraunces',Georgia,serif;font-weight:560;letter-spacing:-.02em;
+  font-size:clamp(2.2rem,5vw,3.4rem);color:var(--lst-ink);margin:14px 0 14px;line-height:1.05;
+}
+.lst-hero h1 em{font-style:italic;font-weight:500;color:var(--lst-accent)}
+.lst-hero p{color:#475569;font-size:1.12rem;max-width:640px;margin:0 auto;line-height:1.7}
+.lst-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--lst-accent-dark);
+  background:color-mix(in srgb, var(--lst-accent) 9%, #fff);
+  border:1px solid color-mix(in srgb, var(--lst-accent) 24%, #fff);
+  padding:8px 18px;border-radius:999px;
+}
+.lst-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.lst-stat{
+  background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:14px;
+  padding:10px 18px;box-shadow:0 4px 14px rgba(15,23,42,.05);font-size:.85rem;color:#334155;
+}
+.lst-stat strong{display:block;font-family:'Fraunces',Georgia,serif;font-size:1.25rem;color:var(--lst-ink);font-weight:600}
+
+/* ---------- INTRO EDITORIAL ---------- */
+.lst-intro{
+  max-width:860px;margin:0 auto 8px;padding:30px 34px;border-radius:24px;
+  background:linear-gradient(135deg,var(--lst-soft),var(--lst-soft-2));
+  border:1px solid var(--lst-line);
+}
+.lst-intro h2{
+  font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:clamp(1.3rem,2.4vw,1.7rem);
+  color:var(--lst-ink);margin:0 0 14px;letter-spacing:-.01em;
+}
+.lst-intro p{color:#3f4c43;line-height:1.8;margin:0 0 12px;font-size:.98rem}
+.lst-intro p:last-child{margin-bottom:0}
+
+/* ---------- TOOLBAR: búsqueda + filtros ---------- */
+.lst-toolbar{
+  position:sticky;top:calc(var(--nav-h,100px) + 10px);z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(15,23,42,.1);border-radius:22px;
+  padding:18px 22px;margin:28px auto 36px;max-width:1100px;
+  box-shadow:0 10px 34px rgba(15,23,42,.08);
+}
+.lst-search{display:flex;gap:10px}
+.lst-search input{
+  flex:1;min-width:0;border:1.5px solid var(--lst-line);border-radius:14px;padding:13px 18px;
+  font-size:1rem;outline:none;background:#fff;transition:border-color .2s,box-shadow .2s;color:#1f2937;
+}
+.lst-search input:focus{border-color:var(--lst-accent);box-shadow:0 0 0 4px color-mix(in srgb, var(--lst-accent) 14%, transparent)}
+.lst-search button{
+  padding:13px 26px;border:none;border-radius:14px;cursor:pointer;
+  background:linear-gradient(135deg,var(--lst-accent),var(--lst-accent-2));color:#fff;font-weight:800;
+  font-size:.95rem;transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.lst-search button:hover{transform:translateY(-2px);box-shadow:0 10px 26px color-mix(in srgb, var(--lst-accent) 35%, transparent)}
+.lst-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.lst-filter{
+  padding:9px 18px;border-radius:999px;border:1.5px solid var(--lst-line);background:#fff;
+  color:var(--lst-accent-dark);font-weight:700;font-size:.85rem;cursor:pointer;transition:all .2s;
+}
+.lst-filter:hover{border-color:var(--lst-accent);transform:translateY(-1px)}
+.lst-filter.active{background:var(--lst-accent-dark);border-color:var(--lst-accent-dark);color:#fff}
+.lst-count{margin-left:auto;font-size:.82rem;font-weight:600;color:#64748b;white-space:nowrap}
+
+/* ---------- MAPA ---------- */
+.lst-map-card{
+  max-width:1100px;margin:0 auto 48px;border-radius:26px;overflow:hidden;
+  border:1px solid rgba(15,23,42,.1);box-shadow:0 24px 60px rgba(15,23,42,.12);background:#e2e8f0;
+}
+.lst-map-head{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:20px 26px;background:#fff;border-bottom:1px solid rgba(15,23,42,.08);
+}
+.lst-map-head h2{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.4rem;color:var(--lst-ink);margin:0}
+.lst-map-head p{margin:4px 0 0;font-size:.88rem;color:#64748b}
+.lst-map, #mapa-interactivo{width:100%;height:460px}
+@media(max-width:768px){.lst-map, #mapa-interactivo{height:340px}.lst-map-head{flex-direction:column;align-items:flex-start;padding:16px 18px}}
+
+/* ---------- RESULTADOS ---------- */
+.lst-results-head{
+  display:flex;align-items:baseline;justify-content:space-between;
+  max-width:1100px;margin:0 auto 20px;flex-wrap:wrap;gap:8px;
+}
+.lst-results-head h2{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.7rem;color:var(--lst-ink);margin:0}
+.lst-results-head span{font-size:.9rem;color:#64748b;font-weight:600}
+.lst-grid{width:100%;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px;box-sizing:border-box}
+.lst-section{max-width:1100px;margin:0 auto 48px}
+
+/* ---------- TARJETAS TEMÁTICAS (parques, actividades, FAQ) ---------- */
+.lst-features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:22px}
+.lst-feature{
+  background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:22px;padding:26px 24px;
+  box-shadow:0 12px 34px rgba(15,23,42,.07);transition:transform .25s,box-shadow .25s;
+}
+.lst-feature:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(15,23,42,.12)}
+.lst-feature h3{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.2rem;color:var(--lst-ink);margin:14px 0 10px}
+.lst-feature p{color:#4b5563;line-height:1.7;font-size:.94rem;margin:0 0 18px}
+.lst-feature-ico{
+  width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--lst-accent),var(--lst-accent-2));color:#fff;font-size:1.5rem;
+}
+.lst-feature-ico--plain{background:color-mix(in srgb, var(--lst-accent) 10%, #fff);color:var(--lst-accent-dark)}
+.lst-feature-cta{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;
+  background:var(--lst-accent-dark);color:#fff;font-weight:700;font-size:.85rem;text-decoration:none;
+  transition:transform .2s,box-shadow .2s;
+}
+.lst-feature-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb, var(--lst-accent-dark) 35%, transparent)}
+.lst-feature--tint{
+  background:linear-gradient(135deg,var(--lst-accent-dark),var(--lst-accent-2));border:none;color:#fff;
+}
+.lst-feature--tint p{color:rgba(255,255,255,.85)}
+.lst-feature--tint h3{color:#fff}
+.lst-faq{max-width:1100px;margin:0 auto 48px}
+.lst-faq h2{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--lst-ink);margin:0 0 22px}
+.lst-faq-grid{display:grid;gap:14px}
+.lst-faq-item{
+  background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:18px;padding:22px 24px;
+  box-shadow:0 8px 26px rgba(15,23,42,.06);
+}
+.lst-faq-item h3{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:1.08rem;color:var(--lst-ink);margin:0 0 8px}
+.lst-faq-item p{color:#4b5563;line-height:1.7;font-size:.95rem;margin:0}
+
+/* ---------- CTA RESERVA / CONTACTO ---------- */
+.lst-cta{
+  max-width:1100px;margin:48px auto 0;border-radius:28px;overflow:hidden;position:relative;
+  background:linear-gradient(120deg,#0b1f17 0%,#123528 55%,#16402f 100%);color:#fff;
+  box-shadow:0 28px 70px rgba(11,31,23,.3);
+}
+.lst-cta::before{
+  content:'';position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb, var(--lst-accent-2) 22%, transparent),transparent 65%);
+  top:-160px;right:-100px;pointer-events:none;
+}
+.lst-cta-inner{position:relative;padding:44px 40px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.lst-cta h3{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 12px;line-height:1.15}
+.lst-cta h3 em{font-style:italic;color:#6ee7b7}
+.lst-cta p{color:rgba(255,255,255,.78);line-height:1.7;margin:0 0 22px;font-size:1rem}
+.lst-cta-actions{display:flex;flex-wrap:wrap;gap:12px}
+.lst-cta-btn{
+  display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:999px;
+  font-weight:800;font-size:.92rem;text-decoration:none;transition:transform .25s,box-shadow .25s;
+}
+.lst-cta-btn--wa{background:#25d366;color:#062b16;box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.lst-cta-btn--wa:hover{transform:translateY(-2px);box-shadow:0 18px 42px rgba(37,211,102,.45)}
+.lst-cta-btn--ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.lst-cta-btn--ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.lst-cta-btn--primary{background:linear-gradient(135deg,var(--lst-accent),var(--lst-accent-2));color:#fff;box-shadow:0 12px 30px color-mix(in srgb, var(--lst-accent) 40%, transparent)}
+.lst-cta-btn--primary:hover{transform:translateY(-2px)}
+.lst-cta-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.lst-cta-list li{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.85);font-size:.92rem;font-weight:600}
+.lst-cta-list svg{flex-shrink:0}
+@media(max-width:860px){.lst-cta-inner{grid-template-columns:1fr;padding:32px 24px}}
+
+/* ---------- TARJETAS GENERADAS ---------- */
+.biz-precio{color:var(--lst-accent);font-weight:800;font-size:.95rem;margin-bottom:14px}
+.biz-actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn-wa,.btn-maps,.btn-tel,.btn-cta{display:inline-flex;align-items:center;gap:6px}
+.btn-tel svg{display:block}
+
+/* ---------- FOOTER NOTE ---------- */
+.lst-footer-note{
+  max-width:1100px;margin:56px auto 0;padding-top:28px;
+  border-top:1px solid rgba(15,23,42,.1);text-align:center;color:#64748b;font-size:.9rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:480px){
+  .lst-search{flex-direction:column}
+  .lst-search button{width:100%}
+  .lst-toolbar{padding:14px}
+  .lst-hero{padding:56px 18px 44px}
+  .lst-intro{padding:22px 20px}
+}
+
+/* ---------- ACENTOS POR PÁGINA ---------- */
+.lst-page--aloj{
+  --lst-accent:#059669;--lst-accent-dark:#064e3b;--lst-accent-2:#10b981;
+  --lst-ink:#064e3b;--lst-soft:#f0fdf4;--lst-soft-2:#ecfdf5;--lst-line:#d1fae5;
+  --lst-hero-img:url('/assets/images/paisajes/117a1a_605549e7c9c74700b15b8335584a6348f000.webp');
+}
+.lst-page--sitios{
+  --lst-accent:#1d4ed8;--lst-accent-dark:#1e3a8a;--lst-accent-2:#3b82f6;
+  --lst-ink:#172554;--lst-soft:#eff6ff;--lst-soft-2:#e0f2fe;--lst-line:#dbeafe;
+  --lst-hero-img:url('/assets/images/paisajes/48159.webp');
+}
+.lst-page--comercial{
+  --lst-accent:#d97706;--lst-accent-dark:#92400e;--lst-accent-2:#f59e0b;
+  --lst-ink:#451a03;--lst-soft:#fffbeb;--lst-soft-2:#fef3c7;--lst-line:#fde68a;
+  --lst-hero-img:none;
+}
+.lst-page--aventura{
+  --lst-accent:#ea580c;--lst-accent-dark:#c2410c;--lst-accent-2:#f97316;
+  --lst-ink:#431407;--lst-soft:#fff7ed;--lst-soft-2:#ffedd5;--lst-line:#fed7aa;
+  --lst-hero-img:url('/assets/images/paisajes/56855.webp');
+}
+.lst-page--transporte{
+  --lst-accent:#4f46e5;--lst-accent-dark:#3730a3;--lst-accent-2:#6366f1;
+  --lst-ink:#1e1b4b;--lst-soft:#eef2ff;--lst-soft-2:#e0e7ff;--lst-line:#c7d2fe;
+  --lst-hero-img:url('/assets/images/paisajes/quindio.webp');
+}
+.lst-page--cafe{
+  --lst-accent:#a16207;--lst-accent-dark:#713f12;--lst-accent-2:#ca8a04;
+  --lst-ink:#3b2314;--lst-soft:#faf6ef;--lst-soft-2:#f3ead9;--lst-line:#e8dcc4;
+  --lst-hero-img:url('/pautantes/finca-cafetera-el-ocaso/foto_principal.webp');
+}
+.lst-page--agencias{
+  --lst-accent:#7c3aed;--lst-accent-dark:#5b21b6;--lst-accent-2:#8b5cf6;
+  --lst-ink:#2e1065;--lst-soft:#f5f3ff;--lst-soft-2:#ede9fe;--lst-line:#ddd6fe;
+  --lst-hero-img:none;
+}
+.lst-page--fincas{
+  --lst-accent:#15803d;--lst-accent-dark:#14532d;--lst-accent-2:#22c55e;
+  --lst-ink:#052e16;--lst-soft:#f0fdf4;--lst-soft-2:#dcfce7;--lst-line:#bbf7d0;
+  --lst-hero-img:url('/pautantes/casa-campestre-la-cosecha/foto_principal.webp');
+}

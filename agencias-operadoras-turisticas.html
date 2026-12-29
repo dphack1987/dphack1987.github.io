@@ -19,9 +19,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/listing.css">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -29,24 +30,73 @@
   "url": "https://www.mapaturisticodelquindio.com/agencias-operadoras-turisticas.html",
   "description": "Agencias de viajes y operadoras turísticas del Quindío. Tours, cabalgatas, senderismo y más."
 }</script></head>
-<body>
-  <header class="page-hero">
-    <h1>🧭 Agencias Turísticas</h1>
-    <p>Tours, cabalgatas, senderismo y experiencias únicas en el Quindío.</p>
+<body class="lst-page lst-page--agencias">
+  <header class="lst-hero">
+    <span class="lst-eyebrow">Tours · Cabalgatas · Senderismo · Experiencias</span>
+    <h1>Agencias <em>turísticas</em></h1>
+    <p>Tours, cabalgatas, senderismo y experiencias únicas en el Quindío. Reserva directa con operadores locales.</p>
+    <div class="lst-stats" id="lst-stats"></div>
   </header>
-  <div class="container">
-    <div class="search-bar" role="search">
-      <input type="search" id="q" placeholder="🔍 Buscar actividad, municipio o servicio..." aria-label="Buscar">
-      <button onclick="buscar()">Buscar</button>
+
+  <div class="container" style="padding-top:40px">
+    <div class="lst-intro">
+      <h2>Operadores locales verificados</h2>
+      <p>Encuentra agencias y operadoras turísticas que diseñan recorridos por el Paisaje Cultural Cafetero: tours de café, visitas a fincas, canopy, rafting y actividades para toda la familia.</p>
+      <p>Usa el botón de geolocalización sobre el mapa para descubrir qué hay cerca de ti.</p>
     </div>
-    <div style="margin-bottom:48px"><div id="mapa-interactivo"></div></div>
-    <div id="cards" class="cards-grid" role="list" aria-live="polite" data-list-category="agencias_y_operadores"></div>
-    <div id="empty" class="no-results" style="display:none"><div class="icon">🧭</div><p>Sin resultados.</p></div>
+
+    <div class="lst-toolbar" role="search">
+      <div class="lst-search">
+        <input type="search" id="q" placeholder="Buscar actividad, municipio o servicio..." aria-label="Buscar agencia">
+        <button onclick="buscar()">Buscar</button>
+      </div>
+      <div class="lst-filters">
+        <span class="lst-count" id="lst-count"></span>
+      </div>
+    </div>
+
+    <div class="lst-map-card">
+      <div class="lst-map-head">
+        <div>
+          <h2>Agencias en el mapa</h2>
+          <p>Base de cada operador para coordinar tu tour</p>
+        </div>
+      </div>
+      <div id="mapa-interactivo"></div>
+    </div>
+
+    <div class="lst-results-head">
+      <h2>Agencias y experiencias</h2>
+      <span id="lst-subcount"></span>
+    </div>
+    <div id="cards" class="lst-grid" role="list" aria-live="polite" data-list-category="agencias_y_operadores"></div>
+    <div id="empty" class="no-results" style="display:none"><div class="icon">🧭</div><p>Sin resultados para tu búsqueda.</p></div>
+
+    <div class="lst-cta">
+      <div class="lst-cta-inner">
+        <div>
+          <h3>¿Buscas la <em>experiencia perfecta</em>?</h3>
+          <p>Filtra por tipo de actividad, compara operadores y reserva directo sin comisiones.</p>
+          <div class="lst-cta-actions">
+            <a href="/planes-turisticos.html" class="lst-cta-btn lst-cta-btn--primary">Ver planes turísticos</a>
+            <a href="/parques-aventura-quindio.html" class="lst-cta-btn lst-cta-btn--ghost">Parques y aventura</a>
+          </div>
+        </div>
+        <ul class="lst-cta-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Operadores verificados</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Reserva directa por WhatsApp</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Geolocalización incluida</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Cobertura en todo el Quindío</li>
+        </ul>
+      </div>
+    </div>
+
     <div class="cta-anunciate">
       <h2>¿Tienes una agencia o actividad turística?</h2>
       <p>Llega a turistas que buscan exactamente lo que ofreces.</p>
-      <a href="/anunciate.html" class="btn-cta">📣 Publicar mi agencia</a>
+      <a href="/anunciate.html" class="btn-cta">Publicar mi agencia</a>
     </div>
+    <p class="lst-footer-note">Precios y disponibilidad sujetos a confirmación directa con cada operador.</p>
   </div>
   <div class="pautas-section" style="margin:28px 0;">
     <h3 style="margin:0 0 12px;color:var(--text);font-size:1.05rem">Aliados y anuncios</h3>
@@ -75,12 +125,17 @@
       </div>
     </div>
   </div>
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-col"><h4>🌿 Mapa Turístico</h4><p style="color:#6b7280;font-size:.9rem">La plataforma turística del Quindío.</p></div>
-      <div class="footer-col"><h4>Navegación</h4><a href="/">Inicio</a><a href="/sitios-turisticos.html">Sitios Turísticos</a><a href="/alojamientos.html">Alojamientos</a><a href="/anunciate.html">Anúnciate</a></div>
+  <footer class="footer">
+    <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <div class="footer-links">
+      <a href="/">Inicio</a>
+      <a href="/municipios-del-quindio.html">Municipios</a>
+      <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/alojamientos.html">Alojamientos</a>
+      <a href="/anunciate.html">Anúnciate</a>
     </div>
-    <div class="footer-bottom"><p>© 2026 www.mapaturisticodelquindio.com</p></div>
+    <p class="footer-metrics">Operadores turísticos verificados · Reserva directa sin comisiones</p>
+    <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
   <script src="./assets/vendor/leaflet/leaflet.js"></script>
   <script src="/assets/js/datos.js"></script>
@@ -89,11 +144,11 @@
   <script src="/assets/js/listings.js"></script>
   <script src="/assets/js/nav.js"></script>
   <!-- Botón de geolocalización y control de radio -->
-  <button id="btn-geolocate" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 14px 24px; border: none; border-radius: 50px; background: linear-gradient(135deg, #059669, #10b981); color: white; font-weight: 800; font-size: 16px; cursor: pointer; box-shadow: 0 4px 15px rgba(5, 150, 105, 0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;">
-    📍 ¿Qué hay cerca de mí?
+  <button id="btn-geolocate" style="position: fixed; bottom: 20px; right: 20px; z-index: 1000; padding: 14px 24px; border: none; border-radius: 50px; background: linear-gradient(135deg, #7c3aed, #8b5cf6); color: white; font-weight: 800; font-size: 16px; cursor: pointer; box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4); transition: transform 0.2s ease, box-shadow 0.2s ease;">
+    ¿Qué hay cerca de mí?
   </button>
   <div id="distance-slider" style="position: fixed; bottom: 80px; right: 20px; z-index: 1000; background: white; padding: 10px 20px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: none;">
-    <label style="font-weight: 700; color: #059669;">Radio de búsqueda: <span id="distance-value">2</span> km</label>
+    <label style="font-weight: 700; color: #7c3aed;">Radio de búsqueda: <span id="distance-value">2</span> km</label>
     <input type="range" id="distance-input" min="1" max="5" step="0.5" value="2" style="width: 180px; margin-top: 8px;">
   </div>
 
@@ -101,6 +156,10 @@
     let todos = NEGOCIOS.filter(n => ['agencia', 'sitio-turistico'].includes(n.categoria));
     const map = L.map('mapa-interactivo', { scrollWheelZoom: false }).setView([4.58, -75.65], 10);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap' }).addTo(map);
+
+    const TEL_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>';
+    const WA_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+    function waLink(n){return (window.generateWhatsAppLink && typeof window.generateWhatsAppLink==='function')?window.generateWhatsAppLink(n):('#')}
 
     // Variables globales para geolocalización
     let userMarker = null;
@@ -112,22 +171,37 @@
       if (!negocio.lat) return;
       const marker = L.marker([negocio.lat, negocio.lng])
         .addTo(map)
-        .bindPopup(`<b>${negocio.nombre}</b><br>${negocio.tipo}<br>${negocio.precio}<br><a href="${generateWhatsAppLink(negocio)}" target="_blank">💬 Reservar</a>`);
+        .bindPopup(`<b>${negocio.nombre}</b><br>${negocio.tipo}<br>${negocio.precio||''}<br><a href="${waLink(negocio)}" target="_blank" rel="noopener">WhatsApp</a>`);
       marker.options.negocio = negocio;
       allMarkers.push(marker);
     });
 
+    function updateCounts(){
+      const cnt=document.getElementById('lst-count');
+      if(cnt) cnt.textContent = todos.length + (todos.length===1?' operador':' operadores');
+      const sub=document.getElementById('lst-subcount');
+      if(sub && todos.length) sub.textContent = todos.length + ' agencias y experiencias';
+      const st=document.getElementById('lst-stats');
+      if(st && todos.length && !st.dataset.done){
+        st.dataset.done='1';
+        const mun=new Set(todos.map(n=>n.municipio).filter(Boolean));
+        st.innerHTML=`<div class="lst-stat"><strong>${todos.length}</strong> operadores</div><div class="lst-stat"><strong>${mun.size}</strong> municipios</div><div class="lst-stat"><strong>24/7</strong> WhatsApp directo</div><div class="lst-stat"><strong>0%</strong> comisiones</div>`;
+      }
+    }
+
     function render(l) {
+      updateCounts();
       const c = document.getElementById('cards'), e = document.getElementById('empty');
       c.innerHTML = ''; if (!l.length) { e.style.display = 'block'; return } e.style.display = 'none';
       l.forEach(n => {
         const d = document.createElement('article'); d.className = 'biz-card';
         const subpageLink = n.id ? `./negocios/${n.id}.html` : '#';
-        d.innerHTML = `<div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen}" alt="${n.nombre}" class="biz-card-img" loading="lazy"></a><span class="biz-badge ${n.nivel}">${n.nivel === 'premium' ? '⭐ Premium' : '✓ Verificado'}</span></div>
-        <div class="biz-card-body"><div class="biz-tipo">${n.tipo} · ${n.municipio}</div><h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${n.nombre}</a></h3><p>${n.descripcion}</p>
-        <div class="biz-servicios">${n.servicios.slice(0, 3).map(s => `<span class="biz-tag">${s}</span>`).join('')}</div>
-        <div class="biz-precio">💰 ${n.precio}</div>
-        <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">📋 Ver detalles</a><a href="${generateWhatsAppLink(n)}" target="_blank" rel="noopener" class="btn-wa">💬 Reservar</a><a href="${n.maps}" target="_blank" rel="noopener" class="btn-maps">📍 Llegar</a><a href="tel:${n.telefono}" class="btn-tel">📞</a></div></div>`;
+        const precioTxt = (n.precio && n.precio!=='Consultar') ? n.precio : 'Consultar precio';
+        d.innerHTML = `<div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen || '/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp'}" alt="${n.nombre}" class="biz-card-img" loading="lazy"></a><span class="biz-badge ${n.nivel}">${n.nivel === 'premium' ? 'Premium' : 'Verificado'}</span></div>
+        <div class="biz-card-body"><div class="biz-tipo">${n.tipo}${n.municipio?' · '+n.municipio:''}</div><h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${n.nombre}</a></h3><p>${n.descripcion}</p>
+        <div class="biz-servicios">${(n.servicios||[]).slice(0,3).map(s => `<span class="biz-tag">${s}</span>`).join('')}</div>
+        <div class="biz-precio">${precioTxt}</div>
+        <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">Ver detalles</a><a href="${waLink(n)}" target="_blank" rel="noopener" class="btn-wa">${WA_SVG} WhatsApp</a><a href="${n.maps||'#'}" target="_blank" rel="noopener" class="btn-maps">Cómo llegar</a><a href="tel:${n.telefono}" class="btn-tel" aria-label="Llamar">${TEL_SVG}</a></div></div>`;
         c.appendChild(d);
       });
     }
@@ -136,7 +210,7 @@
     function buscar() {
       const q = document.getElementById('q').value.toLowerCase().trim();
       if (!q) { render(todos); return }
-      render(todos.filter(n => n.nombre.toLowerCase().includes(q) || n.descripcion.toLowerCase().includes(q) || n.municipio.toLowerCase().includes(q) || n.servicios.some(s => s.toLowerCase().includes(q))))
+      render(todos.filter(n => n.nombre.toLowerCase().includes(q) || (n.descripcion||'').toLowerCase().includes(q) || (n.municipio||'').toLowerCase().includes(q) || (n.servicios||[]).some(s => s.toLowerCase().includes(q))))
     }
     document.getElementById('q').addEventListener('keydown', e => { if (e.key === 'Enter') buscar() });
 
@@ -162,7 +236,7 @@
             userMarker = L.marker([userLat, userLng], { icon: L.divIcon({ className: 'user-marker', html: '📍', iconSize: [30, 30] }) })
               .addTo(map)
               .bindPopup('Tu ubicación actual');
-            userCircle = L.circle([userLat, userLng], { radius: radiusKm * 1000, color: '#059669', fillColor: '#10b981', fillOpacity: 0.2 })
+            userCircle = L.circle([userLat, userLng], { radius: radiusKm * 1000, color: '#7c3aed', fillColor: '#8b5cf6', fillOpacity: 0.2 })
               .addTo(map);
 
             map.setView([userLat, userLng], 14);

@@ -19,9 +19,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/listing.css">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
@@ -29,7 +30,7 @@
   "url": "https://www.mapaturisticodelquindio.com/quindio-comercial.html",
   "description": "Negocios comerciales en el Quindío: tiendas, restaurantes, cafés y servicios."
 }</script></head>
-<body>
+<body class="lst-page lst-page--comercial">
   <header class="page-hero page-hero--commercial">
     <div class="hero-content">
       <div class="hero-copy">
@@ -49,23 +50,38 @@
     </div>
   </header>
   <div class="container">
-    <div class="search-bar" role="search">
-      <input type="search" id="q" placeholder="🔍 Buscar negocio, municipio o servicio..." aria-label="Buscar">
-      <button onclick="buscar()">Buscar</button>
+    <div class="lst-toolbar" role="search">
+      <div class="lst-search">
+        <input type="search" id="q" placeholder="Buscar negocio, municipio o servicio..." aria-label="Buscar">
+        <button onclick="buscar()">Buscar</button>
+      </div>
+      <div class="lst-filters">
+        <button class="lst-filter active" onclick="filtrar('todos',this)">Todos</button>
+        <button class="lst-filter" onclick="filtrar('Restaurante',this)">Restaurantes</button>
+        <button class="lst-filter" onclick="filtrar('Café',this)">Cafés</button>
+        <button class="lst-filter" onclick="filtrar('Tienda',this)">Tiendas</button>
+        <span class="lst-count" id="lst-count"></span>
+      </div>
     </div>
-    <div class="filtros">
-      <button class="filtro-btn active" onclick="filtrar('todos',this)">Todos</button>
-      <button class="filtro-btn" onclick="filtrar('Restaurante',this)">🍽️ Restaurantes</button>
-      <button class="filtro-btn" onclick="filtrar('Café',this)">☕ Cafés</button>
-      <button class="filtro-btn" onclick="filtrar('Tienda',this)">🛒 Tiendas</button>
+    <div class="lst-map-card">
+      <div class="lst-map-head">
+        <div>
+          <h2>Negocios en el mapa</h2>
+          <p>Ubicación real de tiendas, cafés y restaurantes</p>
+        </div>
+      </div>
+      <div id="mapa-interactivo"></div>
     </div>
-    <div style="margin-bottom:48px"><div id="mapa-interactivo"></div></div>
-    <div id="cards" class="cards-grid" role="list" aria-live="polite"></div>
-    <div id="empty" class="no-results" style="display:none"><div class="icon">🛍️</div><p>Sin resultados.</p></div>
+    <div class="lst-results-head">
+      <h2>Negocios destacados</h2>
+      <span id="lst-subcount"></span>
+    </div>
+    <div id="cards" class="lst-grid" role="list" aria-live="polite"></div>
+    <div id="empty" class="no-results" style="display:none"><div class="icon">🛍️</div><p>Sin resultados para tu búsqueda.</p></div>
     <div class="cta-anunciate">
       <h2>¿Tienes un negocio comercial?</h2>
       <p>Publica tu tienda, restaurante o servicio y llega a miles de turistas y locales.</p>
-      <a href="/anunciate.html" class="btn-cta">📣 Publicar mi negocio</a>
+      <a href="/anunciate.html" class="btn-cta">Publicar mi negocio</a>
     </div>
   </div>
   <div id="media-modal" class="media-modal hidden" role="dialog" aria-modal="true" aria-label="Reproductor de medios">
@@ -101,12 +117,17 @@
       </div>
     </div>
   </div>
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-col"><h4>🌿 Mapa Turístico</h4><p style="color:#6b7280;font-size:.9rem">La plataforma turística del Quindío.</p></div>
-      <div class="footer-col"><h4>Navegación</h4><a href="/">Inicio</a><a href="/sitios-turisticos.html">Sitios Turísticos</a><a href="/alquiler-finca-hoteles.html">Alquiler Fincas</a><a href="/anunciate.html">Anúnciate</a></div>
+  <footer class="footer">
+    <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <div class="footer-links">
+      <a href="/">Inicio</a>
+      <a href="/municipios-del-quindio.html">Municipios</a>
+      <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/alojamientos.html">Alojamientos</a>
+      <a href="/anunciate.html">Anúnciate</a>
     </div>
-    <div class="footer-bottom"><p>© 2026 www.mapaturisticodelquindio.com</p></div>
+    <p class="footer-metrics">Negocios verificados del Quindío · Reserva directa sin comisiones</p>
+    <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
   <script src="./assets/vendor/leaflet/leaflet.js"></script>
   <script src="/assets/js/datos.js"></script>
@@ -118,7 +139,7 @@
     let lista = [...todos];
     const map = L.map('mapa-interactivo', {scrollWheelZoom: false}).setView([4.58, -75.65], 10);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
-    todos.forEach(n => {if(!n.lat) return; L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.precio && n.precio!=='Consultar'?n.precio+'<br>':''}<a href="${generateWhatsAppLink(n)}" target="_blank">💬 Contactar</a>`)});
+    todos.forEach(n => {if(!n.lat) return; L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.municipio||''}${n.precio && n.precio!=='Consultar'?'<br>'+n.precio:''}<br><a href="${generateWhatsAppLink(n)}" target="_blank" rel="noopener">WhatsApp</a>`)});
     function render(l){
       const c = document.getElementById('cards'), e = document.getElementById('empty');
       c.innerHTML = ''; if(!l.length){e.style.display = 'block'; return;} e.style.display = 'none';
@@ -128,8 +149,10 @@
     }
     render(lista);
     initCommercialPage();
-    function filtrar(tipo,btn){document.querySelectorAll('.filtro-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active'); lista = tipo === 'todos' ? [...todos] : todos.filter(n => n.tipo === tipo); render(lista);}
-    function buscar(){const q = document.getElementById('q').value.toLowerCase().trim(); if(!q){render(todos); return;} render(todos.filter(n => n.nombre.toLowerCase().includes(q) || n.municipio.toLowerCase().includes(q) || n.servicios.some(s => s.toLowerCase().includes(q))));}
+    const upd=()=>{const cnt=document.getElementById('lst-count');if(cnt)cnt.textContent=lista.length+(lista.length===1?' negocio':' negocios');const sub=document.getElementById('lst-subcount');if(sub)sub.textContent=todos.length+' opciones en el departamento';};
+    upd();
+    function filtrar(tipo,btn){document.querySelectorAll('.lst-filter').forEach(b => b.classList.remove('active')); btn.classList.add('active'); lista = tipo === 'todos' ? [...todos] : todos.filter(n => n.tipo === tipo); render(lista); upd();}
+    function buscar(){const q = document.getElementById('q').value.toLowerCase().trim(); if(!q){render(todos); upd(); return;} lista = todos.filter(n => n.nombre.toLowerCase().includes(q) || (n.municipio||'').toLowerCase().includes(q) || (n.servicios||[]).some(s => s.toLowerCase().includes(q))); render(lista); upd();}
     document.getElementById('q').addEventListener('keydown', e => {if(e.key === 'Enter') buscar();});
   </script>
 

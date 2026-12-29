@@ -21,10 +21,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="/assets/css/main.css">
   <link rel="stylesheet" href="/assets/css/styles-update.css">
+  <link rel="stylesheet" href="/assets/css/listing.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,7 +36,7 @@
   }
   </script>
 </head>
-<body>
+<body class="lst-page lst-page--fincas">
   <section class="hero" id="inicio">
     <div class="hero-bg" style="background-image:url('/assets/images/paisajes/D5VTOP7OQ5EYDJZUEMFDPXZ22E.webp')"></div>
     <div class="hero-overlay"></div>
@@ -46,8 +47,8 @@
         <h1 class="hero-title">Fincas y Fincas Hoteles<br><em>del Quindío</em><br>2026</h1>
         <p class="hero-desc">Encuentra fincas turísticas y fincas hoteles en el Quindío con reserva directa sin comisiones. Reserva por WhatsApp directamente.</p>
         <div class="hero-btns">
-          <a href="/#mapa" target="_blank" rel="noopener" class="btn-hero">🗺️ Ver mapa Armenia</a>
-          <a href="#fincas-gallery" class="btn-hero-outline">🏡 Ver pautas protagonistas</a>
+          <a href="/#mapa" target="_blank" rel="noopener" class="btn-hero">Ver mapa Armenia</a>
+          <a href="#fincas-gallery" class="btn-hero-outline">Ver pautas protagonistas</a>
         </div>
         <div class="hero-stats">
           <div class="hero-stat"><div class="hero-stat-num">11+</div><div class="hero-stat-label">Fincas seleccionadas</div></div>
@@ -71,40 +72,49 @@
     </div>
   </section>
   <div class="container">
-    <div class="search-bar" role="search">
-      <input type="search" id="q" placeholder="🔍 Buscar finca, municipio o servicio..." aria-label="Buscar">
-      <button onclick="buscar()">Buscar</button>
-    </div>
-    <!-- Filtros dinámicos -->
-    <div id="filtros-dinamicos" style="display:flex;gap:8px;flex-wrap:wrap;margin:14px 0">
-      <button class="filtro-btn active" data-filter="all">Todos</button>
-      <button class="filtro-btn" data-filter="piscina">Piscina</button>
-      <button class="filtro-btn" data-filter="familiar">Familiar</button>
-      <button class="filtro-btn" data-filter="pet">Pet Friendly</button>
-      <button class="filtro-btn" data-filter="lujo">Lujo</button>
+    <div class="lst-toolbar" role="search">
+      <div class="lst-search">
+        <input type="search" id="q" placeholder="Buscar finca, municipio o servicio..." aria-label="Buscar">
+        <button onclick="buscar()">Buscar</button>
+      </div>
+      <div class="lst-filters" id="filtros-dinamicos">
+        <button class="lst-filter active" data-filter="all">Todos</button>
+        <button class="lst-filter" data-filter="piscina">Piscina</button>
+        <button class="lst-filter" data-filter="familiar">Familiar</button>
+        <button class="lst-filter" data-filter="pet">Pet Friendly</button>
+        <button class="lst-filter" data-filter="lujo">Lujo</button>
+      </div>
     </div>
     <div class="hero-stats">
       <div class="stat-card"><strong>+11 aliados</strong><span>Selección verificada</span></div>
       <div class="stat-card"><strong>Reservas directas</strong><span>Sin comisiones</span></div>
       <div class="stat-card"><strong>Llegada fácil</strong><span>WhatsApp y dirección</span></div>
     </div>
-    <div style="margin-bottom:48px"><div id="mapa-interactivo"></div></div>
+    <div class="lst-map-card">
+      <div class="lst-map-head">
+        <div>
+          <h2>Fincas en el mapa</h2>
+          <p>Ubicación de cada propiedad para planear tu llegada</p>
+        </div>
+      </div>
+      <div id="mapa-interactivo"></div>
+    </div>
     <section class="recommendations-section">
       <div class="recommendations-header"><h2>Recomendados para tu próxima estadía</h2><p>Propiedades destacadas con experiencia certificada y contacto directo.</p></div>
-      <div id="recommended-cards" class="cards-grid"></div>
+      <div id="recommended-cards" class="lst-grid"></div>
     </section>
     <div class="grid-hospedajes">
-      <div id="cards" class="cards-grid" role="list" aria-live="polite" data-list-category="aliados"></div>
+      <div id="cards" class="lst-grid" role="list" aria-live="polite" data-list-category="aliados" style="grid-column:1/-1"></div>
     </div>
     <div id="empty" class="no-results" style="display:none"><div class="icon">🏡</div><p>Sin resultados.</p></div>
     <div style="background:white;border-radius:20px;padding:28px;margin:40px 0;box-shadow:0 6px 24px rgba(16,185,129,.1);border-left:4px solid #059669">
-      <h3 style="color:#064e3b;margin-bottom:8px">💡 Consejo para tu estadía</h3>
+      <h3 style="color:#064e3b;margin-bottom:8px;font-family:Fraunces,Georgia,serif">Consejo para tu estadía</h3>
       <p style="color:#6b7280">Las fincas del Quindío ofrecen experiencias auténticas en el corazón del Paisaje Cultural Cafetero. Reserva directamente para obtener el mejor precio.</p>
     </div>
     <div class="cta-anunciate">
       <h2>¿Tienes una finca?</h2>
       <p>Publica tu finca hotel o finca turística y llega a miles de turistas.</p>
-      <a href="/anunciate.html" class="btn-cta">📣 Publicar mi finca</a>
+      <a href="/anunciate.html" class="btn-cta">Publicar mi finca</a>
     </div>
   </div>
   <!-- Pautas -->
@@ -118,7 +128,7 @@
       <a href="/#mapa" target="_blank" rel="noopener" class="btn-cta">🌐 Explorar el mapa</a>
     </div>
     <div class="pautas-grid" data-list-pauta="alojamiento"></div>
-    <div id="fincas-gallery" class="cards-grid" style="margin-top:18px"></div>
+    <div id="fincas-gallery" class="lst-grid" style="margin-top:18px"></div>
   </section>
   <div class="banner-strip">
     <div class="banner-strip-inner">
@@ -143,12 +153,17 @@
       </div>
     </div>
   </div>
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-col"><h4>🌿 Mapa Turístico</h4><p style="color:#6b7280;font-size:.9rem">La plataforma turística del Quindío.</p></div>
-      <div class="footer-col"><h4>Navegación</h4><a href="/">Inicio</a><a href="/sitios-turisticos.html">Sitios Turísticos</a><a href="/alquiler-finca-hoteles.html">Alquiler Fincas</a><a href="/anunciate.html">Anúnciate</a></div>
+  <footer class="footer">
+    <img src="/assets/images/logo_mapa/logo.webp" alt="Mapa Turístico del Quindío" class="footer-logo">
+    <div class="footer-links">
+      <a href="/">Inicio</a>
+      <a href="/municipios-del-quindio.html">Municipios</a>
+      <a href="/sitios-turisticos.html">Sitios Turísticos</a>
+      <a href="/alojamientos.html">Alojamientos</a>
+      <a href="/anunciate.html">Anúnciate</a>
     </div>
-    <div class="footer-bottom"><p>© 2026 www.mapaturisticodelquindio.com</p></div>
+    <p class="footer-metrics">Fincas verificadas con reserva directa · 13 municipios del Quindío</p>
+    <p>© 2026 www.mapaturisticodelquindio.com — Hecho con ❤️ en el Quindío</p>
   </footer>
   <script src="./assets/vendor/leaflet/leaflet.js"></script>
   <script src="/assets/js/datos.js"></script>
@@ -192,14 +207,14 @@
           d.innerHTML = `
             <div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen||''}" alt="${nombre}" class="biz-card-img" loading="lazy"></a></div>
             <div class="biz-card-body">
-              <div style="display:flex;justify-content:space-between;align-items:center"><div class="biz-tipo">${n.tipo||''}</div><div class="biz-badge ${n.nivel||''}">${n.nivel === 'premium' ? '⭐ Premium' : (n.nivel||'')}</div></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><div class="biz-tipo">${n.tipo||''}</div><div class="biz-badge ${n.nivel||''}">${n.nivel === 'premium' ? 'Premium' : (n.nivel||'')}</div></div>
               <h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${nombre}</a></h3>
-              <div class="biz-precio">${n.precio? '💰 '+n.precio : ''}</div>
+              <div class="biz-precio">${n.precio? n.precio : ''}</div>
               <div style="margin-top:10px;display:flex;gap:8px">
-                <a href="${subpageLink}" class="btn-cta">📋 Ver detalles</a>
-                <a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp</a>
+                <a href="${subpageLink}" class="btn-cta">Ver detalles</a>
+                <a href="${waLink}" target="_blank" rel="noopener" class="btn-wa">WhatsApp</a>
                 <button class="btn-cta btn-cotizar" data-nombre="${encodeURIComponent(nombre)}" data-precio="${precioBase}">Cotizar</button>
-                <a href="${n.maps||'#'}" target="_blank" class="btn-maps">📍 Llegar</a>
+                <a href="${n.maps||'#'}" target="_blank" class="btn-maps">Ubicación</a>
               </div>
             </div>`;
           c.appendChild(d);
@@ -270,8 +285,8 @@
           d.innerHTML = `<div class="biz-card-img-wrap"><a href="${subpageLink}"><img src="${n.imagen||''}" alt="${n.nombre}" class="biz-card-img" loading="lazy"></a></div>
             <div class="biz-card-body"><div class="biz-card-meta"><span class="biz-chip">${n.lujo ? 'Escapada Premium' : 'Selección'}</span><span class="biz-chip">${n.piscina ? 'Piscina' : 'Confort'}</span></div>
             <h3><a href="${subpageLink}" style="color:inherit;text-decoration:none">${n.nombre}</a></h3><p>${n.descripcion}</p>
-            <div class="biz-precio">${n.precio ? '💰 '+n.precio : 'Consultar precio'}</div>
-            <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">📋 Ver detalles</a><a href="${window.generateWhatsAppLink(n)}" target="_blank" rel="noopener" class="btn-wa">💬 WhatsApp</a><a href="${link}" target="_blank" rel="noopener" class="btn-maps">📍 Llegar</a></div></div>`;
+            <div class="biz-precio">${n.precio ? n.precio : 'Consultar precio'}</div>
+            <div class="biz-actions"><a href="${subpageLink}" class="btn-cta">Ver detalles</a><a href="${window.generateWhatsAppLink(n)}" target="_blank" rel="noopener" class="btn-wa">WhatsApp</a><a href="${link}" target="_blank" rel="noopener" class="btn-maps">Ubicación</a></div></div>`;
           container.appendChild(d);
         });
       }
@@ -281,7 +296,7 @@
         lista = [...todos].sort((a,b) => ((b.lujo?2:0)+(b.piscina?1:0)+(b.pet?0.5:0)) - ((a.lujo?2:0)+(a.piscina?1:0)+(a.pet?0.5:0)));
         render(lista);
         renderRecommendations(lista);
-        lista.forEach(n => { if(!n.lat || !n.lng) return; const m = L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.precio||''}<br><a href="${window.generateWhatsAppLink(n)}" target="_blank">💬 Reservar</a>`); markers.push(m); });
+        lista.forEach(n => { if(!n.lat || !n.lng) return; const m = L.marker([n.lat, n.lng]).addTo(map).bindPopup(`<b>${n.nombre}</b><br>${n.tipo}<br>${n.precio||''}<br><a href="${window.generateWhatsAppLink(n)}" target="_blank">Reservar</a>`); markers.push(m); });
       };
     });
   </script>
