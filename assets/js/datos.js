@@ -262,7 +262,7 @@ const NEGOCIOS = [
     "whatsapp": "573126815139",
     "maps": "https://maps.google.com/?q=Qinti+Parque+en+la+Montana+Cordoba+Quindio",
     "imagen": "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
-    "logo": "/pautantes/qinti-parque-en-la-montana/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/qinti-parque-en-la-montana/foto_principal.webp",
@@ -304,7 +304,7 @@ const NEGOCIOS = [
     "whatsapp": "573175171403",
     "maps": "https://maps.google.com/?q=Restaurante+El+Roble+Armenia+Quindio",
     "imagen": "/pautantes/restaurante_el_roble/foto_principal.webp",
-    "logo": "/pautantes/restaurante_el_roble/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/restaurante_el_roble/foto_principal.webp",
@@ -455,7 +455,7 @@ const NEGOCIOS = [
     "whatsapp": "573122480291",
     "maps": "https://maps.google.com/?q=La+Fogata+Steak+House+Armenia",
     "imagen": "/pautantes/la-fogata-steak-house/foto_principal.jpg",
-    "logo": "/pautantes/la-fogata-steak-house/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/la-fogata-steak-house/foto_principal.jpg",
@@ -510,7 +510,7 @@ const NEGOCIOS = [
     "whatsapp": "573113894646",
     "maps": "https://www.granjamamalulu.com",
     "imagen": "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
-    "logo": "/pautantes/la-pequena-granja-mama-lulu/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/la-pequena-granja-mama-lulu/foto_principal.webp",
@@ -565,7 +565,7 @@ const NEGOCIOS = [
     "whatsapp": "573108303779",
     "maps": "https://maps.google.com/?q=Recuca+Calarca",
     "imagen": "/pautantes/recuca/foto_principal.webp",
-    "logo": "/pautantes/recuca/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/recuca/foto_principal.webp",
@@ -670,7 +670,7 @@ const NEGOCIOS = [
     "whatsapp": "573022153132",
     "maps": "https://maps.google.com/?q=Joselu+Transporte+y+Turismo",
     "imagen": "/pautantes/joselu-transporte/foto_principal.webp",
-    "logo": "/pautantes/joselu-transporte/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/joselu-transporte/foto_principal.webp",
@@ -785,7 +785,7 @@ const NEGOCIOS = [
     "whatsapp": "573156999060",
     "maps": "https://maps.google.com/?q=Casa+Campestre+La+Cosecha+Quindio",
     "imagen": "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
-    "logo": "/pautantes/casa-campestre-la-cosecha/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/casa-campestre-la-cosecha/foto_principal.webp",
@@ -918,7 +918,7 @@ const NEGOCIOS = [
     "whatsapp": "573114187558",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Campestre+Quindio",
     "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
-    "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/hotel-cafe-cafe/foto_principal.webp",
@@ -973,7 +973,7 @@ const NEGOCIOS = [
     "whatsapp": "573176471482",
     "maps": "https://maps.google.com/?q=Hotel+El+Bosque+Armenia",
     "imagen": "/pautantes/hotel-el-bosque/foto_principal.webp",
-    "logo": "/pautantes/hotel-el-bosque/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/hotel-el-bosque/foto_principal.webp",
@@ -1031,7 +1031,7 @@ const NEGOCIOS = [
     "whatsapp": "573123281021",
     "maps": "https://maps.google.com/?q=Km+3+vía+Armenia+al+aeropuerto",
     "imagen": "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
-    "logo": "/pautantes/la-floresta-hotel-campestre/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/la-floresta-hotel-campestre/foto_principal.webp",
@@ -1255,7 +1255,7 @@ const NEGOCIOS = [
     "whatsapp": "573207972256",
     "maps": "https://maps.google.com/?q=Hotel+Café+Café+Avenida+Armenia",
     "imagen": "/pautantes/hotel-cafe-cafe/foto_principal.webp",
-    "logo": "/pautantes/hotel-cafe-cafe/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [],
       "videos": []
@@ -1444,7 +1444,7 @@ const NEGOCIOS = [
     "imagen": "/pautantes/confia-seguros/foto_principal.webp",
     "image": "/pautantes/confia-seguros/foto_principal.webp",
     "foto": "/pautantes/confia-seguros/foto_principal.webp",
-    "logo": "/pautantes/confia-seguros/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/confia-seguros/foto_principal.webp",
@@ -1481,7 +1481,7 @@ const NEGOCIOS = [
     "imagen": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
     "image": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
     "foto": "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
-    "logo": "/pautantes/ceramicas-el-alfarero/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/ceramicas-el-alfarero/foto_principal.webp",
@@ -1518,7 +1518,7 @@ const NEGOCIOS = [
     "imagen": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
     "image": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
     "foto": "/pautantes/ecoparque-penas-blancas/foto_principal.webp",
-    "logo": "/pautantes/ecoparque-penas-blancas/logo.webp",
+    "logo": "",
     "multimedia": {
       "fotos": [
         "/pautantes/ecoparque-penas-blancas/foto_principal.webp",

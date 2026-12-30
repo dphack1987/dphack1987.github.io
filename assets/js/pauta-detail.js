@@ -5,6 +5,8 @@
     if(!pauta){document.getElementById('pauta-root').innerHTML='<p style="color:#dc2626;font-weight:700">Pauta no encontrada.</p>';return}
     document.title = pauta.nombre + ' | ' + (pauta.tipo || 'Servicio') + ' Quindío';
     document.getElementById('pauta-title').textContent = pauta.nombre;
+    const logoEl = document.getElementById('pauta-logo');
+    if (logoEl && pauta.logo) { logoEl.src = pauta.logo; logoEl.alt = pauta.nombre; logoEl.style.display = 'block'; }
     document.getElementById('pauta-subtitle').textContent = pauta.desc || pauta.descripcion || '';
     document.getElementById('pauta-meta').innerHTML = `<div><strong>${pauta.tipo||''}</strong></div><div>${pauta.municipio||''}</div><div>${pauta.precio ? 'Precio: '+pauta.precio : 'Precio a consultar'}</div>`;
     const waEl = document.getElementById('pauta-whatsapp');
@@ -29,7 +31,7 @@
     const fotos = (pauta.galeria && pauta.galeria.length)
       ? pauta.galeria
       : ((pauta.multimedia && pauta.multimedia.fotos) || []);
-    fotos.forEach(src => {
+    fotos.filter(src => !/logo/i.test(src)).forEach(src => {
       const img = document.createElement('img'); img.src = src; img.alt = pauta.nombre; img.loading = 'lazy';
       img.addEventListener('click', ()=>{document.getElementById('pauta-main-img').src = src});
       gallery.appendChild(img);
